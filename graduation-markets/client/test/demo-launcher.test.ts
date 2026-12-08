@@ -44,6 +44,10 @@ test('a demo token every 4 hours inside the window, numbered, and never while th
   assert.equal(planDemoRun(state(window_.from - 1n, { ownCurves: [] }), window_).launch.due, false);
   assert.equal(planDemoRun(state(window_.until, { ownCurves: [] }), window_).launch.due, false);
   assert.equal(planDemoRun(state(t0 + 1n), { ...window_, launchNow: true }).launch.due, true);
+  // Another spacing and another first number (a second demo wallet that goes on counting).
+  assert.equal(planDemoRun(state(t0 + 21_599n), { ...window_, every: 21_600n }).launch.due, false);
+  assert.deepEqual(planDemoRun(state(t0 + 21_600n), { ...window_, every: 21_600n, numberFrom: 12 }).launch, { due: true, number: 13, name: 'Demo 13', symbol: 'DEMO', uri: '' });
+  assert.deepEqual(planDemoRun(state(t0, { ownCurves: [] }), { ...window_, numberFrom: 12 }).launch, { due: true, number: 12, name: 'Demo 12', symbol: 'DEMO', uri: '' });
   // Paused, or a graduation hold running: never, not even with --launch-now.
   const paused = gm.decodeLaunchpadConfig(editConfig(freshSnap(), { paused: true, pausedAt: t0 + 100n }).data);
   const held = gm.decodeLaunchpadConfig(editConfig(freshSnap(), { graduationHoldUntil: t0 + 99_999n }).data);

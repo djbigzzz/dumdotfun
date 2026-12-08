@@ -1466,7 +1466,7 @@ inside the site's own app. What was built is simpler: one static page in `web/` 
 `web/README.md`), which the site serves at `/graduate/`; its own routes live after the
 `#`. It has the market panel, buying and selling on the curve, "How it works" with the
 help for a first visit, the list of launches, the launch form, "Share on X" and "Open
-in Phantom". (Its look was rebuilt on 7 December: fewer words, the two sides first.) It
+in Phantom". (Its look was rebuilt on 7 and 8 December: fewer words; the card shows the question, the curve, then the two sides.) It
 has no server
 routes, no Solana Action (4.3), no RPC route of the site (it reads the public devnet
 endpoint, or another one named with `?rpc=`) and no per-coin preview card (4.4). 4.1

@@ -39,6 +39,8 @@ const HELP = `demo-launcher.ts: a labelled demo token every 4 hours with 0.05 SO
   --payer ADDRESS        the demo wallet's address, for a dry run without a keypair
   --uri LINK             the demo tokens' metadata link (or GM_DEMO_URI; default: none)
   --from TIME --until TIME   the demo window, e.g. ${DEMO_DEFAULT_FROM} (defaults: ${DEMO_DEFAULT_FROM} to ${DEMO_DEFAULT_UNTIL})
+  --every SECONDS        seconds between scheduled launches (or GM_DEMO_EVERY; default 14400, at least 3600)
+  --number-from N        the number of this wallet's first "Demo <n>" (or GM_DEMO_NUMBER_FROM; default 1)
   --launch-now           launch one now, whatever the window and the 4 hours say
   --name NAME            with --launch-now: the token's name instead of "Demo <n>" (1 to 32 bytes)
   --symbol SYMBOL        with --launch-now: the token's symbol instead of DEMO (1 to 10 bytes)
@@ -122,7 +124,7 @@ const HOLD_FILE = fileURLToPath(new URL('../target/demo-hold', import.meta.url))
 async function main(): Promise<void> {
   const args = parseArgs(process.argv.slice(2), {
     flags: [...COMMON_FLAGS, 'launch-now', 'no-bets'],
-    values: [...COMMON_VALUES, 'keypair', 'payer', 'uri', 'name', 'symbol', 'from', 'until', 'buy-out', 'max-cost', 'sell-into-pool', 'slippage-bps'],
+    values: [...COMMON_VALUES, 'keypair', 'payer', 'uri', 'name', 'symbol', 'from', 'until', 'every', 'number-from', 'buy-out', 'max-cost', 'sell-into-pool', 'slippage-bps'],
   });
   if (args.flags.has('help')) {
     console.log(HELP);
@@ -137,6 +139,12 @@ async function main(): Promise<void> {
   const uri = setting(args, 'uri', process.env, 'GM_DEMO_URI') ?? '';
   const from = parseIsoSeconds(args.values.get('from') ?? DEMO_DEFAULT_FROM);
   const until = parseIsoSeconds(args.values.get('until') ?? DEMO_DEFAULT_UNTIL);
+  const everyText = setting(args, 'every', process.env, 'GM_DEMO_EVERY');
+  if (everyText !== undefined && (!/^\d{4,6}$/.test(everyText) || Number(everyText) < 3600)) throw new Error('--every is in seconds, 3600 to 999999');
+  const every = everyText === undefined ? undefined : BigInt(everyText);
+  const numberFromText = setting(args, 'number-from', process.env, 'GM_DEMO_NUMBER_FROM');
+  if (numberFromText !== undefined && !/^[1-9]\d{0,3}$/.test(numberFromText)) throw new Error('--number-from is a number from 1 to 9999');
+  const numberFrom = numberFromText === undefined ? undefined : Number(numberFromText);
   const slippageText = args.values.get('slippage-bps') ?? String(gm.DEFAULT_SLIPPAGE_BPS);
   if (!/^\d{1,4}$/.test(slippageText) || Number(slippageText) > 1000) throw new Error('--slippage-bps must be 0 to 1000');
   const slippageBps = Number(slippageText);
@@ -166,7 +174,7 @@ async function main(): Promise<void> {
   }
 
   const state = await readState(opened.chain, mode.cluster, wallet);
-  const plan = planDemoRun({ cluster: mode.cluster, wallet, now: state.now, config: state.config, ownCurves: state.curves, positions: state.positions }, { from, until, launchNow: args.flags.has('launch-now'), uri });
+  const plan = planDemoRun({ cluster: mode.cluster, wallet, now: state.now, config: state.config, ownCurves: state.curves, positions: state.positions }, { from, until, launchNow: args.flags.has('launch-now'), uri, every, numberFrom });
   console.log(`cluster clock ${state.now}; ${state.curves.length} demo token(s) so far; ${state.positions.length} open position(s) of this wallet`);
   for (const n of plan.notes) console.log(`  note: ${n}`);
   for (const claim of plan.claims) {

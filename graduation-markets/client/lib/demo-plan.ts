@@ -69,6 +69,10 @@ export interface DemoOptions {
   /** Launch one now, whatever the window and the 4 hours say (for the tokens of Friday 4 December). */
   readonly launchNow: boolean;
   readonly uri: string;
+  /** Seconds between scheduled launches (default DEMO_EVERY_SECONDS). */
+  readonly every?: bigint | undefined;
+  /** The number of this wallet's first demo token (default 1), so a second demo wallet can go on counting. */
+  readonly numberFrom?: number | undefined;
 }
 
 export type DemoLaunch =
@@ -116,7 +120,8 @@ export function planDemoRun(state: DemoState, options: DemoOptions): DemoPlan {
   let launch: DemoLaunch;
   const own = state.ownCurves.filter((c) => c.creator.equals(wallet));
   const last = own.reduce<bigint | null>((acc, c) => (acc === null || c.createdAt > acc ? c.createdAt : acc), null);
-  const number = own.length + 1;
+  const every = options.every ?? DEMO_EVERY_SECONDS;
+  const number = own.length + (options.numberFrom ?? 1);
   if (gm.isLaunchpadPaused(config, now)) {
     launch = { due: false, reason: 'the launchpad is paused: create_token would be refused' };
   } else if (gm.showsHalt(config, now)) {
@@ -127,8 +132,8 @@ export function planDemoRun(state: DemoState, options: DemoOptions): DemoPlan {
     launch = { due: false, reason: `the demo window opens at ${options.from}` };
   } else if (now >= options.until) {
     launch = { due: false, reason: `the demo window closed at ${options.until}` };
-  } else if (last !== null && now - last < DEMO_EVERY_SECONDS) {
-    launch = { due: false, reason: `the last demo token is from ${last}; the next is due at ${last + DEMO_EVERY_SECONDS}` };
+  } else if (last !== null && now - last < every) {
+    launch = { due: false, reason: `the last demo token is from ${last}; the next is due at ${last + every}` };
   } else {
     launch = { due: true, number, name: demoName(number), symbol: DEMO_SYMBOL, uri: options.uri };
   }
