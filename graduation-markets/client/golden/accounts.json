@@ -1,0 +1,1097 @@
+{
+  "about": "raw accounts from the sandbox with their decoded values",
+  "body": [
+    {
+      "address": "2abTYDBvj8ZULr6FebKnTJxTqjYSdGp7TUry2gtVez2U",
+      "data": "9b0caae01efacc825a0a84f14707140beb893b6486e65884f051b6c15bddf6b75a6bf3ac1665d35400000000000000000000000000000000000000000000000000000000000000009d6aae27d2d10abd4412c0c52e5d1d039b98c3d17f910c6ae82b874e06109e51b3213fba8bf9c87fa91e47819628c383e00bea7e98c7a03e03ba1069cfc3f6f3640080b2e60e0000000000fffe000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000d53875a43157f872d0a52aad2d86d0e1d8576637e07b895c35e718270bf89c34000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "admin": "74UzmyFeurkE57U2Cz76WtYTuE8JsTCvidN8LyyvRkMq",
+        "bump": 255,
+        "fallbackAmmConfig": "11111111111111111111111111111111",
+        "feeBps": 100,
+        "feeRecipient": "BbVMiRm4AsSY4ydE8EXVbTpUeeg27E74mokwDDSiVBQc",
+        "feeVaultBump": 254,
+        "graduationHoldUntil": "0",
+        "guardian": "FMKmpSe4RR2WSQEdNMQwEomUY56hLksHvdmUt3HMCecT",
+        "migrationFee": "250000000",
+        "paused": false,
+        "pausedAt": "0",
+        "pendingAdmin": "11111111111111111111111111111111",
+        "pendingFeeRecipient": "11111111111111111111111111111111",
+        "raydiumAmmConfig": "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2",
+        "resumeAt": "0"
+      },
+      "derived": {
+        "graduationsOnHold": false,
+        "now": "1795388600",
+        "tradingPaused": false
+      },
+      "kind": "launchpadConfig",
+      "label": "fresh: 1% fee, 0.25 SOL migration fee, tier 0, fee recipient handed over, guardian set",
+      "lamports": "2057400",
+      "owner": "9VGpDVs3XLcqLFGyiztLCzVAccMJxs1pnb7woHsNPE49"
+    },
+    {
+      "address": "12PeQoHjfR2FeZxjYxZLNNTTtqFoWxSaPmngZmbhJtQU",
+      "data": "17b7f83760d8ac6056fb7be6e911f610b7255ccbab1959fe8b309caa25ef8a778d5bd6bfae48b4868f5dc7d69f65a6fa63b4ba569365c3170c63687f16ac0eb71e66b30baa5c4fb400000000000000000078c5fb51d1020000000000000000000000000000000000000000000000000000000000000000000000b874036b0000000000000000000000000000000000000000fffc00980d000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "bump": 255,
+        "complete": false,
+        "completedAt": "0",
+        "createdAt": "1795388600",
+        "creator": "AeeEyAgNAjs69JiGdnrwq4QCmQKsoiBTbfh96Nd7MccT",
+        "migrated": false,
+        "migratedAt": "0",
+        "mint": "6rYUbLf7XdhJtFZbqiFM6p5rTPGvetjHDnLdx48snqTT",
+        "pool": "11111111111111111111111111111111",
+        "realSolReserves": "0",
+        "realTokenReserves": "793100000000000",
+        "vaultBump": 252,
+        "vaultReserve": "890880"
+      },
+      "derived": {
+        "exitLoss": {
+          "back": "67417750268",
+          "cost": "85005359057",
+          "loss": "17587608789"
+        }
+      },
+      "kind": "bondingCurve",
+      "label": "A: new, nothing bought",
+      "lamports": "1767840",
+      "owner": "9VGpDVs3XLcqLFGyiztLCzVAccMJxs1pnb7woHsNPE49"
+    },
+    {
+      "address": "6Bj6683fDSu9KcdhCxyLTNeYjtikMigrfeZM63zETdWH",
+      "data": "04b2acc27af315715d87f2f12e32c0be538fb78342e92686c00c916234f30837de56fb7be6e911f610b7255ccbab1959fe8b309caa25ef8a778d5bd6bfae48b48620000000476f6c64656e20416c70686120f09f9a800000000000000000000000000000000a00000047414c50484100000000c800000068747470733a2f2f6578616d706c652e696e76616c69642f616c7068612e6a736f6e00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001fe0102000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001",
+      "decoded": {
+        "mint": "6rYUbLf7XdhJtFZbqiFM6p5rTPGvetjHDnLdx48snqTT",
+        "name": "Golden Alpha 🚀",
+        "symbol": "GALPHA",
+        "updateAuthority": "D2UMsBjUXnBNghTsPHZXDvsU2Kci72K9oH4EBL34soBb",
+        "uri": "https://example.invalid/alpha.json"
+      },
+      "derived": null,
+      "kind": "metadata",
+      "label": "A: a name with a 4-byte character",
+      "lamports": "13733800",
+      "owner": "metaqbxxUerdq28cj1RbAWkYQm3ybzjb6a8bt518x1s"
+    },
+    {
+      "address": "93MJbi7qBiqXgCXjFNZ3eFPvmgSy43xLTmw34KjYhQ8j",
+      "data": "045e4d37d184623d63c37fa56453395890a02ab63d3cb5e73b761e15ad5694f633562f9af5e977037b72b6df19559e781518ce23c0e68f5657bb6a3e7b074cca5820000000476f6c64656e20436861726c69650000000000000000000000000000000000000a00000047434841520000000000c800000068747470733a2f2f6578616d706c652e696e76616c69642f636861726c69652e6a736f6e0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001ff0102000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001",
+      "decoded": {
+        "mint": "6oSAY1JyrSZYvqNNBz7WVUDmbzuaGtbnsC81DETyNWgf",
+        "name": "Golden Charlie",
+        "symbol": "GCHAR",
+        "updateAuthority": "7M7chw7YNzSYwJQYwk9ikoxUavgmDNDk5v1HixdQ8Ur6",
+        "uri": "https://example.invalid/charlie.json"
+      },
+      "derived": null,
+      "kind": "metadata",
+      "label": "C",
+      "lamports": "13733800",
+      "owner": "metaqbxxUerdq28cj1RbAWkYQm3ybzjb6a8bt518x1s"
+    },
+    {
+      "address": "Dm1tE1uxaTAsAqNENv8j1GZyyR2MaKpS9ggAu3RbA7qr",
+      "data": "dbbed53700e3c69a56fb7be6e911f610b7255ccbab1959fe8b309caa25ef8a778d5bd6bfae48b486b874036b0000000080b2e60e0000000000000000000000000000000000000000000000000000000000fd000000000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "bump": 253,
+        "createdAt": "1795388600",
+        "halfSoldSeen": false,
+        "haltSeen": false,
+        "mint": "6rYUbLf7XdhJtFZbqiFM6p5rTPGvetjHDnLdx48snqTT",
+        "noPool": "0",
+        "paidOut": "0",
+        "settledAt": "0",
+        "state": 0,
+        "yesPool": "250000000"
+      },
+      "derived": {
+        "yesShareBps": null
+      },
+      "kind": "market",
+      "label": "A: open, one bet",
+      "lamports": "251670400",
+      "owner": "GUXZRUSoXZegsBm67doqLki8ASVZT9rRmhyYRke1H2ao"
+    },
+    {
+      "address": "AyNq9PidxNuNaWL9wpQ96GmPUASkeUpPVdPPtoAbzbHM",
+      "data": "aabc8fe47a40f7d0bd92cc1dcd505a4e2a6387c459b99f8b130da8b6697f994009099a7668a181f16aec5867f53b91a3ae17f662477bf0514a4a98638b26e12e4c9c6865d4ae2ac980b2e60e000000000000000000000000ff",
+      "decoded": {
+        "bump": 255,
+        "market": "Dm1tE1uxaTAsAqNENv8j1GZyyR2MaKpS9ggAu3RbA7qr",
+        "noAmount": "0",
+        "owner": "8CPEyeMPB4p8dHxEYSFosCGiWcRSon5kXjcXPZDNuDKN",
+        "yesAmount": "250000000"
+      },
+      "derived": null,
+      "kind": "position",
+      "label": "A bettor 1: first bet, YES only",
+      "lamports": "1102360",
+      "owner": "GUXZRUSoXZegsBm67doqLki8ASVZT9rRmhyYRke1H2ao"
+    },
+    {
+      "address": "AyNq9PidxNuNaWL9wpQ96GmPUASkeUpPVdPPtoAbzbHM",
+      "data": "aabc8fe47a40f7d0bd92cc1dcd505a4e2a6387c459b99f8b130da8b6697f994009099a7668a181f16aec5867f53b91a3ae17f662477bf0514a4a98638b26e12e4c9c6865d4ae2ac980b2e60e0000000080f0fa0200000000ff",
+      "decoded": {
+        "bump": 255,
+        "market": "Dm1tE1uxaTAsAqNENv8j1GZyyR2MaKpS9ggAu3RbA7qr",
+        "noAmount": "50000000",
+        "owner": "8CPEyeMPB4p8dHxEYSFosCGiWcRSon5kXjcXPZDNuDKN",
+        "yesAmount": "250000000"
+      },
+      "derived": null,
+      "kind": "position",
+      "label": "A bettor 1: both sides",
+      "lamports": "1102360",
+      "owner": "GUXZRUSoXZegsBm67doqLki8ASVZT9rRmhyYRke1H2ao"
+    },
+    {
+      "address": "Dm1tE1uxaTAsAqNENv8j1GZyyR2MaKpS9ggAu3RbA7qr",
+      "data": "dbbed53700e3c69a56fb7be6e911f610b7255ccbab1959fe8b309caa25ef8a778d5bd6bfae48b486b874036b0000000000ca9a3b0000000080d1f008000000000000000000000000000000000000000000fd000000000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "bump": 253,
+        "createdAt": "1795388600",
+        "halfSoldSeen": false,
+        "haltSeen": false,
+        "mint": "6rYUbLf7XdhJtFZbqiFM6p5rTPGvetjHDnLdx48snqTT",
+        "noPool": "150000000",
+        "paidOut": "0",
+        "settledAt": "0",
+        "state": 0,
+        "yesPool": "1000000000"
+      },
+      "derived": {
+        "yesShareBps": "8695"
+      },
+      "kind": "market",
+      "label": "A: open, YES side exactly 1 SOL",
+      "lamports": "1151670400",
+      "owner": "GUXZRUSoXZegsBm67doqLki8ASVZT9rRmhyYRke1H2ao"
+    },
+    {
+      "address": "12PeQoHjfR2FeZxjYxZLNNTTtqFoWxSaPmngZmbhJtQU",
+      "data": "17b7f83760d8ac6056fb7be6e911f610b7255ccbab1959fe8b309caa25ef8a778d5bd6bfae48b4868f5dc7d69f65a6fa63b4ba569365c3170c63687f16ac0eb71e66b30baa5c4fb4d2383f1804000000aa8be2fda868010000000000000000000000000000000000000000000000000000000000000000000000b874036b0000000000000000000000000000000000000000fffc00980d000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "bump": 255,
+        "complete": false,
+        "completedAt": "0",
+        "createdAt": "1795388600",
+        "creator": "AeeEyAgNAjs69JiGdnrwq4QCmQKsoiBTbfh96Nd7MccT",
+        "migrated": false,
+        "migratedAt": "0",
+        "mint": "6rYUbLf7XdhJtFZbqiFM6p5rTPGvetjHDnLdx48snqTT",
+        "pool": "11111111111111111111111111111111",
+        "realSolReserves": "17586665682",
+        "realTokenReserves": "396549999987626",
+        "vaultBump": 252,
+        "vaultReserve": "890880"
+      },
+      "derived": {
+        "exitLoss": {
+          "back": "55860262049",
+          "cost": "67418693375",
+          "loss": "11558431326"
+        }
+      },
+      "kind": "bondingCurve",
+      "label": "A: half sold, just under half unsold",
+      "lamports": "1767840",
+      "owner": "9VGpDVs3XLcqLFGyiztLCzVAccMJxs1pnb7woHsNPE49"
+    },
+    {
+      "address": "Dm1tE1uxaTAsAqNENv8j1GZyyR2MaKpS9ggAu3RbA7qr",
+      "data": "dbbed53700e3c69a56fb7be6e911f610b7255ccbab1959fe8b309caa25ef8a778d5bd6bfae48b486b874036b0000000000ca9a3b0000000080d1f008000000000000000000000000000000000000000000fd010000000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "bump": 253,
+        "createdAt": "1795388600",
+        "halfSoldSeen": true,
+        "haltSeen": false,
+        "mint": "6rYUbLf7XdhJtFZbqiFM6p5rTPGvetjHDnLdx48snqTT",
+        "noPool": "150000000",
+        "paidOut": "0",
+        "settledAt": "0",
+        "state": 0,
+        "yesPool": "1000000000"
+      },
+      "derived": {
+        "yesShareBps": "8695"
+      },
+      "kind": "market",
+      "label": "A: open, half_sold_seen set",
+      "lamports": "1151670400",
+      "owner": "GUXZRUSoXZegsBm67doqLki8ASVZT9rRmhyYRke1H2ao"
+    },
+    {
+      "address": "12PeQoHjfR2FeZxjYxZLNNTTtqFoWxSaPmngZmbhJtQU",
+      "data": "17b7f83760d8ac6056fb7be6e911f610b7255ccbab1959fe8b309caa25ef8a778d5bd6bfae48b4868f5dc7d69f65a6fa63b4ba569365c3170c63687f16ac0eb71e66b30baa5c4fb48b383f180400000040fef1fda868010000000000000000000000000000000000000000000000000000000000000000000000b874036b0000000000000000000000000000000000000000fffc00980d000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "bump": 255,
+        "complete": false,
+        "completedAt": "0",
+        "createdAt": "1795388600",
+        "creator": "AeeEyAgNAjs69JiGdnrwq4QCmQKsoiBTbfh96Nd7MccT",
+        "migrated": false,
+        "migratedAt": "0",
+        "mint": "6rYUbLf7XdhJtFZbqiFM6p5rTPGvetjHDnLdx48snqTT",
+        "pool": "11111111111111111111111111111111",
+        "realSolReserves": "17586665611",
+        "realTokenReserves": "396550001000000",
+        "vaultBump": 252,
+        "vaultReserve": "890880"
+      },
+      "derived": {
+        "exitLoss": {
+          "back": "55860262098",
+          "cost": "67418693447",
+          "loss": "11558431349"
+        }
+      },
+      "kind": "bondingCurve",
+      "label": "A: back above half after a sale",
+      "lamports": "1767840",
+      "owner": "9VGpDVs3XLcqLFGyiztLCzVAccMJxs1pnb7woHsNPE49"
+    },
+    {
+      "address": "12PeQoHjfR2FeZxjYxZLNNTTtqFoWxSaPmngZmbhJtQU",
+      "data": "17b7f83760d8ac6056fb7be6e911f610b7255ccbab1959fe8b309caa25ef8a778d5bd6bfae48b4868f5dc7d69f65a6fa63b4ba569365c3170c63687f16ac0eb71e66b30baa5c4fb4d2d7b6ca13000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000b874036b00000000a479036b000000000000000000000000fffc00980d000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "bump": 255,
+        "complete": true,
+        "completedAt": "1795389860",
+        "createdAt": "1795388600",
+        "creator": "AeeEyAgNAjs69JiGdnrwq4QCmQKsoiBTbfh96Nd7MccT",
+        "migrated": false,
+        "migratedAt": "0",
+        "mint": "6rYUbLf7XdhJtFZbqiFM6p5rTPGvetjHDnLdx48snqTT",
+        "pool": "11111111111111111111111111111111",
+        "realSolReserves": "85005359058",
+        "realTokenReserves": "0",
+        "vaultBump": 252,
+        "vaultReserve": "890880"
+      },
+      "derived": {
+        "exitLoss": {
+          "back": "0",
+          "cost": "0",
+          "loss": "0"
+        }
+      },
+      "kind": "bondingCurve",
+      "label": "A: sold out",
+      "lamports": "1767840",
+      "owner": "9VGpDVs3XLcqLFGyiztLCzVAccMJxs1pnb7woHsNPE49"
+    },
+    {
+      "address": "Dm1tE1uxaTAsAqNENv8j1GZyyR2MaKpS9ggAu3RbA7qr",
+      "data": "dbbed53700e3c69a56fb7be6e911f610b7255ccbab1959fe8b309caa25ef8a778d5bd6bfae48b486b874036b0000000000ca9a3b0000000080d1f008000000000000000000000000a479036b0000000001fd010000000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "bump": 253,
+        "createdAt": "1795388600",
+        "halfSoldSeen": true,
+        "haltSeen": false,
+        "mint": "6rYUbLf7XdhJtFZbqiFM6p5rTPGvetjHDnLdx48snqTT",
+        "noPool": "150000000",
+        "paidOut": "0",
+        "settledAt": "1795389860",
+        "state": 1,
+        "yesPool": "1000000000"
+      },
+      "derived": {
+        "yesShareBps": "8695"
+      },
+      "kind": "market",
+      "label": "A: settled, YES won",
+      "lamports": "1151670400",
+      "owner": "GUXZRUSoXZegsBm67doqLki8ASVZT9rRmhyYRke1H2ao"
+    },
+    {
+      "address": "12PeQoHjfR2FeZxjYxZLNNTTtqFoWxSaPmngZmbhJtQU",
+      "data": "17b7f83760d8ac6056fb7be6e911f610b7255ccbab1959fe8b309caa25ef8a778d5bd6bfae48b4868f5dc7d69f65a6fa63b4ba569365c3170c63687f16ac0eb71e66b30baa5c4fb4000000000000000000000000000000000101c9bad8b3fe7bb5cc07e5575cc325c187e30ce09d12312996473514a5da44143ab874036b00000000a479036b00000000a979036b00000000fffc00980d000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "bump": 255,
+        "complete": true,
+        "completedAt": "1795389860",
+        "createdAt": "1795388600",
+        "creator": "AeeEyAgNAjs69JiGdnrwq4QCmQKsoiBTbfh96Nd7MccT",
+        "migrated": true,
+        "migratedAt": "1795389865",
+        "mint": "6rYUbLf7XdhJtFZbqiFM6p5rTPGvetjHDnLdx48snqTT",
+        "pool": "EaUCKnR1if1iMe62zGvxpPiGm7FHjE7BBYbZQmeJanEV",
+        "realSolReserves": "0",
+        "realTokenReserves": "0",
+        "vaultBump": 252,
+        "vaultReserve": "890880"
+      },
+      "derived": {
+        "exitLoss": {
+          "back": "0",
+          "cost": "0",
+          "loss": "0"
+        }
+      },
+      "kind": "bondingCurve",
+      "label": "A: migrated to Raydium",
+      "lamports": "1767840",
+      "owner": "9VGpDVs3XLcqLFGyiztLCzVAccMJxs1pnb7woHsNPE49"
+    },
+    {
+      "address": "AyNq9PidxNuNaWL9wpQ96GmPUASkeUpPVdPPtoAbzbHM",
+      "data": "aabc8fe47a40f7d0bd92cc1dcd505a4e2a6387c459b99f8b130da8b6697f994009099a7668a181f16aec5867f53b91a3ae17f662477bf0514a4a98638b26e12e4c9c6865d4ae2ac980b2e60e0000000080f0fa0200000000ff",
+      "decoded": {
+        "bump": 255,
+        "market": "Dm1tE1uxaTAsAqNENv8j1GZyyR2MaKpS9ggAu3RbA7qr",
+        "noAmount": "50000000",
+        "owner": "8CPEyeMPB4p8dHxEYSFosCGiWcRSon5kXjcXPZDNuDKN",
+        "yesAmount": "250000000"
+      },
+      "derived": null,
+      "kind": "position",
+      "label": "A bettor 1: both sides, YES won, before the claim",
+      "lamports": "1102360",
+      "owner": "GUXZRUSoXZegsBm67doqLki8ASVZT9rRmhyYRke1H2ao"
+    },
+    {
+      "address": "Dm1tE1uxaTAsAqNENv8j1GZyyR2MaKpS9ggAu3RbA7qr",
+      "data": "dbbed53700e3c69a56fb7be6e911f610b7255ccbab1959fe8b309caa25ef8a778d5bd6bfae48b486b874036b0000000000ca9a3b0000000080d1f008000000007f9b8b4400000000a479036b0000000001fd010000000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "bump": 253,
+        "createdAt": "1795388600",
+        "halfSoldSeen": true,
+        "haltSeen": false,
+        "mint": "6rYUbLf7XdhJtFZbqiFM6p5rTPGvetjHDnLdx48snqTT",
+        "noPool": "150000000",
+        "paidOut": "1149999999",
+        "settledAt": "1795389860",
+        "state": 1,
+        "yesPool": "1000000000"
+      },
+      "derived": {
+        "yesShareBps": "8695"
+      },
+      "kind": "market",
+      "label": "A: settled, YES won, every position claimed",
+      "lamports": "1670401",
+      "owner": "GUXZRUSoXZegsBm67doqLki8ASVZT9rRmhyYRke1H2ao"
+    },
+    {
+      "address": "5wBefvSxRfZwUdLc6xqJMgp971zNr2jzLcsnKVcfBVQT",
+      "data": "dbbed53700e3c69a562f9af5e977037b72b6df19559e781518ce23c0e68f5657bb6a3e7b074cca58b874036b0000000000879303000000000000000000000000000000000000000018c9036b0000000003fa000000000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "bump": 250,
+        "createdAt": "1795388600",
+        "halfSoldSeen": false,
+        "haltSeen": false,
+        "mint": "6oSAY1JyrSZYvqNNBz7WVUDmbzuaGtbnsC81DETyNWgf",
+        "noPool": "0",
+        "paidOut": "0",
+        "settledAt": "1795410200",
+        "state": 3,
+        "yesPool": "60000000"
+      },
+      "derived": {
+        "yesShareBps": null
+      },
+      "kind": "market",
+      "label": "C: cancelled, one side had no bets",
+      "lamports": "61670400",
+      "owner": "GUXZRUSoXZegsBm67doqLki8ASVZT9rRmhyYRke1H2ao"
+    },
+    {
+      "address": "5NoisFZYyneddGpLAWiB2UibzS5ybtTZkE2Np1GAcpbS",
+      "data": "04c26273627496376d719e152ba1d71d6edf4fd338a8289249ed2385f8a1e8f8eaa409a7f77923a30f95ff00c02ec628c888962b0c9ff3e5f6072d594fe0b7914c20000000476f6c64656e20427261766f3a207468697274792d74776f20627974657321210a00000047425241564f31323334c80000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001fe0102000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001",
+      "decoded": {
+        "mint": "C3LQLX918oRUnKrXopqug3mRoxwaaSw4mqJc9ZELvu79",
+        "name": "Golden Bravo: thirty-two bytes!!",
+        "symbol": "GBRAVO1234",
+        "updateAuthority": "E5oAVdR3NqVRuw1BkQczrMmtebUAZbWAJW3H9hFEvaVP",
+        "uri": ""
+      },
+      "derived": null,
+      "kind": "metadata",
+      "label": "B: longest name and symbol, empty link",
+      "lamports": "13733800",
+      "owner": "metaqbxxUerdq28cj1RbAWkYQm3ybzjb6a8bt518x1s"
+    },
+    {
+      "address": "AMx31CVv9RgtQ5H1cYyTL1XkFkPQhjoAyEZhXZAEpERq",
+      "data": "17b7f83760d8ac60a409a7f77923a30f95ff00c02ec628c888962b0c9ff3e5f6072d594fe0b7914c2c16a6622410e0034d64678df50c7b64ada98afa777e9304d11d58fe076f9a1c8033023b000000005932cc0d25b2020000000000000000000000000000000000000000000000000000000000000000000000b874036b0000000000000000000000000000000000000000fdfa00980d000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "bump": 253,
+        "complete": false,
+        "completedAt": "0",
+        "createdAt": "1795388600",
+        "creator": "3y6yHVMvJ8sexSErXvre9A2L7VvSLpaJYNmTcSmbDMvB",
+        "migrated": false,
+        "migratedAt": "0",
+        "mint": "C3LQLX918oRUnKrXopqug3mRoxwaaSw4mqJc9ZELvu79",
+        "pool": "11111111111111111111111111111111",
+        "realSolReserves": "990000000",
+        "realTokenReserves": "758822168441433",
+        "vaultBump": 250,
+        "vaultReserve": "890880"
+      },
+      "derived": {
+        "exitLoss": {
+          "back": "66793486777",
+          "cost": "84015359057",
+          "loss": "17221872280"
+        }
+      },
+      "kind": "bondingCurve",
+      "label": "B: after one purchase",
+      "lamports": "1767840",
+      "owner": "9VGpDVs3XLcqLFGyiztLCzVAccMJxs1pnb7woHsNPE49"
+    },
+    {
+      "address": "8gC7nPkuFbLD2Bnf8wGmqdLk8c6T63AVQPicY4PFHG73",
+      "data": "dbbed53700e3c69aa409a7f77923a30f95ff00c02ec628c888962b0c9ff3e5f6072d594fe0b7914cb874036b0000000000c2eb0b0000000080b2e60e000000000000000000000000000000000000000000ff000000000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "bump": 255,
+        "createdAt": "1795388600",
+        "halfSoldSeen": false,
+        "haltSeen": false,
+        "mint": "C3LQLX918oRUnKrXopqug3mRoxwaaSw4mqJc9ZELvu79",
+        "noPool": "250000000",
+        "paidOut": "0",
+        "settledAt": "0",
+        "state": 0,
+        "yesPool": "200000000"
+      },
+      "derived": {
+        "yesShareBps": "4444"
+      },
+      "kind": "market",
+      "label": "B: open, both sides",
+      "lamports": "451670400",
+      "owner": "GUXZRUSoXZegsBm67doqLki8ASVZT9rRmhyYRke1H2ao"
+    },
+    {
+      "address": "B92QEgtx8vQQApvJE4PKnKaBv3ku4pMcvQMNauimkFZ4",
+      "data": "aabc8fe47a40f7d0720c07ae61ce9b75e54817f86c76b995a17af2ea72f2951858d5c17d2ad930dae32c5ba2e4af52b9558310438e155ce2fec195cad23ccc6b96e0d915a9889a16000000000000000000e1f50500000000fd",
+      "decoded": {
+        "bump": 253,
+        "market": "8gC7nPkuFbLD2Bnf8wGmqdLk8c6T63AVQPicY4PFHG73",
+        "noAmount": "100000000",
+        "owner": "GHnn7VSvGqDXpbf2CpQH51Deek4gV5Bjd8YYBEck6VRX",
+        "yesAmount": "0"
+      },
+      "derived": null,
+      "kind": "position",
+      "label": "B bettor 3: NO only",
+      "lamports": "1102360",
+      "owner": "GUXZRUSoXZegsBm67doqLki8ASVZT9rRmhyYRke1H2ao"
+    },
+    {
+      "address": "8gC7nPkuFbLD2Bnf8wGmqdLk8c6T63AVQPicY4PFHG73",
+      "data": "dbbed53700e3c69aa409a7f77923a30f95ff00c02ec628c888962b0c9ff3e5f6072d594fe0b7914cb874036b0000000000c2eb0b0000000080b2e60e00000000000000000000000074c6046b0000000002ff000000000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "bump": 255,
+        "createdAt": "1795388600",
+        "halfSoldSeen": false,
+        "haltSeen": false,
+        "mint": "C3LQLX918oRUnKrXopqug3mRoxwaaSw4mqJc9ZELvu79",
+        "noPool": "250000000",
+        "paidOut": "0",
+        "settledAt": "1795475060",
+        "state": 2,
+        "yesPool": "200000000"
+      },
+      "derived": {
+        "yesShareBps": "4444"
+      },
+      "kind": "market",
+      "label": "B: settled, NO won",
+      "lamports": "451670400",
+      "owner": "GUXZRUSoXZegsBm67doqLki8ASVZT9rRmhyYRke1H2ao"
+    },
+    {
+      "address": "AMx31CVv9RgtQ5H1cYyTL1XkFkPQhjoAyEZhXZAEpERq",
+      "data": "17b7f83760d8ac60a409a7f77923a30f95ff00c02ec628c888962b0c9ff3e5f6072d594fe0b7914c2c16a6622410e0034d64678df50c7b64ada98afa777e9304d11d58fe076f9a1c303ae9260000000090491f5d89bc020000000000000000000000000000000000000000000000000000000000000000000000b874036b0000000000000000000000000000000000000000fdfa00980d000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "bump": 253,
+        "complete": false,
+        "completedAt": "0",
+        "createdAt": "1795388600",
+        "creator": "3y6yHVMvJ8sexSErXvre9A2L7VvSLpaJYNmTcSmbDMvB",
+        "migrated": false,
+        "migratedAt": "0",
+        "mint": "C3LQLX918oRUnKrXopqug3mRoxwaaSw4mqJc9ZELvu79",
+        "pool": "11111111111111111111111111111111",
+        "realSolReserves": "652818992",
+        "realTokenReserves": "770248112294288",
+        "vaultBump": 250,
+        "vaultReserve": "890880"
+      },
+      "derived": {
+        "exitLoss": {
+          "back": "67006441017",
+          "cost": "84352540069",
+          "loss": "17346099052"
+        }
+      },
+      "kind": "bondingCurve",
+      "label": "B: never sold out, after the 24 hours",
+      "lamports": "1767840",
+      "owner": "9VGpDVs3XLcqLFGyiztLCzVAccMJxs1pnb7woHsNPE49"
+    },
+    {
+      "address": "8gC7nPkuFbLD2Bnf8wGmqdLk8c6T63AVQPicY4PFHG73",
+      "data": "dbbed53700e3c69aa409a7f77923a30f95ff00c02ec628c888962b0c9ff3e5f6072d594fe0b7914cb874036b0000000000c2eb0b0000000080b2e60e000000008074d21a0000000074c6046b0000000002ff000000000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "bump": 255,
+        "createdAt": "1795388600",
+        "halfSoldSeen": false,
+        "haltSeen": false,
+        "mint": "C3LQLX918oRUnKrXopqug3mRoxwaaSw4mqJc9ZELvu79",
+        "noPool": "250000000",
+        "paidOut": "450000000",
+        "settledAt": "1795475060",
+        "state": 2,
+        "yesPool": "200000000"
+      },
+      "derived": {
+        "yesShareBps": "4444"
+      },
+      "kind": "market",
+      "label": "B: settled, NO won, every position claimed",
+      "lamports": "1670400",
+      "owner": "GUXZRUSoXZegsBm67doqLki8ASVZT9rRmhyYRke1H2ao"
+    },
+    {
+      "address": "2abTYDBvj8ZULr6FebKnTJxTqjYSdGp7TUry2gtVez2U",
+      "data": "9b0caae01efacc82a8bc2e7876a8f9e2651a484aa379229edb826762abf67f0859b5743906afd94d0000000000000000000000000000000000000000000000000000000000000000bbf507c2077adf08c9574920b838469c23747ec167470e6819949a0c47ccf606b3213fba8bf9c87fa91e47819628c383e00bea7e98c7a03e03ba1069cfc3f6f3640080b2e60e0000000001fffe4083036b00000000000000000000000000000000000000000000000000000000000000000000000000000000000000007e14f356977e536b624ba6a979b2985a18447f6b465e3e65152ed6755a9928d2000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "admin": "CMfvULV1n2gMmuY8UpgwzRKp4AQYm5K5dz93MqpuqvSG",
+        "bump": 255,
+        "fallbackAmmConfig": "11111111111111111111111111111111",
+        "feeBps": 100,
+        "feeRecipient": "DehwqkDgW8UCQ3Wz4VhVahgBfE1TqwyUB4RwfrGBcj2m",
+        "feeVaultBump": 254,
+        "graduationHoldUntil": "0",
+        "guardian": "9VAu8AbDQkwnaXZ7bNCRtU2o8B2jackyyQDaRTE7ebZ3",
+        "migrationFee": "250000000",
+        "paused": true,
+        "pausedAt": "1795392320",
+        "pendingAdmin": "11111111111111111111111111111111",
+        "pendingFeeRecipient": "11111111111111111111111111111111",
+        "raydiumAmmConfig": "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2",
+        "resumeAt": "0"
+      },
+      "derived": {
+        "graduationsOnHold": false,
+        "now": "1795392320",
+        "tradingPaused": true
+      },
+      "kind": "launchpadConfig",
+      "label": "paused",
+      "lamports": "2057400",
+      "owner": "9VGpDVs3XLcqLFGyiztLCzVAccMJxs1pnb7woHsNPE49"
+    },
+    {
+      "address": "EqywLzzTg3gzHAHTxXQJPTB9icY4inMp1YwbVkAcFWfS",
+      "data": "dbbed53700e3c69aed502ef6c6c3f060c7330658d2b70396aa2ecf31f0143255a6fc611bb4b6a786b874036b0000000000e1f5050000000000e1f505000000000000000000000000000000000000000000ff000100000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "bump": 255,
+        "createdAt": "1795388600",
+        "halfSoldSeen": false,
+        "haltSeen": true,
+        "mint": "GyNYGGcLgmFTmvzCiaTmW25uXqUZN5McWqw15XwAixRb",
+        "noPool": "100000000",
+        "paidOut": "0",
+        "settledAt": "0",
+        "state": 0,
+        "yesPool": "100000000"
+      },
+      "derived": {
+        "yesShareBps": "5000"
+      },
+      "kind": "market",
+      "label": "D: open, halt_seen set",
+      "lamports": "201670400",
+      "owner": "GUXZRUSoXZegsBm67doqLki8ASVZT9rRmhyYRke1H2ao"
+    },
+    {
+      "address": "2abTYDBvj8ZULr6FebKnTJxTqjYSdGp7TUry2gtVez2U",
+      "data": "9b0caae01efacc82a8bc2e7876a8f9e2651a484aa379229edb826762abf67f0859b5743906afd94d0000000000000000000000000000000000000000000000000000000000000000bbf507c2077adf08c9574920b838469c23747ec167470e6819949a0c47ccf606b3213fba8bf9c87fa91e47819628c383e00bea7e98c7a03e03ba1069cfc3f6f3640080b2e60e0000000000fffe4083036b000000005091036b0000000000000000000000000000000000000000000000000000000000000000000000007e14f356977e536b624ba6a979b2985a18447f6b465e3e65152ed6755a9928d2000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "admin": "CMfvULV1n2gMmuY8UpgwzRKp4AQYm5K5dz93MqpuqvSG",
+        "bump": 255,
+        "fallbackAmmConfig": "11111111111111111111111111111111",
+        "feeBps": 100,
+        "feeRecipient": "DehwqkDgW8UCQ3Wz4VhVahgBfE1TqwyUB4RwfrGBcj2m",
+        "feeVaultBump": 254,
+        "graduationHoldUntil": "0",
+        "guardian": "9VAu8AbDQkwnaXZ7bNCRtU2o8B2jackyyQDaRTE7ebZ3",
+        "migrationFee": "250000000",
+        "paused": false,
+        "pausedAt": "1795392320",
+        "pendingAdmin": "11111111111111111111111111111111",
+        "pendingFeeRecipient": "11111111111111111111111111111111",
+        "raydiumAmmConfig": "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2",
+        "resumeAt": "1795395920"
+      },
+      "derived": {
+        "graduationsOnHold": false,
+        "now": "1795392320",
+        "tradingPaused": true
+      },
+      "kind": "launchpadConfig",
+      "label": "unpause scheduled: trading resumes in an hour",
+      "lamports": "2057400",
+      "owner": "9VGpDVs3XLcqLFGyiztLCzVAccMJxs1pnb7woHsNPE49"
+    },
+    {
+      "address": "2abTYDBvj8ZULr6FebKnTJxTqjYSdGp7TUry2gtVez2U",
+      "data": "9b0caae01efacc82a8bc2e7876a8f9e2651a484aa379229edb826762abf67f0859b5743906afd94d0000000000000000000000000000000000000000000000000000000000000000bbf507c2077adf08c9574920b838469c23747ec167470e6819949a0c47ccf606b3213fba8bf9c87fa91e47819628c383e00bea7e98c7a03e03ba1069cfc3f6f3640080b2e60e0000000000fffe4083036b000000005091036b0000000000000000000000000000000000000000000000000000000000000000000000007e14f356977e536b624ba6a979b2985a18447f6b465e3e65152ed6755a9928d2000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "admin": "CMfvULV1n2gMmuY8UpgwzRKp4AQYm5K5dz93MqpuqvSG",
+        "bump": 255,
+        "fallbackAmmConfig": "11111111111111111111111111111111",
+        "feeBps": 100,
+        "feeRecipient": "DehwqkDgW8UCQ3Wz4VhVahgBfE1TqwyUB4RwfrGBcj2m",
+        "feeVaultBump": 254,
+        "graduationHoldUntil": "0",
+        "guardian": "9VAu8AbDQkwnaXZ7bNCRtU2o8B2jackyyQDaRTE7ebZ3",
+        "migrationFee": "250000000",
+        "paused": false,
+        "pausedAt": "1795392320",
+        "pendingAdmin": "11111111111111111111111111111111",
+        "pendingFeeRecipient": "11111111111111111111111111111111",
+        "raydiumAmmConfig": "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2",
+        "resumeAt": "1795395920"
+      },
+      "derived": {
+        "graduationsOnHold": false,
+        "now": "1795395920",
+        "tradingPaused": false
+      },
+      "kind": "launchpadConfig",
+      "label": "after the pause ended",
+      "lamports": "2057400",
+      "owner": "9VGpDVs3XLcqLFGyiztLCzVAccMJxs1pnb7woHsNPE49"
+    },
+    {
+      "address": "2abTYDBvj8ZULr6FebKnTJxTqjYSdGp7TUry2gtVez2U",
+      "data": "9b0caae01efacc82a8bc2e7876a8f9e2651a484aa379229edb826762abf67f0859b5743906afd94d0000000000000000000000000000000000000000000000000000000000000000bbf507c2077adf08c9574920b838469c23747ec167470e6819949a0c47ccf606b3213fba8bf9c87fa91e47819628c383e00bea7e98c7a03e03ba1069cfc3f6f3640080b2e60e0000000000fffe4083036b000000005091036b0000000000000000000000000000000000000000000000000000000000000000000000007e14f356977e536b624ba6a979b2985a18447f6b465e3e65152ed6755a9928d24886076b0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "admin": "CMfvULV1n2gMmuY8UpgwzRKp4AQYm5K5dz93MqpuqvSG",
+        "bump": 255,
+        "fallbackAmmConfig": "11111111111111111111111111111111",
+        "feeBps": 100,
+        "feeRecipient": "DehwqkDgW8UCQ3Wz4VhVahgBfE1TqwyUB4RwfrGBcj2m",
+        "feeVaultBump": 254,
+        "graduationHoldUntil": "1795655240",
+        "guardian": "9VAu8AbDQkwnaXZ7bNCRtU2o8B2jackyyQDaRTE7ebZ3",
+        "migrationFee": "250000000",
+        "paused": false,
+        "pausedAt": "1795392320",
+        "pendingAdmin": "11111111111111111111111111111111",
+        "pendingFeeRecipient": "11111111111111111111111111111111",
+        "raydiumAmmConfig": "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2",
+        "resumeAt": "1795395920"
+      },
+      "derived": {
+        "graduationsOnHold": true,
+        "now": "1795396040",
+        "tradingPaused": false
+      },
+      "kind": "launchpadConfig",
+      "label": "graduation hold by the admin",
+      "lamports": "2057400",
+      "owner": "9VGpDVs3XLcqLFGyiztLCzVAccMJxs1pnb7woHsNPE49"
+    },
+    {
+      "address": "2abTYDBvj8ZULr6FebKnTJxTqjYSdGp7TUry2gtVez2U",
+      "data": "9b0caae01efacc82a8bc2e7876a8f9e2651a484aa379229edb826762abf67f0859b5743906afd94d0000000000000000000000000000000000000000000000000000000000000000bbf507c2077adf08c9574920b838469c23747ec167470e6819949a0c47ccf606b3213fba8bf9c87fa91e47819628c383e00bea7e98c7a03e03ba1069cfc3f6f3640080b2e60e0000000000fffe4083036b000000005091036b0000000000000000000000000000000000000000000000000000000000000000000000007e14f356977e536b624ba6a979b2985a18447f6b465e3e65152ed6755a9928d2000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "admin": "CMfvULV1n2gMmuY8UpgwzRKp4AQYm5K5dz93MqpuqvSG",
+        "bump": 255,
+        "fallbackAmmConfig": "11111111111111111111111111111111",
+        "feeBps": 100,
+        "feeRecipient": "DehwqkDgW8UCQ3Wz4VhVahgBfE1TqwyUB4RwfrGBcj2m",
+        "feeVaultBump": 254,
+        "graduationHoldUntil": "0",
+        "guardian": "9VAu8AbDQkwnaXZ7bNCRtU2o8B2jackyyQDaRTE7ebZ3",
+        "migrationFee": "250000000",
+        "paused": false,
+        "pausedAt": "1795392320",
+        "pendingAdmin": "11111111111111111111111111111111",
+        "pendingFeeRecipient": "11111111111111111111111111111111",
+        "raydiumAmmConfig": "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2",
+        "resumeAt": "1795395920"
+      },
+      "derived": {
+        "graduationsOnHold": false,
+        "now": "1795396040",
+        "tradingPaused": false
+      },
+      "kind": "launchpadConfig",
+      "label": "hold released by the admin",
+      "lamports": "2057400",
+      "owner": "9VGpDVs3XLcqLFGyiztLCzVAccMJxs1pnb7woHsNPE49"
+    },
+    {
+      "address": "2abTYDBvj8ZULr6FebKnTJxTqjYSdGp7TUry2gtVez2U",
+      "data": "9b0caae01efacc82a8bc2e7876a8f9e2651a484aa379229edb826762abf67f0859b5743906afd94d0000000000000000000000000000000000000000000000000000000000000000bbf507c2077adf08c9574920b838469c23747ec167470e6819949a0c47ccf606b3213fba8bf9c87fa91e47819628c383e00bea7e98c7a03e03ba1069cfc3f6f3640080b2e60e0000000000fffe4083036b000000005091036b0000000000000000000000000000000000000000000000000000000000000000000000007e14f356977e536b624ba6a979b2985a18447f6b465e3e65152ed6755a9928d28486076b0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "admin": "CMfvULV1n2gMmuY8UpgwzRKp4AQYm5K5dz93MqpuqvSG",
+        "bump": 255,
+        "fallbackAmmConfig": "11111111111111111111111111111111",
+        "feeBps": 100,
+        "feeRecipient": "DehwqkDgW8UCQ3Wz4VhVahgBfE1TqwyUB4RwfrGBcj2m",
+        "feeVaultBump": 254,
+        "graduationHoldUntil": "1795655300",
+        "guardian": "9VAu8AbDQkwnaXZ7bNCRtU2o8B2jackyyQDaRTE7ebZ3",
+        "migrationFee": "250000000",
+        "paused": false,
+        "pausedAt": "1795392320",
+        "pendingAdmin": "11111111111111111111111111111111",
+        "pendingFeeRecipient": "11111111111111111111111111111111",
+        "raydiumAmmConfig": "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2",
+        "resumeAt": "1795395920"
+      },
+      "derived": {
+        "graduationsOnHold": true,
+        "now": "1795396100",
+        "tradingPaused": false
+      },
+      "kind": "launchpadConfig",
+      "label": "graduation hold by the guardian",
+      "lamports": "2057400",
+      "owner": "9VGpDVs3XLcqLFGyiztLCzVAccMJxs1pnb7woHsNPE49"
+    },
+    {
+      "address": "7EB2eudiuXiQoj8dwCQLDvWKjNRfFkvBuX51dDNQiCyU",
+      "data": "dbbed53700e3c69a73ce67c6f1e92bcb51619e00a2d4afe6be6117abac56c7cc3cd65cccb88e1f9d8c91036b0000000080f0fa020000000080f0fa02000000000000000000000000000000000000000000fd000100000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "bump": 253,
+        "createdAt": "1795395980",
+        "halfSoldSeen": false,
+        "haltSeen": true,
+        "mint": "8o4S1aYxXzFRfFbD64T5w4uFSnKpYzLxqs6rr8SxmR5e",
+        "noPool": "50000000",
+        "paidOut": "0",
+        "settledAt": "0",
+        "state": 0,
+        "yesPool": "50000000"
+      },
+      "derived": {
+        "yesShareBps": "5000"
+      },
+      "kind": "market",
+      "label": "E: open, halt_seen set",
+      "lamports": "101670400",
+      "owner": "GUXZRUSoXZegsBm67doqLki8ASVZT9rRmhyYRke1H2ao"
+    },
+    {
+      "address": "EqywLzzTg3gzHAHTxXQJPTB9icY4inMp1YwbVkAcFWfS",
+      "data": "dbbed53700e3c69aed502ef6c6c3f060c7330658d2b70396aa2ecf31f0143255a6fc611bb4b6a786b874036b0000000000e1f5050000000000e1f50500000000000000000000000074c6046b0000000004ff000100000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "bump": 255,
+        "createdAt": "1795388600",
+        "halfSoldSeen": false,
+        "haltSeen": true,
+        "mint": "GyNYGGcLgmFTmvzCiaTmW25uXqUZN5McWqw15XwAixRb",
+        "noPool": "100000000",
+        "paidOut": "0",
+        "settledAt": "1795475060",
+        "state": 4,
+        "yesPool": "100000000"
+      },
+      "derived": {
+        "yesShareBps": "5000"
+      },
+      "kind": "market",
+      "label": "D: cancelled, launchpad halted",
+      "lamports": "201670400",
+      "owner": "GUXZRUSoXZegsBm67doqLki8ASVZT9rRmhyYRke1H2ao"
+    },
+    {
+      "address": "7kywGGuZ4V3UEKFbHXFkPU1ozUA4wdL1UgX5BrSh13ak",
+      "data": "dbbed53700e3c69a7c3d3e3350d915efc8401dbe2c8d3c092e72d1704c9c727f7775a907fa7e2f38b874036b0000000080f0fa020000000080f0fa0200000000000000000000000074c6046b0000000004fb000000000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "bump": 251,
+        "createdAt": "1795388600",
+        "halfSoldSeen": false,
+        "haltSeen": false,
+        "mint": "9Myiek3fLGPMUeKVH1ErAuRR1dqS6MGvvpMToRqf8eM5",
+        "noPool": "50000000",
+        "paidOut": "0",
+        "settledAt": "1795475060",
+        "state": 4,
+        "yesPool": "50000000"
+      },
+      "derived": {
+        "yesShareBps": "5000"
+      },
+      "kind": "market",
+      "label": "D2: cancelled, launchpad halted, no mark",
+      "lamports": "101670400",
+      "owner": "GUXZRUSoXZegsBm67doqLki8ASVZT9rRmhyYRke1H2ao"
+    },
+    {
+      "address": "7EB2eudiuXiQoj8dwCQLDvWKjNRfFkvBuX51dDNQiCyU",
+      "data": "dbbed53700e3c69a73ce67c6f1e92bcb51619e00a2d4afe6be6117abac56c7cc3cd65cccb88e1f9d8c91036b0000000080f0fa020000000080f0fa020000000000e1f5050000000048e3046b0000000004fd000100000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "bump": 253,
+        "createdAt": "1795395980",
+        "halfSoldSeen": false,
+        "haltSeen": true,
+        "mint": "8o4S1aYxXzFRfFbD64T5w4uFSnKpYzLxqs6rr8SxmR5e",
+        "noPool": "50000000",
+        "paidOut": "100000000",
+        "settledAt": "1795482440",
+        "state": 4,
+        "yesPool": "50000000"
+      },
+      "derived": {
+        "yesShareBps": "5000"
+      },
+      "kind": "market",
+      "label": "E: cancelled, launchpad halted, every position claimed",
+      "lamports": "1670400",
+      "owner": "GUXZRUSoXZegsBm67doqLki8ASVZT9rRmhyYRke1H2ao"
+    },
+    {
+      "address": "7MjZpNagiiAucL9nj6zXdgyAnJx4oHqdHm7mxkrcDtja",
+      "data": "17b7f83760d8ac609c1e702aba290a5499ef8156bd6307055157eef58ca3928b95e3e3233fd718af8522d446bf154be61424f63482a20f6965d1c9ced0426e67c6a5b0bc6a240aa6d1d7b6ca13000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000b874036b00000000b874036b000000000000000000000000fffd00980d000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "bump": 255,
+        "complete": true,
+        "completedAt": "1795388600",
+        "createdAt": "1795388600",
+        "creator": "9xi2ZaqNVuArfFpVy3PzHrQtR91sLE2Mok7kzaspyJt5",
+        "migrated": false,
+        "migratedAt": "0",
+        "mint": "BWRXBz6UyTwMfrrecxm9rRAPN6WGt3BsMDBMDN7Rvj9p",
+        "pool": "11111111111111111111111111111111",
+        "realSolReserves": "85005359057",
+        "realTokenReserves": "0",
+        "vaultBump": 253,
+        "vaultReserve": "890880"
+      },
+      "derived": {
+        "exitLoss": {
+          "back": "0",
+          "cost": "0",
+          "loss": "0"
+        }
+      },
+      "kind": "bondingCurve",
+      "label": "sold out in one purchase",
+      "lamports": "1767840",
+      "owner": "9VGpDVs3XLcqLFGyiztLCzVAccMJxs1pnb7woHsNPE49"
+    },
+    {
+      "address": "2abTYDBvj8ZULr6FebKnTJxTqjYSdGp7TUry2gtVez2U",
+      "data": "9b0caae01efacc8223a176f5eab1b17556085f0d1c826fe4bbd95ef796aa2c5502e40070d16d323f000000000000000000000000000000000000000000000000000000000000000023a176f5eab1b17556085f0d1c826fe4bbd95ef796aa2c5502e40070d16d323fb3213fba8bf9c87fa91e47819628c383e00bea7e98c7a03e03ba1069cfc3f6f3c80000ca9a3b0000000000fffe0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "admin": "3Q653B7uP6f6ghYEpB6dSCuLdt8X6sPus3fNQAvgR4yL",
+        "bump": 255,
+        "fallbackAmmConfig": "11111111111111111111111111111111",
+        "feeBps": 200,
+        "feeRecipient": "3Q653B7uP6f6ghYEpB6dSCuLdt8X6sPus3fNQAvgR4yL",
+        "feeVaultBump": 254,
+        "graduationHoldUntil": "0",
+        "guardian": "11111111111111111111111111111111",
+        "migrationFee": "1000000000",
+        "paused": false,
+        "pausedAt": "0",
+        "pendingAdmin": "11111111111111111111111111111111",
+        "pendingFeeRecipient": "11111111111111111111111111111111",
+        "raydiumAmmConfig": "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2",
+        "resumeAt": "0"
+      },
+      "derived": {
+        "graduationsOnHold": false,
+        "now": "1795388600",
+        "tradingPaused": false
+      },
+      "kind": "launchpadConfig",
+      "label": "fresh: 2% fee, 1 SOL migration fee, no hand-over, no guardian",
+      "lamports": "2057400",
+      "owner": "9VGpDVs3XLcqLFGyiztLCzVAccMJxs1pnb7woHsNPE49"
+    },
+    {
+      "address": "CZdodNAatPxnnEFhQRcRr485UKNFxpyQXKfkCBb8DTnK",
+      "data": "dbbed53700e3c69ab702fc4455d0af79ac4a88daf83bdef6d3b5d7e9f36c7ddc7e1fd578c8aa262a8f37186b0000000000e1f5050000000000e1f505000000000000000000000000000000000000000000ff000000000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "bump": 255,
+        "createdAt": "1796749199",
+        "halfSoldSeen": false,
+        "haltSeen": false,
+        "mint": "DKQFSfcrcG24b34x6GCpVeRmc1iQKVL5LeM69LtnVMM3",
+        "noPool": "100000000",
+        "paidOut": "0",
+        "settledAt": "0",
+        "state": 0,
+        "yesPool": "100000000"
+      },
+      "derived": {
+        "yesShareBps": "5000"
+      },
+      "kind": "market",
+      "label": "G: open, both sides, created one second before the change",
+      "lamports": "201670400",
+      "owner": "GUXZRUSoXZegsBm67doqLki8ASVZT9rRmhyYRke1H2ao"
+    },
+    {
+      "address": "F34YaAnR9G2mbiAe6Yw9frp8aJ9hn68vFMFgUEyqeCnW",
+      "data": "dbbed53700e3c69a090b3ac178a4e4645088c94c107c694bedd4fc0f02dbdebff45889c24c6e718f9037186b0000000000e1f5050000000000e1f505000000000000000000000000000000000000000000fe000000000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "bump": 254,
+        "createdAt": "1796749200",
+        "halfSoldSeen": false,
+        "haltSeen": false,
+        "mint": "cJbqpb5eSCJmQS5Jj51RMWgNjAgFbdTQzbH9UcWDp8E",
+        "noPool": "100000000",
+        "paidOut": "0",
+        "settledAt": "0",
+        "state": 0,
+        "yesPool": "100000000"
+      },
+      "derived": {
+        "yesShareBps": "5000"
+      },
+      "kind": "market",
+      "label": "H: open, both sides, created at the change",
+      "lamports": "201670400",
+      "owner": "GUXZRUSoXZegsBm67doqLki8ASVZT9rRmhyYRke1H2ao"
+    },
+    {
+      "address": "CZdodNAatPxnnEFhQRcRr485UKNFxpyQXKfkCBb8DTnK",
+      "data": "dbbed53700e3c69ab702fc4455d0af79ac4a88daf83bdef6d3b5d7e9f36c7ddc7e1fd578c8aa262a8f37186b0000000000e1f5050000000000e1f5050000000000000000000000004b89196b0000000002ff000000000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "bump": 255,
+        "createdAt": "1796749199",
+        "halfSoldSeen": false,
+        "haltSeen": false,
+        "mint": "DKQFSfcrcG24b34x6GCpVeRmc1iQKVL5LeM69LtnVMM3",
+        "noPool": "100000000",
+        "paidOut": "0",
+        "settledAt": "1796835659",
+        "state": 2,
+        "yesPool": "100000000"
+      },
+      "derived": {
+        "yesShareBps": "5000"
+      },
+      "kind": "market",
+      "label": "G: settled, NO won after its 24 hours",
+      "lamports": "201670400",
+      "owner": "GUXZRUSoXZegsBm67doqLki8ASVZT9rRmhyYRke1H2ao"
+    },
+    {
+      "address": "GZGVW14cS7TXM4wjpzJd3z4GE2bZarmrfS5pfLL8KRPE",
+      "data": "17b7f83760d8ac604dcca82b7b0264c4d22c13b28cb63db31ffdb4267aba93532be1c4e484524de15f2565f4cf88d3c062563ec63362fefbf97ef5cefcf9bb30e6cd97ae7119f0fdd1d7b6ca130000000000000000000000010000000000000000000000000000000000000000000000000000000000000000009037186b0000000090da1a6b000000000000000000000000feff00980d000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "bump": 254,
+        "complete": true,
+        "completedAt": "1796922000",
+        "createdAt": "1796749200",
+        "creator": "7QQon5ceHAGzJvzSApD7XR8KBDronYMvrdFGUBtD5dWU",
+        "migrated": false,
+        "migratedAt": "0",
+        "mint": "6EhPkq7qgkLuaVxVzW1nVuueUJcU4xaUzTGJGmkEqMwe",
+        "pool": "11111111111111111111111111111111",
+        "realSolReserves": "85005359057",
+        "realTokenReserves": "0",
+        "vaultBump": 255,
+        "vaultReserve": "890880"
+      },
+      "derived": {
+        "exitLoss": {
+          "back": "0",
+          "cost": "0",
+          "loss": "0"
+        }
+      },
+      "kind": "bondingCurve",
+      "label": "J: sold out 2 days after creation",
+      "lamports": "1767840",
+      "owner": "9VGpDVs3XLcqLFGyiztLCzVAccMJxs1pnb7woHsNPE49"
+    },
+    {
+      "address": "BYs6FpGgF2StCVerZSms8sq2Tufny2uST4djU3qS4U3h",
+      "data": "dbbed53700e3c69a4dcca82b7b0264c4d22c13b28cb63db31ffdb4267aba93532be1c4e484524de19037186b0000000000e1f5050000000000e1f50500000000000000000000000090da1a6b0000000001ff000000000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "bump": 255,
+        "createdAt": "1796749200",
+        "halfSoldSeen": false,
+        "haltSeen": false,
+        "mint": "6EhPkq7qgkLuaVxVzW1nVuueUJcU4xaUzTGJGmkEqMwe",
+        "noPool": "100000000",
+        "paidOut": "0",
+        "settledAt": "1796922000",
+        "state": 1,
+        "yesPool": "100000000"
+      },
+      "derived": {
+        "yesShareBps": "5000"
+      },
+      "kind": "market",
+      "label": "J: settled, YES won, sold out after 2 days",
+      "lamports": "201670400",
+      "owner": "GUXZRUSoXZegsBm67doqLki8ASVZT9rRmhyYRke1H2ao"
+    },
+    {
+      "address": "F34YaAnR9G2mbiAe6Yw9frp8aJ9hn68vFMFgUEyqeCnW",
+      "data": "dbbed53700e3c69a090b3ac178a4e4645088c94c107c694bedd4fc0f02dbdebff45889c24c6e718f9037186b0000000000e1f5050000000000e1f5050000000000000000000000004c72216b0000000002fe000000000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "bump": 254,
+        "createdAt": "1796749200",
+        "halfSoldSeen": false,
+        "haltSeen": false,
+        "mint": "cJbqpb5eSCJmQS5Jj51RMWgNjAgFbdTQzbH9UcWDp8E",
+        "noPool": "100000000",
+        "paidOut": "0",
+        "settledAt": "1797354060",
+        "state": 2,
+        "yesPool": "100000000"
+      },
+      "derived": {
+        "yesShareBps": "5000"
+      },
+      "kind": "market",
+      "label": "H: settled, NO won after its 7 days",
+      "lamports": "201670400",
+      "owner": "GUXZRUSoXZegsBm67doqLki8ASVZT9rRmhyYRke1H2ao"
+    },
+    {
+      "address": "5GDLYXbCqn2EWBSNxXE7wgE7M2ZfGQxeERvvX5r44fiB",
+      "data": "17b7f83760d8ac60090b3ac178a4e4645088c94c107c694bedd4fc0f02dbdebff45889c24c6e718f5f2565f4cf88d3c062563ec63362fefbf97ef5cefcf9bb30e6cd97ae7119f0fd00000000000000000078c5fb51d10200000000000000000000000000000000000000000000000000000000000000000000009037186b0000000000000000000000000000000000000000ffff00980d000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "decoded": {
+        "bump": 255,
+        "complete": false,
+        "completedAt": "0",
+        "createdAt": "1796749200",
+        "creator": "7QQon5ceHAGzJvzSApD7XR8KBDronYMvrdFGUBtD5dWU",
+        "migrated": false,
+        "migratedAt": "0",
+        "mint": "cJbqpb5eSCJmQS5Jj51RMWgNjAgFbdTQzbH9UcWDp8E",
+        "pool": "11111111111111111111111111111111",
+        "realSolReserves": "0",
+        "realTokenReserves": "793100000000000",
+        "vaultBump": 255,
+        "vaultReserve": "890880"
+      },
+      "derived": {
+        "exitLoss": {
+          "back": "67417750268",
+          "cost": "85005359057",
+          "loss": "17587608789"
+        }
+      },
+      "kind": "bondingCurve",
+      "label": "H: never sold out, after its 7 days",
+      "lamports": "1767840",
+      "owner": "9VGpDVs3XLcqLFGyiztLCzVAccMJxs1pnb7woHsNPE49"
+    }
+  ],
+  "observed": "address, owner, lamports, data and 'decoded' of every row: read from the sandbox",
+  "specified": "'derived': a curve's exitLoss (the formula of DESIGN.md 2.10; its 'back' never comes from a real pool sale), a market's yesShareBps, and the config's tradingPaused and graduationsOnHold (the kit's reading of the settings)",
+  "writtenBy": "tests-svm/tests/golden.rs (cargo test --test golden); do not edit by hand"
+}

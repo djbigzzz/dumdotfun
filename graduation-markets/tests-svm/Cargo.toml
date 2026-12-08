@@ -1,0 +1,58 @@
+[package]
+name = "graduation-markets-svm-tests"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.97.1"
+publish = false
+description = "Sandbox (litesvm) tests of graduation_markets against the real Dum.fun launchpad binary"
+
+# Run one file (from this folder):   cargo test --test smoke -- --nocapture
+# Run everything:                    ../run_all_tests.sh <log folder>
+#
+# Own workspace root: the Anchor workspace in the parent folder lists this folder under
+# `exclude`. Do not remove this (empty) table.
+[workspace]
+
+# The library target is empty (cargo needs one); everything lives in tests/.
+[lib]
+path = "src/lib.rs"
+test = false
+doctest = false
+
+# The same dev-dependencies and pins as the launchpad's tests-svm crate
+# (bonding-curve-mainnet/tests-svm/Cargo.toml), whose test kit these tests compile by
+# path. Cargo.lock started as a copy of that crate's lockfile.
+#
+# litesvm 0.18.2 = Agave 4.3.2 SVM crates. It needs Rust >= 1.97.1 - see
+# rust-toolchain.toml. The solana-* requirements are litesvm 0.18.2's own, so that cargo
+# unifies them with the versions litesvm uses.
+[dev-dependencies]
+litesvm = "=0.18.2"
+
+solana-account = "4.3.0"
+solana-address = { version = "~2.7.0", features = ["curve25519", "decode", "std"] }
+solana-clock = { version = "~3.2.0", features = ["wincode"] }
+solana-epoch-schedule = { version = "~3.3.0", features = ["wincode"] }
+solana-instruction = "~3.5.0"
+solana-instruction-error = "~2.5.0"
+solana-keypair = "3.1.2"
+solana-message = { version = "4.2.4", features = ["wincode"] }
+solana-rent = { version = "~4.4.0", features = ["wincode"] }
+solana-signature = "~3.5.2"
+solana-signer = "3.0.1"
+solana-system-interface = { version = "3.2.0", features = ["bincode"] }
+solana-transaction = { version = "4.1.5", features = ["verify"] }
+solana-transaction-error = "~3.4.0"
+
+# Small utility crates (all already present in litesvm's dependency tree).
+base64 = "0.22"
+serde_json = "1"
+sha2 = "0.10"
+
+# Dependencies (the SVM, the SBF interpreter, ed25519 ...) are compiled once, optimized
+# and without debug info; the tests themselves stay unoptimized and quick to rebuild.
+# (There is no SBF JIT on Windows: programs run in the interpreter, which is why its
+# optimization level matters.)
+[profile.dev.package."*"]
+opt-level = 3
+debug = false

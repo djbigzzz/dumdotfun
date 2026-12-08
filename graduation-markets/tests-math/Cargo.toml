@@ -1,0 +1,17 @@
+[package]
+name = "graduation-markets-math-tests"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Native property tests for the payout arithmetic of graduation_markets (programs/graduation_markets/src/payout.rs)"
+
+# Own workspace root: this crate has no dependencies and must not join the Anchor workspace.
+[workspace]
+
+[lib]
+path = "src/lib.rs"
+
+[profile.test]
+# Keep integer-overflow panics on so that any unchecked arithmetic in payout.rs fails a test.
+overflow-checks = true
+opt-level = 2

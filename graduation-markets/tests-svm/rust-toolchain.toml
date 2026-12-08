@@ -1,0 +1,6 @@
+# Applies only when cargo is started from inside this folder (rustup looks at the
+# current directory). It does NOT change the machine's default toolchain.
+# litesvm 0.18.2 / Agave 4.3.2 crates declare rust-version = 1.97.1.
+[toolchain]
+channel = "1.97.1"
+profile = "minimal"

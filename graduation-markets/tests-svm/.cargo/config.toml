@@ -1,0 +1,6 @@
+# The launchpad's test kit (compiled by path, see tests/gm/mod.rs) loads Raydium CPMM,
+# Metaplex, SPL Token and a few mainnet accounts from this folder. `relative = true`:
+# the path is relative to tests-svm (the folder that holds this .cargo folder), and cargo
+# hands it to the compiler and to every test binary it runs. Only read from there.
+[env]
+DUMFUN_FIXTURES_DIR = { value = "../../bonding-curve-mainnet/tests-svm/fixtures", relative = true }

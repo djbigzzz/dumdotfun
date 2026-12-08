@@ -1,0 +1,4825 @@
+{
+  "about": "purchases and sales the launchpad really made, slippage limits and budgets",
+  "body": {
+    "buyRest": [
+      {
+        "budget": "68109690351",
+        "cost": "67418693447",
+        "fee": "680996904",
+        "feeBps": 100,
+        "label": "A: the last purchase, buying what is left",
+        "margin": "10000000",
+        "minTokensOut": "392584500990000",
+        "reservesBefore": {
+          "realSol": "17586665611",
+          "realToken": "396550001000000"
+        },
+        "slippageBps": 100,
+        "tokensOut": "396550001000000",
+        "total": "68099690351"
+      },
+      {
+        "budget": "68109690278",
+        "cost": "67418693375",
+        "fee": "680996903",
+        "feeBps": 100,
+        "label": "F: the last purchase",
+        "margin": "10000000",
+        "minTokensOut": "392584499987749",
+        "reservesBefore": {
+          "realSol": "17586665682",
+          "realToken": "396549999987625"
+        },
+        "slippageBps": 100,
+        "tokensOut": "396549999987625",
+        "total": "68099690278"
+      },
+      {
+        "budget": "10000001",
+        "cost": "1",
+        "fee": "0",
+        "feeBps": 0,
+        "label": "fee 0: buy what is left",
+        "margin": "10000000",
+        "minTokensOut": "265",
+        "reservesBefore": {
+          "realSol": "85005359062",
+          "realToken": "267"
+        },
+        "slippageBps": 100,
+        "tokensOut": "267",
+        "total": "1"
+      },
+      {
+        "budget": "72515359057",
+        "cost": "72505359057",
+        "fee": "0",
+        "feeBps": 0,
+        "label": "fee 0: buy what is left from the middle",
+        "margin": "10000000",
+        "minTokensOut": "472736647058825",
+        "reservesBefore": {
+          "realSol": "12500000000",
+          "realToken": "477511764705883"
+        },
+        "slippageBps": 100,
+        "tokensOut": "477511764705883",
+        "total": "72505359057"
+      },
+      {
+        "budget": "10000002",
+        "cost": "1",
+        "fee": "1",
+        "feeBps": 1,
+        "label": "fee 1: buy what is left",
+        "margin": "10000000",
+        "minTokensOut": "2120",
+        "reservesBefore": {
+          "realSol": "85005359062",
+          "realToken": "2141"
+        },
+        "slippageBps": 100,
+        "tokensOut": "2141",
+        "total": "2"
+      },
+      {
+        "budget": "72523860444",
+        "cost": "72506609057",
+        "fee": "7251387",
+        "feeBps": 1,
+        "label": "fee 1: buy what is left from the middle",
+        "margin": "10000000",
+        "minTokensOut": "472758701755935",
+        "reservesBefore": {
+          "realSol": "12498750000",
+          "realToken": "477534042177712"
+        },
+        "slippageBps": 100,
+        "tokensOut": "477534042177712",
+        "total": "72513860444"
+      },
+      {
+        "budget": "10000002",
+        "cost": "1",
+        "fee": "1",
+        "feeBps": 50,
+        "label": "fee 50: buy what is left",
+        "margin": "10000000",
+        "minTokensOut": "352",
+        "reservesBefore": {
+          "realSol": "85005359063",
+          "realToken": "355"
+        },
+        "slippageBps": 100,
+        "tokensOut": "355",
+        "total": "2"
+      },
+      {
+        "budget": "72942521666",
+        "cost": "72567859057",
+        "fee": "364662609",
+        "feeBps": 50,
+        "label": "fee 50: buy what is left from the middle",
+        "margin": "10000000",
+        "minTokensOut": "473840973490428",
+        "reservesBefore": {
+          "realSol": "12437500000",
+          "realToken": "478627245949927"
+        },
+        "slippageBps": 100,
+        "tokensOut": "478627245949927",
+        "total": "72932521666"
+      },
+      {
+        "budget": "10000002",
+        "cost": "1",
+        "fee": "1",
+        "feeBps": 100,
+        "label": "fee 100: buy what is left",
+        "margin": "10000000",
+        "minTokensOut": "1531",
+        "reservesBefore": {
+          "realSol": "85005359061",
+          "realToken": "1546"
+        },
+        "slippageBps": 100,
+        "tokensOut": "1546",
+        "total": "2"
+      },
+      {
+        "budget": "73373999048",
+        "cost": "72630359057",
+        "fee": "733639991",
+        "feeBps": 100,
+        "label": "fee 100: buy what is left from the middle",
+        "margin": "10000000",
+        "minTokensOut": "474948557522125",
+        "reservesBefore": {
+          "realSol": "12375000000",
+          "realToken": "479746017699116"
+        },
+        "slippageBps": 100,
+        "tokensOut": "479746017699116",
+        "total": "73363999048"
+      },
+      {
+        "budget": "10000002",
+        "cost": "1",
+        "fee": "1",
+        "feeBps": 137,
+        "label": "fee 137: buy what is left",
+        "margin": "10000000",
+        "minTokensOut": "1382",
+        "reservesBefore": {
+          "realSol": "85005359059",
+          "realToken": "1395"
+        },
+        "slippageBps": 100,
+        "tokensOut": "1395",
+        "total": "2"
+      },
+      {
+        "budget": "73696108747",
+        "cost": "72676609057",
+        "fee": "1009499690",
+        "feeBps": 137,
+        "label": "fee 137: buy what is left from the middle",
+        "margin": "10000000",
+        "minTokensOut": "475770275433365",
+        "reservesBefore": {
+          "realSol": "12328750000",
+          "realToken": "480576035791277"
+        },
+        "slippageBps": 100,
+        "tokensOut": "480576035791277",
+        "total": "73686108747"
+      },
+      {
+        "budget": "10000002",
+        "cost": "1",
+        "fee": "1",
+        "feeBps": 200,
+        "label": "fee 200: buy what is left",
+        "margin": "10000000",
+        "minTokensOut": "845",
+        "reservesBefore": {
+          "realSol": "85005359062",
+          "realToken": "853"
+        },
+        "slippageBps": 100,
+        "tokensOut": "853",
+        "total": "2"
+      },
+      {
+        "budget": "74250162304",
+        "cost": "72755359057",
+        "fee": "1484803247",
+        "feeBps": 200,
+        "label": "fee 200: buy what is left from the middle",
+        "margin": "10000000",
+        "minTokensOut": "477173556213019",
+        "reservesBefore": {
+          "realSol": "12250000000",
+          "realToken": "481993491124261"
+        },
+        "slippageBps": 100,
+        "tokensOut": "481993491124261",
+        "total": "74240162304"
+      },
+      {
+        "budget": "85873999048",
+        "cost": "85005359057",
+        "fee": "858639991",
+        "feeBps": 100,
+        "label": "the whole curve in one purchase",
+        "margin": "10000000",
+        "minTokensOut": "785169000000000",
+        "reservesBefore": {
+          "realSol": "0",
+          "realToken": "793100000000000"
+        },
+        "slippageBps": 100,
+        "tokensOut": "793100000000000",
+        "total": "85863999048"
+      },
+      {
+        "budget": "86750162304",
+        "cost": "85005359057",
+        "fee": "1734803247",
+        "feeBps": 200,
+        "label": "the whole curve in one purchase at 2%",
+        "margin": "10000000",
+        "minTokensOut": "785169000000000",
+        "reservesBefore": {
+          "realSol": "0",
+          "realToken": "793100000000000"
+        },
+        "slippageBps": 100,
+        "tokensOut": "793100000000000",
+        "total": "86740162304"
+      },
+      {
+        "budget": "85873999048",
+        "cost": "85005359057",
+        "fee": "858639991",
+        "feeBps": 100,
+        "label": "J: buying what is left, 2 days after creation",
+        "margin": "10000000",
+        "minTokensOut": "785169000000000",
+        "reservesBefore": {
+          "realSol": "0",
+          "realToken": "793100000000000"
+        },
+        "slippageBps": 100,
+        "tokensOut": "793100000000000",
+        "total": "85863999048"
+      }
+    ],
+    "buys": [
+      {
+        "exitLossBefore": {
+          "back": "67417750268",
+          "cost": "85005359057",
+          "loss": "17587608789"
+        },
+        "feeBps": 100,
+        "label": "A: a purchase of 2 SOL",
+        "minTokensOut": "65769061913696",
+        "refusedMinTokensOut": "66433395872421",
+        "reservesBefore": {
+          "realSol": "0",
+          "realToken": "793100000000000"
+        },
+        "result": {
+          "completes": false,
+          "fee": "20000000",
+          "reservesAfter": {
+            "realSol": "1980000000",
+            "realToken": "726666604127580"
+          },
+          "solToCurve": "1980000000",
+          "tokensOut": "66433395872420"
+        },
+        "slippageBps": 100,
+        "solIn": "2000000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "66166201024",
+          "cost": "83025359057",
+          "loss": "16859158033"
+        },
+        "feeBps": 100,
+        "label": "A: a second purchase, token account already there",
+        "minTokensOut": "85108878403079",
+        "reservesBefore": {
+          "realSol": "1980000000",
+          "realToken": "726666604127580"
+        },
+        "result": {
+          "completes": false,
+          "fee": "30000000",
+          "reservesAfter": {
+            "realSol": "4950000000",
+            "realToken": "641130042918456"
+          },
+          "solToCurve": "2970000000",
+          "tokensOut": "85536561209124"
+        },
+        "slippageBps": 50,
+        "solIn": "3000000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "55860262098",
+          "cost": "67418693447",
+          "loss": "11558431349"
+        },
+        "feeBps": 100,
+        "label": "A: the last purchase, buying what is left",
+        "minTokensOut": "392584500990000",
+        "refusedMinTokensOut": "396550001000001",
+        "reservesBefore": {
+          "realSol": "17586665611",
+          "realToken": "396550001000000"
+        },
+        "result": {
+          "completes": true,
+          "fee": "680996904",
+          "reservesAfter": {
+            "realSol": "85005359058",
+            "realToken": "0"
+          },
+          "solToCurve": "67418693447",
+          "tokensOut": "396550001000000"
+        },
+        "slippageBps": 100,
+        "solIn": "68109690351"
+      },
+      {
+        "exitLossBefore": {
+          "back": "0",
+          "cost": "0",
+          "loss": "0"
+        },
+        "feeBps": 100,
+        "label": "A: a purchase after the sell-out",
+        "reservesBefore": {
+          "realSol": "85005359058",
+          "realToken": "0"
+        },
+        "result": {
+          "code": 6013,
+          "error": "CurveComplete"
+        },
+        "slippageBps": 100,
+        "solIn": "1000000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750268",
+          "cost": "85005359057",
+          "loss": "17587608789"
+        },
+        "feeBps": 100,
+        "label": "B: the creator's first purchase",
+        "minTokensOut": "33935053242982",
+        "refusedMinTokensOut": "34277831558568",
+        "reservesBefore": {
+          "realSol": "0",
+          "realToken": "793100000000000"
+        },
+        "result": {
+          "completes": false,
+          "fee": "10000000",
+          "reservesAfter": {
+            "realSol": "990000000",
+            "realToken": "758822168441433"
+          },
+          "solToCurve": "990000000",
+          "tokensOut": "34277831558567"
+        },
+        "slippageBps": 100,
+        "solIn": "1000000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "55860262049",
+          "cost": "67418693375",
+          "loss": "11558431326"
+        },
+        "feeBps": 100,
+        "label": "F: the last purchase",
+        "minTokensOut": "392584499987749",
+        "refusedMinTokensOut": "396549999987626",
+        "reservesBefore": {
+          "realSol": "17586665682",
+          "realToken": "396549999987625"
+        },
+        "result": {
+          "completes": true,
+          "fee": "680996903",
+          "reservesAfter": {
+            "realSol": "85005359057",
+            "realToken": "0"
+          },
+          "solToCurve": "67418693375",
+          "tokensOut": "396549999987625"
+        },
+        "slippageBps": 100,
+        "solIn": "68109690278"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750268",
+          "cost": "85005359057",
+          "loss": "17587608789"
+        },
+        "feeBps": 0,
+        "label": "fee 0: purchase 0",
+        "reservesBefore": {
+          "realSol": "0",
+          "realToken": "793100000000000"
+        },
+        "result": {
+          "code": 6010,
+          "error": "ZeroAmount"
+        },
+        "slippageBps": 0,
+        "solIn": "0"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750268",
+          "cost": "85005359057",
+          "loss": "17587608789"
+        },
+        "feeBps": 0,
+        "label": "fee 0: purchase 1",
+        "minTokensOut": "35634",
+        "refusedMinTokensOut": "35767",
+        "reservesBefore": {
+          "realSol": "0",
+          "realToken": "793100000000000"
+        },
+        "result": {
+          "completes": false,
+          "fee": "0",
+          "reservesAfter": {
+            "realSol": "1",
+            "realToken": "793099999964234"
+          },
+          "solToCurve": "1",
+          "tokensOut": "35766"
+        },
+        "slippageBps": 37,
+        "solIn": "1"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750267",
+          "cost": "85005359056",
+          "loss": "17587608789"
+        },
+        "feeBps": 0,
+        "label": "fee 0: purchase 2",
+        "minTokensOut": "71004",
+        "reservesBefore": {
+          "realSol": "1",
+          "realToken": "793099999964234"
+        },
+        "result": {
+          "completes": false,
+          "fee": "0",
+          "reservesAfter": {
+            "realSol": "3",
+            "realToken": "793099999892701"
+          },
+          "solToCurve": "2",
+          "tokensOut": "71533"
+        },
+        "slippageBps": 74,
+        "solIn": "2"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750266",
+          "cost": "85005359054",
+          "loss": "17587608788"
+        },
+        "feeBps": 0,
+        "label": "fee 0: purchase 3",
+        "minTokensOut": "3501596",
+        "reservesBefore": {
+          "realSol": "3",
+          "realToken": "793099999892701"
+        },
+        "result": {
+          "completes": false,
+          "fee": "0",
+          "reservesAfter": {
+            "realSol": "102",
+            "realToken": "793099996351802"
+          },
+          "solToCurve": "99",
+          "tokensOut": "3540899"
+        },
+        "slippageBps": 111,
+        "solIn": "99"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750203",
+          "cost": "85005358955",
+          "loss": "17587608752"
+        },
+        "feeBps": 0,
+        "label": "fee 0: purchase 4",
+        "minTokensOut": "3523732",
+        "reservesBefore": {
+          "realSol": "102",
+          "realToken": "793099996351802"
+        },
+        "result": {
+          "completes": false,
+          "fee": "0",
+          "reservesAfter": {
+            "realSol": "202",
+            "realToken": "793099992775136"
+          },
+          "solToCurve": "100",
+          "tokensOut": "3576666"
+        },
+        "slippageBps": 148,
+        "solIn": "100"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750141",
+          "cost": "85005358855",
+          "loss": "17587608714"
+        },
+        "feeBps": 0,
+        "label": "fee 0: purchase 5",
+        "minTokensOut": "3545603",
+        "refusedMinTokensOut": "3612434",
+        "reservesBefore": {
+          "realSol": "202",
+          "realToken": "793099992775136"
+        },
+        "result": {
+          "completes": false,
+          "fee": "0",
+          "reservesAfter": {
+            "realSol": "303",
+            "realToken": "793099989162703"
+          },
+          "solToCurve": "101",
+          "tokensOut": "3612433"
+        },
+        "slippageBps": 185,
+        "solIn": "101"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750077",
+          "cost": "85005358754",
+          "loss": "17587608677"
+        },
+        "feeBps": 0,
+        "label": "fee 0: purchase 6",
+        "minTokensOut": "349726343",
+        "reservesBefore": {
+          "realSol": "303",
+          "realToken": "793099989162703"
+        },
+        "result": {
+          "completes": false,
+          "fee": "0",
+          "reservesAfter": {
+            "realSol": "10303",
+            "realToken": "793099631496163"
+          },
+          "solToCurve": "10000",
+          "tokensOut": "357666540"
+        },
+        "slippageBps": 222,
+        "solIn": "10000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417743787",
+          "cost": "85005348754",
+          "loss": "17587604967"
+        },
+        "feeBps": 0,
+        "label": "fee 0: purchase 7",
+        "minTokensOut": "34839124766",
+        "reservesBefore": {
+          "realSol": "10303",
+          "realToken": "793099631496163"
+        },
+        "result": {
+          "completes": false,
+          "fee": "0",
+          "reservesAfter": {
+            "realSol": "1010303",
+            "realToken": "793063866046245"
+          },
+          "solToCurve": "1000000",
+          "tokensOut": "35765449918"
+        },
+        "slippageBps": 259,
+        "solIn": "1000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417114735",
+          "cost": "85004348754",
+          "loss": "17587234019"
+        },
+        "feeBps": 0,
+        "label": "fee 0: purchase 8",
+        "minTokensOut": "4267086912559",
+        "reservesBefore": {
+          "realSol": "1010303",
+          "realToken": "793063866046245"
+        },
+        "result": {
+          "completes": false,
+          "fee": "0",
+          "reservesAfter": {
+            "realSol": "124467092",
+            "realToken": "788666620670566"
+          },
+          "solToCurve": "123456789",
+          "tokensOut": "4397245375679"
+        },
+        "slippageBps": 296,
+        "solIn": "123456789"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67339430505",
+          "cost": "84880891965",
+          "loss": "17541461460"
+        },
+        "feeBps": 0,
+        "label": "fee 0: purchase 9",
+        "minTokensOut": "34218749759609",
+        "refusedMinTokensOut": "34332045509792",
+        "reservesBefore": {
+          "realSol": "124467092",
+          "realToken": "788666620670566"
+        },
+        "result": {
+          "completes": false,
+          "fee": "0",
+          "reservesAfter": {
+            "realSol": "1124467092",
+            "realToken": "754334575160775"
+          },
+          "solToCurve": "1000000000",
+          "tokensOut": "34332045509791"
+        },
+        "slippageBps": 33,
+        "solIn": "1000000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "66708463332",
+          "cost": "83880891965",
+          "loss": "17172428633"
+        },
+        "feeBps": 0,
+        "label": "fee 0: purchase 10",
+        "minTokensOut": "76357710764953",
+        "reservesBefore": {
+          "realSol": "1124467092",
+          "realToken": "754334575160775"
+        },
+        "result": {
+          "completes": false,
+          "fee": "0",
+          "reservesAfter": {
+            "realSol": "3624467092",
+            "realToken": "677438592517318"
+          },
+          "solToCurve": "2500000000",
+          "tokensOut": "76895982643457"
+        },
+        "slippageBps": 70,
+        "solIn": "2500000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "65117491516",
+          "cost": "81380891965",
+          "loss": "16263400449"
+        },
+        "feeBps": 0,
+        "label": "fee 0: purchase 11",
+        "minTokensOut": "177920183028065",
+        "reservesBefore": {
+          "realSol": "3624467092",
+          "realToken": "677438592517318"
+        },
+        "result": {
+          "completes": false,
+          "fee": "0",
+          "reservesAfter": {
+            "realSol": "11402244869",
+            "realToken": "497594073131829"
+          },
+          "solToCurve": "7777777777",
+          "tokensOut": "179844519385489"
+        },
+        "slippageBps": 107,
+        "solIn": "7777777777"
+      },
+      {
+        "exitLossBefore": {
+          "back": "60040480771",
+          "cost": "73603114188",
+          "loss": "13562633417"
+        },
+        "feeBps": 0,
+        "label": "fee 0: purchase 12",
+        "minTokensOut": "203794590159984",
+        "reservesBefore": {
+          "realSol": "11402244869",
+          "realToken": "497594073131829"
+        },
+        "result": {
+          "completes": false,
+          "fee": "0",
+          "reservesAfter": {
+            "realSol": "26402244869",
+            "realToken": "290821964609118"
+          },
+          "solToCurve": "15000000000",
+          "tokensOut": "206772108522711"
+        },
+        "slippageBps": 144,
+        "solIn": "15000000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "58564201675",
+          "cost": "71396946371",
+          "loss": "12832744696"
+        },
+        "feeBps": 0,
+        "label": "fee 0: purchase of 20 SOL",
+        "minTokensOut": "229774235494333",
+        "reservesBefore": {
+          "realSol": "13608412691",
+          "realToken": "458260323084979"
+        },
+        "result": {
+          "completes": false,
+          "fee": "0",
+          "reservesAfter": {
+            "realSol": "33608412691",
+            "realToken": "226165135716966"
+          },
+          "solToCurve": "20000000000",
+          "tokensOut": "232095187368013"
+        },
+        "slippageBps": 100,
+        "solIn": "20000000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "60459916777",
+          "cost": "74234400002",
+          "loss": "13774483225"
+        },
+        "feeBps": 0,
+        "label": "fee 0: purchase of 10 SOL",
+        "minTokensOut": "155508696794535",
+        "refusedMinTokensOut": "155508696794536",
+        "reservesBefore": {
+          "realSol": "10770959061",
+          "realToken": "509632567858483"
+        },
+        "result": {
+          "completes": false,
+          "fee": "0",
+          "reservesAfter": {
+            "realSol": "20770959061",
+            "realToken": "354123871063948"
+          },
+          "solToCurve": "10000000000",
+          "tokensOut": "155508696794535"
+        },
+        "slippageBps": 0,
+        "solIn": "10000000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "53656231695",
+          "cost": "64234400002",
+          "loss": "10578168307"
+        },
+        "feeBps": 0,
+        "label": "fee 0: the cost of the rest minus one lamport",
+        "minTokensOut": "350582632353045",
+        "reservesBefore": {
+          "realSol": "20770959061",
+          "realToken": "354123871063948"
+        },
+        "result": {
+          "completes": false,
+          "fee": "0",
+          "reservesAfter": {
+            "realSol": "85005359062",
+            "realToken": "267"
+          },
+          "solToCurve": "64234400001",
+          "tokensOut": "354123871063681"
+        },
+        "slippageBps": 100,
+        "solIn": "64234400001"
+      },
+      {
+        "exitLossBefore": {
+          "back": "0",
+          "cost": "1",
+          "loss": "1"
+        },
+        "feeBps": 0,
+        "label": "fee 0: buy what is left",
+        "minTokensOut": "265",
+        "refusedMinTokensOut": "268",
+        "reservesBefore": {
+          "realSol": "85005359062",
+          "realToken": "267"
+        },
+        "result": {
+          "completes": true,
+          "fee": "0",
+          "reservesAfter": {
+            "realSol": "85005359063",
+            "realToken": "0"
+          },
+          "solToCurve": "1",
+          "tokensOut": "267"
+        },
+        "slippageBps": 100,
+        "solIn": "10000001"
+      },
+      {
+        "exitLossBefore": {
+          "back": "0",
+          "cost": "0",
+          "loss": "0"
+        },
+        "feeBps": 0,
+        "label": "fee 0: a purchase after the sell-out",
+        "reservesBefore": {
+          "realSol": "85005359063",
+          "realToken": "0"
+        },
+        "result": {
+          "code": 6013,
+          "error": "CurveComplete"
+        },
+        "slippageBps": 100,
+        "solIn": "1000000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750268",
+          "cost": "85005359057",
+          "loss": "17587608789"
+        },
+        "feeBps": 0,
+        "label": "fee 0: 12.5 SOL into a new curve",
+        "minTokensOut": "312432352941176",
+        "reservesBefore": {
+          "realSol": "0",
+          "realToken": "793100000000000"
+        },
+        "result": {
+          "completes": false,
+          "fee": "0",
+          "reservesAfter": {
+            "realSol": "12500000000",
+            "realToken": "477511764705883"
+          },
+          "solToCurve": "12500000000",
+          "tokensOut": "315588235294117"
+        },
+        "slippageBps": 100,
+        "solIn": "12500000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "59307950426",
+          "cost": "72505359057",
+          "loss": "13197408631"
+        },
+        "feeBps": 0,
+        "label": "fee 0: buy what is left from the middle",
+        "minTokensOut": "472736647058825",
+        "refusedMinTokensOut": "477511764705884",
+        "reservesBefore": {
+          "realSol": "12500000000",
+          "realToken": "477511764705883"
+        },
+        "result": {
+          "completes": true,
+          "fee": "0",
+          "reservesAfter": {
+            "realSol": "85005359057",
+            "realToken": "0"
+          },
+          "solToCurve": "72505359057",
+          "tokensOut": "477511764705883"
+        },
+        "slippageBps": 100,
+        "solIn": "72515359057"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750268",
+          "cost": "85005359057",
+          "loss": "17587608789"
+        },
+        "feeBps": 1,
+        "label": "fee 1: purchase 0",
+        "reservesBefore": {
+          "realSol": "0",
+          "realToken": "793100000000000"
+        },
+        "result": {
+          "code": 6010,
+          "error": "ZeroAmount"
+        },
+        "slippageBps": 0,
+        "solIn": "0"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750268",
+          "cost": "85005359057",
+          "loss": "17587608789"
+        },
+        "feeBps": 1,
+        "label": "fee 1: purchase 1",
+        "reservesBefore": {
+          "realSol": "0",
+          "realToken": "793100000000000"
+        },
+        "result": {
+          "code": 6011,
+          "error": "AmountTooSmall"
+        },
+        "slippageBps": 37,
+        "solIn": "1"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750268",
+          "cost": "85005359057",
+          "loss": "17587608789"
+        },
+        "feeBps": 1,
+        "label": "fee 1: purchase 2",
+        "minTokensOut": "35502",
+        "reservesBefore": {
+          "realSol": "0",
+          "realToken": "793100000000000"
+        },
+        "result": {
+          "completes": false,
+          "fee": "1",
+          "reservesAfter": {
+            "realSol": "1",
+            "realToken": "793099999964234"
+          },
+          "solToCurve": "1",
+          "tokensOut": "35766"
+        },
+        "slippageBps": 74,
+        "solIn": "2"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750267",
+          "cost": "85005359056",
+          "loss": "17587608789"
+        },
+        "feeBps": 1,
+        "label": "fee 1: purchase 3",
+        "minTokensOut": "3466227",
+        "reservesBefore": {
+          "realSol": "1",
+          "realToken": "793099999964234"
+        },
+        "result": {
+          "completes": false,
+          "fee": "1",
+          "reservesAfter": {
+            "realSol": "99",
+            "realToken": "793099996459101"
+          },
+          "solToCurve": "98",
+          "tokensOut": "3505133"
+        },
+        "slippageBps": 111,
+        "solIn": "99"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750205",
+          "cost": "85005358958",
+          "loss": "17587608753"
+        },
+        "feeBps": 1,
+        "label": "fee 1: purchase 4",
+        "minTokensOut": "3488494",
+        "reservesBefore": {
+          "realSol": "99",
+          "realToken": "793099996459101"
+        },
+        "result": {
+          "completes": false,
+          "fee": "1",
+          "reservesAfter": {
+            "realSol": "198",
+            "realToken": "793099992918202"
+          },
+          "solToCurve": "99",
+          "tokensOut": "3540899"
+        },
+        "slippageBps": 148,
+        "solIn": "100"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750143",
+          "cost": "85005358859",
+          "loss": "17587608716"
+        },
+        "feeBps": 1,
+        "label": "fee 1: purchase 5",
+        "minTokensOut": "3510498",
+        "refusedMinTokensOut": "3576667",
+        "reservesBefore": {
+          "realSol": "198",
+          "realToken": "793099992918202"
+        },
+        "result": {
+          "completes": false,
+          "fee": "1",
+          "reservesAfter": {
+            "realSol": "298",
+            "realToken": "793099989341536"
+          },
+          "solToCurve": "100",
+          "tokensOut": "3576666"
+        },
+        "slippageBps": 185,
+        "solIn": "101"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750080",
+          "cost": "85005358759",
+          "loss": "17587608679"
+        },
+        "feeBps": 1,
+        "label": "fee 1: purchase 6",
+        "minTokensOut": "349691370",
+        "reservesBefore": {
+          "realSol": "298",
+          "realToken": "793099989341536"
+        },
+        "result": {
+          "completes": false,
+          "fee": "1",
+          "reservesAfter": {
+            "realSol": "10297",
+            "realToken": "793099631710763"
+          },
+          "solToCurve": "9999",
+          "tokensOut": "357630773"
+        },
+        "slippageBps": 222,
+        "solIn": "10000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417743790",
+          "cost": "85005348760",
+          "loss": "17587604970"
+        },
+        "feeBps": 1,
+        "label": "fee 1: purchase 7",
+        "minTokensOut": "34835640984",
+        "reservesBefore": {
+          "realSol": "10297",
+          "realToken": "793099631710763"
+        },
+        "result": {
+          "completes": false,
+          "fee": "100",
+          "reservesAfter": {
+            "realSol": "1010197",
+            "realToken": "793063869837256"
+          },
+          "solToCurve": "999900",
+          "tokensOut": "35761873507"
+        },
+        "slippageBps": 259,
+        "solIn": "1000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417114801",
+          "cost": "85004348860",
+          "loss": "17587234059"
+        },
+        "feeBps": 1,
+        "label": "fee 1: purchase 8",
+        "minTokensOut": "4266661971477",
+        "reservesBefore": {
+          "realSol": "1010197",
+          "realToken": "793063869837256"
+        },
+        "result": {
+          "completes": false,
+          "fee": "12346",
+          "reservesAfter": {
+            "realSol": "124454640",
+            "realToken": "788667062364589"
+          },
+          "solToCurve": "123444443",
+          "tokensOut": "4396807472667"
+        },
+        "slippageBps": 296,
+        "solIn": "123456789"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67339438343",
+          "cost": "84880904417",
+          "loss": "17541466074"
+        },
+        "feeBps": 1,
+        "label": "fee 1: purchase 9",
+        "minTokensOut": "34215465647312",
+        "refusedMinTokensOut": "34328750524042",
+        "reservesBefore": {
+          "realSol": "124454640",
+          "realToken": "788667062364589"
+        },
+        "result": {
+          "completes": false,
+          "fee": "100000",
+          "reservesAfter": {
+            "realSol": "1124354640",
+            "realToken": "754338311840548"
+          },
+          "solToCurve": "999900000",
+          "tokensOut": "34328750524041"
+        },
+        "slippageBps": 33,
+        "solIn": "1000000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "66708534458",
+          "cost": "83881004417",
+          "loss": "17172469959"
+        },
+        "feeBps": 1,
+        "label": "fee 1: purchase 10",
+        "minTokensOut": "76351173866775",
+        "reservesBefore": {
+          "realSol": "1124354640",
+          "realToken": "754338311840548"
+        },
+        "result": {
+          "completes": false,
+          "fee": "250000",
+          "reservesAfter": {
+            "realSol": "3624104640",
+            "realToken": "677448912176123"
+          },
+          "solToCurve": "2499750000",
+          "tokensOut": "76889399664425"
+        },
+        "slippageBps": 70,
+        "solIn": "2500000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "65117723592",
+          "cost": "81381254417",
+          "loss": "16263530825"
+        },
+        "feeBps": 1,
+        "label": "fee 1: purchase 11",
+        "minTokensOut": "177909208380523",
+        "reservesBefore": {
+          "realSol": "3624104640",
+          "realToken": "677448912176123"
+        },
+        "result": {
+          "completes": false,
+          "fee": "777778",
+          "reservesAfter": {
+            "realSol": "11401104639",
+            "realToken": "497615486136982"
+          },
+          "solToCurve": "7776999999",
+          "tokensOut": "179833426039141"
+        },
+        "slippageBps": 107,
+        "solIn": "7777777777"
+      },
+      {
+        "exitLossBefore": {
+          "back": "60041239552",
+          "cost": "73604254418",
+          "loss": "13563014866"
+        },
+        "feeBps": 1,
+        "label": "fee 1: purchase 12",
+        "minTokensOut": "203789362385116",
+        "reservesBefore": {
+          "realSol": "11401104639",
+          "realToken": "497615486136982"
+        },
+        "result": {
+          "completes": false,
+          "fee": "1500000",
+          "reservesAfter": {
+            "realSol": "26399604639",
+            "realToken": "290848681768967"
+          },
+          "solToCurve": "14998500000",
+          "tokensOut": "206766804368015"
+        },
+        "slippageBps": 144,
+        "solIn": "15000000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "58564909688",
+          "cost": "71397998594",
+          "loss": "12833088906"
+        },
+        "feeBps": 1,
+        "label": "fee 1: purchase of 20 SOL",
+        "minTokensOut": "229767827170299",
+        "reservesBefore": {
+          "realSol": "13607360467",
+          "realToken": "458278134524879"
+        },
+        "result": {
+          "completes": false,
+          "fee": "2000000",
+          "reservesAfter": {
+            "realSol": "33605360467",
+            "realToken": "226189420211446"
+          },
+          "solToCurve": "19998000000",
+          "tokensOut": "232088714313433"
+        },
+        "slippageBps": 100,
+        "solIn": "20000000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "60460332713",
+          "cost": "74235027010",
+          "loss": "13774694297"
+        },
+        "feeBps": 1,
+        "label": "fee 1: purchase of 10 SOL",
+        "minTokensOut": "155500520434375",
+        "refusedMinTokensOut": "155500520434376",
+        "reservesBefore": {
+          "realSol": "10770332053",
+          "realToken": "509644710105723"
+        },
+        "result": {
+          "completes": false,
+          "fee": "1000000",
+          "reservesAfter": {
+            "realSol": "20769332053",
+            "realToken": "354144189671348"
+          },
+          "solToCurve": "9999000000",
+          "tokensOut": "155500520434375"
+        },
+        "slippageBps": 0,
+        "solIn": "10000000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "53657367026",
+          "cost": "64236027010",
+          "loss": "10578659984"
+        },
+        "feeBps": 1,
+        "label": "fee 1: the cost of the rest minus one lamport",
+        "minTokensOut": "350602747772515",
+        "reservesBefore": {
+          "realSol": "20769332053",
+          "realToken": "354144189671348"
+        },
+        "result": {
+          "completes": false,
+          "fee": "6424246",
+          "reservesAfter": {
+            "realSol": "85005359062",
+            "realToken": "2141"
+          },
+          "solToCurve": "64236027009",
+          "tokensOut": "354144189669207"
+        },
+        "slippageBps": 100,
+        "solIn": "64242451255"
+      },
+      {
+        "exitLossBefore": {
+          "back": "0",
+          "cost": "1",
+          "loss": "1"
+        },
+        "feeBps": 1,
+        "label": "fee 1: buy what is left",
+        "minTokensOut": "2120",
+        "refusedMinTokensOut": "2142",
+        "reservesBefore": {
+          "realSol": "85005359062",
+          "realToken": "2141"
+        },
+        "result": {
+          "completes": true,
+          "fee": "1",
+          "reservesAfter": {
+            "realSol": "85005359063",
+            "realToken": "0"
+          },
+          "solToCurve": "1",
+          "tokensOut": "2141"
+        },
+        "slippageBps": 100,
+        "solIn": "10000002"
+      },
+      {
+        "exitLossBefore": {
+          "back": "0",
+          "cost": "0",
+          "loss": "0"
+        },
+        "feeBps": 1,
+        "label": "fee 1: a purchase after the sell-out",
+        "reservesBefore": {
+          "realSol": "85005359063",
+          "realToken": "0"
+        },
+        "result": {
+          "code": 6013,
+          "error": "CurveComplete"
+        },
+        "slippageBps": 100,
+        "solIn": "1000000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750268",
+          "cost": "85005359057",
+          "loss": "17587608789"
+        },
+        "feeBps": 1,
+        "label": "fee 1: 12.5 SOL into a new curve",
+        "minTokensOut": "312410298244066",
+        "reservesBefore": {
+          "realSol": "0",
+          "realToken": "793100000000000"
+        },
+        "result": {
+          "completes": false,
+          "fee": "1250000",
+          "reservesAfter": {
+            "realSol": "12498750000",
+            "realToken": "477534042177712"
+          },
+          "solToCurve": "12498750000",
+          "tokensOut": "315565957822288"
+        },
+        "slippageBps": 100,
+        "solIn": "12500000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "59308786845",
+          "cost": "72506609057",
+          "loss": "13197822212"
+        },
+        "feeBps": 1,
+        "label": "fee 1: buy what is left from the middle",
+        "minTokensOut": "472758701755935",
+        "refusedMinTokensOut": "477534042177713",
+        "reservesBefore": {
+          "realSol": "12498750000",
+          "realToken": "477534042177712"
+        },
+        "result": {
+          "completes": true,
+          "fee": "7251387",
+          "reservesAfter": {
+            "realSol": "85005359057",
+            "realToken": "0"
+          },
+          "solToCurve": "72506609057",
+          "tokensOut": "477534042177712"
+        },
+        "slippageBps": 100,
+        "solIn": "72523860444"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750268",
+          "cost": "85005359057",
+          "loss": "17587608789"
+        },
+        "feeBps": 50,
+        "label": "fee 50: purchase 0",
+        "reservesBefore": {
+          "realSol": "0",
+          "realToken": "793100000000000"
+        },
+        "result": {
+          "code": 6010,
+          "error": "ZeroAmount"
+        },
+        "slippageBps": 0,
+        "solIn": "0"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750268",
+          "cost": "85005359057",
+          "loss": "17587608789"
+        },
+        "feeBps": 50,
+        "label": "fee 50: purchase 1",
+        "reservesBefore": {
+          "realSol": "0",
+          "realToken": "793100000000000"
+        },
+        "result": {
+          "code": 6011,
+          "error": "AmountTooSmall"
+        },
+        "slippageBps": 37,
+        "solIn": "1"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750268",
+          "cost": "85005359057",
+          "loss": "17587608789"
+        },
+        "feeBps": 50,
+        "label": "fee 50: purchase 2",
+        "minTokensOut": "35502",
+        "reservesBefore": {
+          "realSol": "0",
+          "realToken": "793100000000000"
+        },
+        "result": {
+          "completes": false,
+          "fee": "1",
+          "reservesAfter": {
+            "realSol": "1",
+            "realToken": "793099999964234"
+          },
+          "solToCurve": "1",
+          "tokensOut": "35766"
+        },
+        "slippageBps": 74,
+        "solIn": "2"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750267",
+          "cost": "85005359056",
+          "loss": "17587608789"
+        },
+        "feeBps": 50,
+        "label": "fee 50: purchase 3",
+        "minTokensOut": "3466227",
+        "reservesBefore": {
+          "realSol": "1",
+          "realToken": "793099999964234"
+        },
+        "result": {
+          "completes": false,
+          "fee": "1",
+          "reservesAfter": {
+            "realSol": "99",
+            "realToken": "793099996459101"
+          },
+          "solToCurve": "98",
+          "tokensOut": "3505133"
+        },
+        "slippageBps": 111,
+        "solIn": "99"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750205",
+          "cost": "85005358958",
+          "loss": "17587608753"
+        },
+        "feeBps": 50,
+        "label": "fee 50: purchase 4",
+        "minTokensOut": "3488494",
+        "reservesBefore": {
+          "realSol": "99",
+          "realToken": "793099996459101"
+        },
+        "result": {
+          "completes": false,
+          "fee": "1",
+          "reservesAfter": {
+            "realSol": "198",
+            "realToken": "793099992918202"
+          },
+          "solToCurve": "99",
+          "tokensOut": "3540899"
+        },
+        "slippageBps": 148,
+        "solIn": "100"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750143",
+          "cost": "85005358859",
+          "loss": "17587608716"
+        },
+        "feeBps": 50,
+        "label": "fee 50: purchase 5",
+        "minTokensOut": "3510498",
+        "refusedMinTokensOut": "3576667",
+        "reservesBefore": {
+          "realSol": "198",
+          "realToken": "793099992918202"
+        },
+        "result": {
+          "completes": false,
+          "fee": "1",
+          "reservesAfter": {
+            "realSol": "298",
+            "realToken": "793099989341536"
+          },
+          "solToCurve": "100",
+          "tokensOut": "3576666"
+        },
+        "slippageBps": 185,
+        "solIn": "101"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750080",
+          "cost": "85005358759",
+          "loss": "17587608679"
+        },
+        "feeBps": 50,
+        "label": "fee 50: purchase 6",
+        "minTokensOut": "347977712",
+        "reservesBefore": {
+          "realSol": "298",
+          "realToken": "793099989341536"
+        },
+        "result": {
+          "completes": false,
+          "fee": "50",
+          "reservesAfter": {
+            "realSol": "10248",
+            "realToken": "793099633463328"
+          },
+          "solToCurve": "9950",
+          "tokensOut": "355878208"
+        },
+        "slippageBps": 222,
+        "solIn": "10000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417743821",
+          "cost": "85005348809",
+          "loss": "17587604988"
+        },
+        "feeBps": 50,
+        "label": "fee 50: purchase 7",
+        "minTokensOut": "34664935046",
+        "reservesBefore": {
+          "realSol": "10248",
+          "realToken": "793099633463328"
+        },
+        "result": {
+          "completes": false,
+          "fee": "5000",
+          "reservesAfter": {
+            "realSol": "1005248",
+            "realToken": "793064046834598"
+          },
+          "solToCurve": "995000",
+          "tokensOut": "35586628730"
+        },
+        "slippageBps": 259,
+        "solIn": "1000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417117915",
+          "cost": "85004353809",
+          "loss": "17587235894"
+        },
+        "feeBps": 50,
+        "label": "fee 50: purchase 8",
+        "minTokensOut": "4245839905953",
+        "reservesBefore": {
+          "realSol": "1005248",
+          "realToken": "793064046834598"
+        },
+        "result": {
+          "completes": false,
+          "fee": "617284",
+          "reservesAfter": {
+            "realSol": "123844753",
+            "realToken": "788688696560533"
+          },
+          "solToCurve": "122839505",
+          "tokensOut": "4375350274065"
+        },
+        "slippageBps": 296,
+        "solIn": "123456789"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67339822224",
+          "cost": "84881514304",
+          "loss": "17541692080"
+        },
+        "feeBps": 50,
+        "label": "fee 50: purchase 9",
+        "minTokensOut": "34054511036770",
+        "refusedMinTokensOut": "34167263004686",
+        "reservesBefore": {
+          "realSol": "123844753",
+          "realToken": "788688696560533"
+        },
+        "result": {
+          "completes": false,
+          "fee": "5000000",
+          "reservesAfter": {
+            "realSol": "1118844753",
+            "realToken": "754521433555848"
+          },
+          "solToCurve": "995000000",
+          "tokensOut": "34167263004685"
+        },
+        "slippageBps": 33,
+        "solIn": "1000000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "66712019450",
+          "cost": "83886514304",
+          "loss": "17174494854"
+        },
+        "feeBps": 50,
+        "label": "fee 50: purchase 10",
+        "minTokensOut": "76030626702724",
+        "reservesBefore": {
+          "realSol": "1118844753",
+          "realToken": "754521433555848"
+        },
+        "result": {
+          "completes": false,
+          "fee": "12500000",
+          "reservesAfter": {
+            "realSol": "3606344753",
+            "realToken": "677954840703156"
+          },
+          "solToCurve": "2487500000",
+          "tokensOut": "76566592852692"
+        },
+        "slippageBps": 70,
+        "solIn": "2500000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "65129094635",
+          "cost": "81399014304",
+          "loss": "16269919669"
+        },
+        "feeBps": 50,
+        "label": "fee 50: purchase 11",
+        "minTokensOut": "177370286799008",
+        "reservesBefore": {
+          "realSol": "3606344753",
+          "realToken": "677954840703156"
+        },
+        "result": {
+          "completes": false,
+          "fee": "38888889",
+          "reservesAfter": {
+            "realSol": "11345233641",
+            "realToken": "498666165074926"
+          },
+          "solToCurve": "7738888888",
+          "tokensOut": "179288675628230"
+        },
+        "slippageBps": 107,
+        "solIn": "7777777777"
+      },
+      {
+        "exitLossBefore": {
+          "back": "60078414342",
+          "cost": "73660125416",
+          "loss": "13581711074"
+        },
+        "feeBps": 50,
+        "label": "fee 50: purchase 12",
+        "minTokensOut": "203531598013493",
+        "reservesBefore": {
+          "realSol": "11345233641",
+          "realToken": "498666165074926"
+        },
+        "result": {
+          "completes": false,
+          "fee": "75000000",
+          "reservesAfter": {
+            "realSol": "26270233641",
+            "realToken": "292160891116431"
+          },
+          "solToCurve": "14925000000",
+          "tokensOut": "206505273958495"
+        },
+        "slippageBps": 144,
+        "solIn": "15000000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "58599637063",
+          "cost": "71449615994",
+          "loss": "12849978931"
+        },
+        "feeBps": 50,
+        "label": "fee 50: purchase of 20 SOL",
+        "minTokensOut": "229452548845602",
+        "reservesBefore": {
+          "realSol": "13555743068",
+          "realToken": "459152940756521"
+        },
+        "result": {
+          "completes": false,
+          "fee": "100000000",
+          "reservesAfter": {
+            "realSol": "33455743068",
+            "realToken": "227382689397328"
+          },
+          "solToCurve": "19900000000",
+          "tokensOut": "231770251359193"
+        },
+        "slippageBps": 100,
+        "solIn": "20000000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "60480753251",
+          "cost": "74265812630",
+          "loss": "13785059379"
+        },
+        "feeBps": 50,
+        "label": "fee 50: purchase of 10 SOL",
+        "minTokensOut": "155099166057606",
+        "refusedMinTokensOut": "155099166057607",
+        "reservesBefore": {
+          "realSol": "10739546434",
+          "realToken": "510241344698664"
+        },
+        "result": {
+          "completes": false,
+          "fee": "50000000",
+          "reservesAfter": {
+            "realSol": "20689546434",
+            "realToken": "355142178641058"
+          },
+          "solToCurve": "9950000000",
+          "tokensOut": "155099166057606"
+        },
+        "slippageBps": 0,
+        "solIn": "10000000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "53713030020",
+          "cost": "64315812630",
+          "loss": "10602782610"
+        },
+        "feeBps": 50,
+        "label": "fee 50: the cost of the rest minus one lamport",
+        "minTokensOut": "351590756854296",
+        "reservesBefore": {
+          "realSol": "20689546434",
+          "realToken": "355142178641058"
+        },
+        "result": {
+          "completes": false,
+          "fee": "323195039",
+          "reservesAfter": {
+            "realSol": "85005359063",
+            "realToken": "355"
+          },
+          "solToCurve": "64315812629",
+          "tokensOut": "355142178640703"
+        },
+        "slippageBps": 100,
+        "solIn": "64639007668"
+      },
+      {
+        "exitLossBefore": {
+          "back": "0",
+          "cost": "1",
+          "loss": "1"
+        },
+        "feeBps": 50,
+        "label": "fee 50: buy what is left",
+        "minTokensOut": "352",
+        "refusedMinTokensOut": "356",
+        "reservesBefore": {
+          "realSol": "85005359063",
+          "realToken": "355"
+        },
+        "result": {
+          "completes": true,
+          "fee": "1",
+          "reservesAfter": {
+            "realSol": "85005359064",
+            "realToken": "0"
+          },
+          "solToCurve": "1",
+          "tokensOut": "355"
+        },
+        "slippageBps": 100,
+        "solIn": "10000002"
+      },
+      {
+        "exitLossBefore": {
+          "back": "0",
+          "cost": "0",
+          "loss": "0"
+        },
+        "feeBps": 50,
+        "label": "fee 50: a purchase after the sell-out",
+        "reservesBefore": {
+          "realSol": "85005359064",
+          "realToken": "0"
+        },
+        "result": {
+          "code": 6013,
+          "error": "CurveComplete"
+        },
+        "slippageBps": 100,
+        "solIn": "1000000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750268",
+          "cost": "85005359057",
+          "loss": "17587608789"
+        },
+        "feeBps": 50,
+        "label": "fee 50: 12.5 SOL into a new curve",
+        "minTokensOut": "311328026509573",
+        "reservesBefore": {
+          "realSol": "0",
+          "realToken": "793100000000000"
+        },
+        "result": {
+          "completes": false,
+          "fee": "62500000",
+          "reservesAfter": {
+            "realSol": "12437500000",
+            "realToken": "478627245949927"
+          },
+          "solToCurve": "12437500000",
+          "tokensOut": "314472754050073"
+        },
+        "slippageBps": 100,
+        "solIn": "12500000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "59349764924",
+          "cost": "72567859057",
+          "loss": "13218094133"
+        },
+        "feeBps": 50,
+        "label": "fee 50: buy what is left from the middle",
+        "minTokensOut": "473840973490428",
+        "refusedMinTokensOut": "478627245949928",
+        "reservesBefore": {
+          "realSol": "12437500000",
+          "realToken": "478627245949927"
+        },
+        "result": {
+          "completes": true,
+          "fee": "364662609",
+          "reservesAfter": {
+            "realSol": "85005359057",
+            "realToken": "0"
+          },
+          "solToCurve": "72567859057",
+          "tokensOut": "478627245949927"
+        },
+        "slippageBps": 100,
+        "solIn": "72942521666"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750268",
+          "cost": "85005359057",
+          "loss": "17587608789"
+        },
+        "feeBps": 100,
+        "label": "fee 100: purchase 0",
+        "reservesBefore": {
+          "realSol": "0",
+          "realToken": "793100000000000"
+        },
+        "result": {
+          "code": 6010,
+          "error": "ZeroAmount"
+        },
+        "slippageBps": 0,
+        "solIn": "0"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750268",
+          "cost": "85005359057",
+          "loss": "17587608789"
+        },
+        "feeBps": 100,
+        "label": "fee 100: purchase 1",
+        "reservesBefore": {
+          "realSol": "0",
+          "realToken": "793100000000000"
+        },
+        "result": {
+          "code": 6011,
+          "error": "AmountTooSmall"
+        },
+        "slippageBps": 37,
+        "solIn": "1"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750268",
+          "cost": "85005359057",
+          "loss": "17587608789"
+        },
+        "feeBps": 100,
+        "label": "fee 100: purchase 2",
+        "minTokensOut": "35502",
+        "reservesBefore": {
+          "realSol": "0",
+          "realToken": "793100000000000"
+        },
+        "result": {
+          "completes": false,
+          "fee": "1",
+          "reservesAfter": {
+            "realSol": "1",
+            "realToken": "793099999964234"
+          },
+          "solToCurve": "1",
+          "tokensOut": "35766"
+        },
+        "slippageBps": 74,
+        "solIn": "2"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750267",
+          "cost": "85005359056",
+          "loss": "17587608789"
+        },
+        "feeBps": 100,
+        "label": "fee 100: purchase 3",
+        "minTokensOut": "3466227",
+        "reservesBefore": {
+          "realSol": "1",
+          "realToken": "793099999964234"
+        },
+        "result": {
+          "completes": false,
+          "fee": "1",
+          "reservesAfter": {
+            "realSol": "99",
+            "realToken": "793099996459101"
+          },
+          "solToCurve": "98",
+          "tokensOut": "3505133"
+        },
+        "slippageBps": 111,
+        "solIn": "99"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750205",
+          "cost": "85005358958",
+          "loss": "17587608753"
+        },
+        "feeBps": 100,
+        "label": "fee 100: purchase 4",
+        "minTokensOut": "3488494",
+        "reservesBefore": {
+          "realSol": "99",
+          "realToken": "793099996459101"
+        },
+        "result": {
+          "completes": false,
+          "fee": "1",
+          "reservesAfter": {
+            "realSol": "198",
+            "realToken": "793099992918202"
+          },
+          "solToCurve": "99",
+          "tokensOut": "3540899"
+        },
+        "slippageBps": 148,
+        "solIn": "100"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750143",
+          "cost": "85005358859",
+          "loss": "17587608716"
+        },
+        "feeBps": 100,
+        "label": "fee 100: purchase 5",
+        "minTokensOut": "3475393",
+        "refusedMinTokensOut": "3540900",
+        "reservesBefore": {
+          "realSol": "198",
+          "realToken": "793099992918202"
+        },
+        "result": {
+          "completes": false,
+          "fee": "2",
+          "reservesAfter": {
+            "realSol": "297",
+            "realToken": "793099989377303"
+          },
+          "solToCurve": "99",
+          "tokensOut": "3540899"
+        },
+        "slippageBps": 185,
+        "solIn": "101"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750081",
+          "cost": "85005358760",
+          "loss": "17587608679"
+        },
+        "feeBps": 100,
+        "label": "fee 100: purchase 6",
+        "minTokensOut": "346229081",
+        "reservesBefore": {
+          "realSol": "297",
+          "realToken": "793099989377303"
+        },
+        "result": {
+          "completes": false,
+          "fee": "100",
+          "reservesAfter": {
+            "realSol": "10197",
+            "realToken": "793099635287427"
+          },
+          "solToCurve": "9900",
+          "tokensOut": "354089876"
+        },
+        "slippageBps": 222,
+        "solIn": "10000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417743853",
+          "cost": "85005348860",
+          "loss": "17587605007"
+        },
+        "feeBps": 100,
+        "label": "fee 100: purchase 7",
+        "minTokensOut": "34490745258",
+        "reservesBefore": {
+          "realSol": "10197",
+          "realToken": "793099635287427"
+        },
+        "result": {
+          "completes": false,
+          "fee": "10000",
+          "reservesAfter": {
+            "realSol": "1000197",
+            "realToken": "793064227479956"
+          },
+          "solToCurve": "990000",
+          "tokensOut": "35407807471"
+        },
+        "slippageBps": 259,
+        "solIn": "1000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417121092",
+          "cost": "85004358860",
+          "loss": "17587237768"
+        },
+        "feeBps": 100,
+        "label": "fee 100: purchase 8",
+        "minTokensOut": "4224592013118",
+        "reservesBefore": {
+          "realSol": "1000197",
+          "realToken": "793064227479956"
+        },
+        "result": {
+          "completes": false,
+          "fee": "1234568",
+          "reservesAfter": {
+            "realSol": "123222418",
+            "realToken": "788710773220767"
+          },
+          "solToCurve": "122222221",
+          "tokensOut": "4353454259189"
+        },
+        "slippageBps": 296,
+        "solIn": "123456789"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67340213940",
+          "cost": "84882136639",
+          "loss": "17541922699"
+        },
+        "feeBps": 100,
+        "label": "fee 100: purchase 9",
+        "minTokensOut": "33890205904304",
+        "refusedMinTokensOut": "34002413870076",
+        "reservesBefore": {
+          "realSol": "123222418",
+          "realToken": "788710773220767"
+        },
+        "result": {
+          "completes": false,
+          "fee": "10000000",
+          "reservesAfter": {
+            "realSol": "1113222418",
+            "realToken": "754708359350692"
+          },
+          "solToCurve": "990000000",
+          "tokensOut": "34002413870075"
+        },
+        "slippageBps": 33,
+        "solIn": "1000000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "66715575469",
+          "cost": "83892136639",
+          "loss": "17176561170"
+        },
+        "feeBps": 100,
+        "label": "fee 100: purchase 10",
+        "minTokensOut": "75703056503656",
+        "reservesBefore": {
+          "realSol": "1113222418",
+          "realToken": "754708359350692"
+        },
+        "result": {
+          "completes": false,
+          "fee": "25000000",
+          "reservesAfter": {
+            "realSol": "3588222418",
+            "realToken": "678471645852550"
+          },
+          "solToCurve": "2475000000",
+          "tokensOut": "76236713498142"
+        },
+        "slippageBps": 70,
+        "solIn": "2500000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "65140696718",
+          "cost": "81417136639",
+          "loss": "16276439921"
+        },
+        "feeBps": 100,
+        "label": "fee 100: purchase 11",
+        "minTokensOut": "176818012615841",
+        "reservesBefore": {
+          "realSol": "3588222418",
+          "realToken": "678471645852550"
+        },
+        "result": {
+          "completes": false,
+          "fee": "77777778",
+          "reservesAfter": {
+            "realSol": "11288222417",
+            "realToken": "499741217654996"
+          },
+          "solToCurve": "7699999999",
+          "tokensOut": "178730428197554"
+        },
+        "slippageBps": 107,
+        "solIn": "7777777777"
+      },
+      {
+        "exitLossBefore": {
+          "back": "60116337090",
+          "cost": "73717136640",
+          "loss": "13600799550"
+        },
+        "feeBps": 100,
+        "label": "fee 100: purchase 12",
+        "minTokensOut": "203265317512759",
+        "reservesBefore": {
+          "realSol": "11288222417",
+          "realToken": "499741217654996"
+        },
+        "result": {
+          "completes": false,
+          "fee": "150000000",
+          "reservesAfter": {
+            "realSol": "26138222417",
+            "realToken": "293506114659097"
+          },
+          "solToCurve": "14850000000",
+          "tokensOut": "206235102995899"
+        },
+        "slippageBps": 144,
+        "solIn": "15000000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "58635143584",
+          "cost": "71502405353",
+          "loss": "12867261769"
+        },
+        "feeBps": 100,
+        "label": "fee 100: purchase of 20 SOL",
+        "minTokensOut": "229128251943351",
+        "reservesBefore": {
+          "realSol": "13502953708",
+          "realToken": "460049756451632"
+        },
+        "result": {
+          "completes": false,
+          "fee": "200000000",
+          "reservesAfter": {
+            "realSol": "33302953708",
+            "realToken": "228607077720975"
+          },
+          "solToCurve": "19800000000",
+          "tokensOut": "231442678730657"
+        },
+        "slippageBps": 100,
+        "solIn": "20000000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "60501671044",
+          "cost": "74297352813",
+          "loss": "13795681769"
+        },
+        "feeBps": 100,
+        "label": "fee 100: purchase of 10 SOL",
+        "minTokensOut": "154688173175632",
+        "refusedMinTokensOut": "154688173175633",
+        "reservesBefore": {
+          "realSol": "10708006249",
+          "realToken": "510853538860487"
+        },
+        "result": {
+          "completes": false,
+          "fee": "100000000",
+          "reservesAfter": {
+            "realSol": "20608006249",
+            "realToken": "356165365684855"
+          },
+          "solToCurve": "9900000000",
+          "tokensOut": "154688173175632"
+        },
+        "slippageBps": 0,
+        "solIn": "10000000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "53769893587",
+          "cost": "64397352813",
+          "loss": "10627459226"
+        },
+        "feeBps": 100,
+        "label": "fee 100: the cost of the rest minus one lamport",
+        "minTokensOut": "352603712026476",
+        "reservesBefore": {
+          "realSol": "20608006249",
+          "realToken": "356165365684855"
+        },
+        "result": {
+          "completes": false,
+          "fee": "650478312",
+          "reservesAfter": {
+            "realSol": "85005359061",
+            "realToken": "1546"
+          },
+          "solToCurve": "64397352812",
+          "tokensOut": "356165365683309"
+        },
+        "slippageBps": 100,
+        "solIn": "65047831124"
+      },
+      {
+        "exitLossBefore": {
+          "back": "0",
+          "cost": "1",
+          "loss": "1"
+        },
+        "feeBps": 100,
+        "label": "fee 100: buy what is left",
+        "minTokensOut": "1531",
+        "refusedMinTokensOut": "1547",
+        "reservesBefore": {
+          "realSol": "85005359061",
+          "realToken": "1546"
+        },
+        "result": {
+          "completes": true,
+          "fee": "1",
+          "reservesAfter": {
+            "realSol": "85005359062",
+            "realToken": "0"
+          },
+          "solToCurve": "1",
+          "tokensOut": "1546"
+        },
+        "slippageBps": 100,
+        "solIn": "10000002"
+      },
+      {
+        "exitLossBefore": {
+          "back": "0",
+          "cost": "0",
+          "loss": "0"
+        },
+        "feeBps": 100,
+        "label": "fee 100: a purchase after the sell-out",
+        "reservesBefore": {
+          "realSol": "85005359062",
+          "realToken": "0"
+        },
+        "result": {
+          "code": 6013,
+          "error": "CurveComplete"
+        },
+        "slippageBps": 100,
+        "solIn": "1000000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750268",
+          "cost": "85005359057",
+          "loss": "17587608789"
+        },
+        "feeBps": 100,
+        "label": "fee 100: 12.5 SOL into a new curve",
+        "minTokensOut": "310220442477876",
+        "reservesBefore": {
+          "realSol": "0",
+          "realToken": "793100000000000"
+        },
+        "result": {
+          "completes": false,
+          "fee": "125000000",
+          "reservesAfter": {
+            "realSol": "12375000000",
+            "realToken": "479746017699116"
+          },
+          "solToCurve": "12375000000",
+          "tokensOut": "313353982300884"
+        },
+        "slippageBps": 100,
+        "solIn": "12500000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "59391566308",
+          "cost": "72630359057",
+          "loss": "13238792749"
+        },
+        "feeBps": 100,
+        "label": "fee 100: buy what is left from the middle",
+        "minTokensOut": "474948557522125",
+        "refusedMinTokensOut": "479746017699117",
+        "reservesBefore": {
+          "realSol": "12375000000",
+          "realToken": "479746017699116"
+        },
+        "result": {
+          "completes": true,
+          "fee": "733639991",
+          "reservesAfter": {
+            "realSol": "85005359057",
+            "realToken": "0"
+          },
+          "solToCurve": "72630359057",
+          "tokensOut": "479746017699116"
+        },
+        "slippageBps": 100,
+        "solIn": "73373999048"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750268",
+          "cost": "85005359057",
+          "loss": "17587608789"
+        },
+        "feeBps": 137,
+        "label": "fee 137: purchase 0",
+        "reservesBefore": {
+          "realSol": "0",
+          "realToken": "793100000000000"
+        },
+        "result": {
+          "code": 6010,
+          "error": "ZeroAmount"
+        },
+        "slippageBps": 0,
+        "solIn": "0"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750268",
+          "cost": "85005359057",
+          "loss": "17587608789"
+        },
+        "feeBps": 137,
+        "label": "fee 137: purchase 1",
+        "reservesBefore": {
+          "realSol": "0",
+          "realToken": "793100000000000"
+        },
+        "result": {
+          "code": 6011,
+          "error": "AmountTooSmall"
+        },
+        "slippageBps": 37,
+        "solIn": "1"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750268",
+          "cost": "85005359057",
+          "loss": "17587608789"
+        },
+        "feeBps": 137,
+        "label": "fee 137: purchase 2",
+        "minTokensOut": "35502",
+        "reservesBefore": {
+          "realSol": "0",
+          "realToken": "793100000000000"
+        },
+        "result": {
+          "completes": false,
+          "fee": "1",
+          "reservesAfter": {
+            "realSol": "1",
+            "realToken": "793099999964234"
+          },
+          "solToCurve": "1",
+          "tokensOut": "35766"
+        },
+        "slippageBps": 74,
+        "solIn": "2"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750267",
+          "cost": "85005359056",
+          "loss": "17587608789"
+        },
+        "feeBps": 137,
+        "label": "fee 137: purchase 3",
+        "minTokensOut": "3430857",
+        "reservesBefore": {
+          "realSol": "1",
+          "realToken": "793099999964234"
+        },
+        "result": {
+          "completes": false,
+          "fee": "2",
+          "reservesAfter": {
+            "realSol": "98",
+            "realToken": "793099996494868"
+          },
+          "solToCurve": "97",
+          "tokensOut": "3469366"
+        },
+        "slippageBps": 111,
+        "solIn": "99"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750206",
+          "cost": "85005358959",
+          "loss": "17587608753"
+        },
+        "feeBps": 137,
+        "label": "fee 137: purchase 4",
+        "minTokensOut": "3453258",
+        "reservesBefore": {
+          "realSol": "98",
+          "realToken": "793099996494868"
+        },
+        "result": {
+          "completes": false,
+          "fee": "2",
+          "reservesAfter": {
+            "realSol": "196",
+            "realToken": "793099992989735"
+          },
+          "solToCurve": "98",
+          "tokensOut": "3505133"
+        },
+        "slippageBps": 148,
+        "solIn": "100"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750144",
+          "cost": "85005358861",
+          "loss": "17587608717"
+        },
+        "feeBps": 137,
+        "label": "fee 137: purchase 5",
+        "minTokensOut": "3475393",
+        "refusedMinTokensOut": "3540900",
+        "reservesBefore": {
+          "realSol": "196",
+          "realToken": "793099992989735"
+        },
+        "result": {
+          "completes": false,
+          "fee": "2",
+          "reservesAfter": {
+            "realSol": "295",
+            "realToken": "793099989448836"
+          },
+          "solToCurve": "99",
+          "tokensOut": "3540899"
+        },
+        "slippageBps": 185,
+        "solIn": "101"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750082",
+          "cost": "85005358762",
+          "loss": "17587608680"
+        },
+        "feeBps": 137,
+        "label": "fee 137: purchase 6",
+        "minTokensOut": "344935094",
+        "reservesBefore": {
+          "realSol": "295",
+          "realToken": "793099989448836"
+        },
+        "result": {
+          "completes": false,
+          "fee": "137",
+          "reservesAfter": {
+            "realSol": "10158",
+            "realToken": "793099636682326"
+          },
+          "solToCurve": "9863",
+          "tokensOut": "352766510"
+        },
+        "slippageBps": 222,
+        "solIn": "10000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417743878",
+          "cost": "85005348899",
+          "loss": "17587605021"
+        },
+        "feeBps": 137,
+        "label": "fee 137: purchase 7",
+        "minTokensOut": "34361844780",
+        "reservesBefore": {
+          "realSol": "10158",
+          "realToken": "793099636682326"
+        },
+        "result": {
+          "completes": false,
+          "fee": "13700",
+          "reservesAfter": {
+            "realSol": "996458",
+            "realToken": "793064361202622"
+          },
+          "solToCurve": "986300",
+          "tokensOut": "35275479704"
+        },
+        "slippageBps": 259,
+        "solIn": "1000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417123444",
+          "cost": "85004362599",
+          "loss": "17587239155"
+        },
+        "feeBps": 137,
+        "label": "fee 137: purchase 8",
+        "minTokensOut": "4208867973997",
+        "reservesBefore": {
+          "realSol": "996458",
+          "realToken": "793064361202622"
+        },
+        "result": {
+          "completes": false,
+          "fee": "1691359",
+          "reservesAfter": {
+            "realSol": "122761888",
+            "realToken": "788727110611117"
+          },
+          "solToCurve": "121765430",
+          "tokensOut": "4337250591505"
+        },
+        "slippageBps": 296,
+        "solIn": "123456789"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67340503810",
+          "cost": "84882597169",
+          "loss": "17542093359"
+        },
+        "feeBps": 137,
+        "label": "fee 137: purchase 9",
+        "minTokensOut": "33768577340728",
+        "refusedMinTokensOut": "33880382603319",
+        "reservesBefore": {
+          "realSol": "122761888",
+          "realToken": "788727110611117"
+        },
+        "result": {
+          "completes": false,
+          "fee": "13700000",
+          "reservesAfter": {
+            "realSol": "1109061888",
+            "realToken": "754846728007799"
+          },
+          "solToCurve": "986300000",
+          "tokensOut": "33880382603318"
+        },
+        "slippageBps": 33,
+        "solIn": "1000000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "66718206861",
+          "cost": "83896297169",
+          "loss": "17178090308"
+        },
+        "feeBps": 137,
+        "label": "fee 137: purchase 10",
+        "minTokensOut": "75460341098103",
+        "reservesBefore": {
+          "realSol": "1109061888",
+          "realToken": "754846728007799"
+        },
+        "result": {
+          "completes": false,
+          "fee": "34250000",
+          "reservesAfter": {
+            "realSol": "3574811888",
+            "realToken": "678854440899941"
+          },
+          "solToCurve": "2465750000",
+          "tokensOut": "75992287107858"
+        },
+        "slippageBps": 70,
+        "solIn": "2500000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "65149281597",
+          "cost": "81430547169",
+          "loss": "16281265572"
+        },
+        "feeBps": 137,
+        "label": "fee 137: purchase 11",
+        "minTokensOut": "176407792218530",
+        "reservesBefore": {
+          "realSol": "3574811888",
+          "realToken": "678854440899941"
+        },
+        "result": {
+          "completes": false,
+          "fee": "106555556",
+          "reservesAfter": {
+            "realSol": "11246034109",
+            "realToken": "500538669932055"
+          },
+          "solToCurve": "7671222221",
+          "tokensOut": "178315770967886"
+        },
+        "slippageBps": 107,
+        "solIn": "7777777777"
+      },
+      {
+        "exitLossBefore": {
+          "back": "60144392959",
+          "cost": "73759324948",
+          "loss": "13614931989"
+        },
+        "feeBps": 137,
+        "label": "fee 137: purchase 12",
+        "minTokensOut": "203066134266000",
+        "reservesBefore": {
+          "realSol": "11246034109",
+          "realToken": "500538669932055"
+        },
+        "result": {
+          "completes": false,
+          "fee": "205500000",
+          "reservesAfter": {
+            "realSol": "26040534109",
+            "realToken": "294505660327754"
+          },
+          "solToCurve": "14794500000",
+          "tokensOut": "206033009604301"
+        },
+        "slippageBps": 144,
+        "solIn": "15000000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "58661464332",
+          "cost": "71541546807",
+          "loss": "12880082475"
+        },
+        "feeBps": 137,
+        "label": "fee 137: purchase of 20 SOL",
+        "minTokensOut": "228886574217302",
+        "reservesBefore": {
+          "realSol": "13463812252",
+          "realToken": "460716120230737"
+        },
+        "result": {
+          "completes": false,
+          "fee": "274000000",
+          "reservesAfter": {
+            "realSol": "33189812252",
+            "realToken": "229517560415281"
+          },
+          "solToCurve": "19726000000",
+          "tokensOut": "231198559815456"
+        },
+        "slippageBps": 100,
+        "solIn": "20000000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "60517202866",
+          "cost": "74320775160",
+          "loss": "13803572294"
+        },
+        "feeBps": 137,
+        "label": "fee 137: purchase of 10 SOL",
+        "minTokensOut": "154383090092421",
+        "refusedMinTokensOut": "154383090092422",
+        "reservesBefore": {
+          "realSol": "10684583900",
+          "realToken": "511308780207640"
+        },
+        "result": {
+          "completes": false,
+          "fee": "137000000",
+          "reservesAfter": {
+            "realSol": "20547583900",
+            "realToken": "356925690115219"
+          },
+          "solToCurve": "9863000000",
+          "tokensOut": "154383090092421"
+        },
+        "slippageBps": 0,
+        "solIn": "10000000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "53812014915",
+          "cost": "64457775160",
+          "loss": "10645760245"
+        },
+        "feeBps": 137,
+        "label": "fee 137: the cost of the rest minus one lamport",
+        "minTokensOut": "353356433212686",
+        "reservesBefore": {
+          "realSol": "20547583900",
+          "realToken": "356925690115219"
+        },
+        "result": {
+          "completes": false,
+          "fee": "895337646",
+          "reservesAfter": {
+            "realSol": "85005359059",
+            "realToken": "1395"
+          },
+          "solToCurve": "64457775159",
+          "tokensOut": "356925690113824"
+        },
+        "slippageBps": 100,
+        "solIn": "65353112805"
+      },
+      {
+        "exitLossBefore": {
+          "back": "0",
+          "cost": "1",
+          "loss": "1"
+        },
+        "feeBps": 137,
+        "label": "fee 137: buy what is left",
+        "minTokensOut": "1382",
+        "refusedMinTokensOut": "1396",
+        "reservesBefore": {
+          "realSol": "85005359059",
+          "realToken": "1395"
+        },
+        "result": {
+          "completes": true,
+          "fee": "1",
+          "reservesAfter": {
+            "realSol": "85005359060",
+            "realToken": "0"
+          },
+          "solToCurve": "1",
+          "tokensOut": "1395"
+        },
+        "slippageBps": 100,
+        "solIn": "10000002"
+      },
+      {
+        "exitLossBefore": {
+          "back": "0",
+          "cost": "0",
+          "loss": "0"
+        },
+        "feeBps": 137,
+        "label": "fee 137: a purchase after the sell-out",
+        "reservesBefore": {
+          "realSol": "85005359060",
+          "realToken": "0"
+        },
+        "result": {
+          "code": 6013,
+          "error": "CurveComplete"
+        },
+        "slippageBps": 100,
+        "solIn": "1000000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750268",
+          "cost": "85005359057",
+          "loss": "17587608789"
+        },
+        "feeBps": 137,
+        "label": "fee 137: 12.5 SOL into a new curve",
+        "minTokensOut": "309398724566636",
+        "reservesBefore": {
+          "realSol": "0",
+          "realToken": "793100000000000"
+        },
+        "result": {
+          "completes": false,
+          "fee": "171250000",
+          "reservesAfter": {
+            "realSol": "12328750000",
+            "realToken": "480576035791277"
+          },
+          "solToCurve": "12328750000",
+          "tokensOut": "312523964208723"
+        },
+        "slippageBps": 100,
+        "solIn": "12500000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "59422490893",
+          "cost": "72676609057",
+          "loss": "13254118164"
+        },
+        "feeBps": 137,
+        "label": "fee 137: buy what is left from the middle",
+        "minTokensOut": "475770275433365",
+        "refusedMinTokensOut": "480576035791278",
+        "reservesBefore": {
+          "realSol": "12328750000",
+          "realToken": "480576035791277"
+        },
+        "result": {
+          "completes": true,
+          "fee": "1009499690",
+          "reservesAfter": {
+            "realSol": "85005359057",
+            "realToken": "0"
+          },
+          "solToCurve": "72676609057",
+          "tokensOut": "480576035791277"
+        },
+        "slippageBps": 100,
+        "solIn": "73696108747"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750268",
+          "cost": "85005359057",
+          "loss": "17587608789"
+        },
+        "feeBps": 200,
+        "label": "fee 200: purchase 0",
+        "reservesBefore": {
+          "realSol": "0",
+          "realToken": "793100000000000"
+        },
+        "result": {
+          "code": 6010,
+          "error": "ZeroAmount"
+        },
+        "slippageBps": 0,
+        "solIn": "0"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750268",
+          "cost": "85005359057",
+          "loss": "17587608789"
+        },
+        "feeBps": 200,
+        "label": "fee 200: purchase 1",
+        "reservesBefore": {
+          "realSol": "0",
+          "realToken": "793100000000000"
+        },
+        "result": {
+          "code": 6011,
+          "error": "AmountTooSmall"
+        },
+        "slippageBps": 37,
+        "solIn": "1"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750268",
+          "cost": "85005359057",
+          "loss": "17587608789"
+        },
+        "feeBps": 200,
+        "label": "fee 200: purchase 2",
+        "minTokensOut": "35502",
+        "reservesBefore": {
+          "realSol": "0",
+          "realToken": "793100000000000"
+        },
+        "result": {
+          "completes": false,
+          "fee": "1",
+          "reservesAfter": {
+            "realSol": "1",
+            "realToken": "793099999964234"
+          },
+          "solToCurve": "1",
+          "tokensOut": "35766"
+        },
+        "slippageBps": 74,
+        "solIn": "2"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750267",
+          "cost": "85005359056",
+          "loss": "17587608789"
+        },
+        "feeBps": 200,
+        "label": "fee 200: purchase 3",
+        "minTokensOut": "3430857",
+        "reservesBefore": {
+          "realSol": "1",
+          "realToken": "793099999964234"
+        },
+        "result": {
+          "completes": false,
+          "fee": "2",
+          "reservesAfter": {
+            "realSol": "98",
+            "realToken": "793099996494868"
+          },
+          "solToCurve": "97",
+          "tokensOut": "3469366"
+        },
+        "slippageBps": 111,
+        "solIn": "99"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750206",
+          "cost": "85005358959",
+          "loss": "17587608753"
+        },
+        "feeBps": 200,
+        "label": "fee 200: purchase 4",
+        "minTokensOut": "3453258",
+        "reservesBefore": {
+          "realSol": "98",
+          "realToken": "793099996494868"
+        },
+        "result": {
+          "completes": false,
+          "fee": "2",
+          "reservesAfter": {
+            "realSol": "196",
+            "realToken": "793099992989735"
+          },
+          "solToCurve": "98",
+          "tokensOut": "3505133"
+        },
+        "slippageBps": 148,
+        "solIn": "100"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750144",
+          "cost": "85005358861",
+          "loss": "17587608717"
+        },
+        "feeBps": 200,
+        "label": "fee 200: purchase 5",
+        "minTokensOut": "3440289",
+        "refusedMinTokensOut": "3505134",
+        "reservesBefore": {
+          "realSol": "196",
+          "realToken": "793099992989735"
+        },
+        "result": {
+          "completes": false,
+          "fee": "3",
+          "reservesAfter": {
+            "realSol": "294",
+            "realToken": "793099989484602"
+          },
+          "solToCurve": "98",
+          "tokensOut": "3505133"
+        },
+        "slippageBps": 185,
+        "solIn": "101"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750083",
+          "cost": "85005358763",
+          "loss": "17587608680"
+        },
+        "feeBps": 200,
+        "label": "fee 200: purchase 6",
+        "minTokensOut": "342731818",
+        "reservesBefore": {
+          "realSol": "294",
+          "realToken": "793099989484602"
+        },
+        "result": {
+          "completes": false,
+          "fee": "200",
+          "reservesAfter": {
+            "realSol": "10094",
+            "realToken": "793099638971391"
+          },
+          "solToCurve": "9800",
+          "tokensOut": "350513211"
+        },
+        "slippageBps": 222,
+        "solIn": "10000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417743918",
+          "cost": "85005348963",
+          "loss": "17587605045"
+        },
+        "feeBps": 200,
+        "label": "fee 200: purchase 7",
+        "minTokensOut": "34142365507",
+        "reservesBefore": {
+          "realSol": "10094",
+          "realToken": "793099638971391"
+        },
+        "result": {
+          "completes": false,
+          "fee": "20000",
+          "reservesAfter": {
+            "realSol": "990094",
+            "realToken": "793064588806617"
+          },
+          "solToCurve": "980000",
+          "tokensOut": "35050164774"
+        },
+        "slippageBps": 259,
+        "solIn": "1000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417127447",
+          "cost": "85004368963",
+          "loss": "17587241516"
+        },
+        "feeBps": 200,
+        "label": "fee 200: purchase 8",
+        "minTokensOut": "4182093572217",
+        "reservesBefore": {
+          "realSol": "990094",
+          "realToken": "793064588806617"
+        },
+        "result": {
+          "completes": false,
+          "fee": "2469136",
+          "reservesAfter": {
+            "realSol": "121977747",
+            "realToken": "788754929313401"
+          },
+          "solToCurve": "120987653",
+          "tokensOut": "4309659493216"
+        },
+        "slippageBps": 296,
+        "solIn": "123456789"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67340997367",
+          "cost": "84883381310",
+          "loss": "17542383943"
+        },
+        "feeBps": 200,
+        "label": "fee 200: purchase 9",
+        "minTokensOut": "33561396293726",
+        "refusedMinTokensOut": "33672515595191",
+        "reservesBefore": {
+          "realSol": "121977747",
+          "realToken": "788754929313401"
+        },
+        "result": {
+          "completes": false,
+          "fee": "20000000",
+          "reservesAfter": {
+            "realSol": "1101977747",
+            "realToken": "755082413718211"
+          },
+          "solToCurve": "980000000",
+          "tokensOut": "33672515595190"
+        },
+        "slippageBps": 33,
+        "solIn": "1000000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "66722687213",
+          "cost": "83903381310",
+          "loss": "17180694097"
+        },
+        "feeBps": 200,
+        "label": "fee 200: purchase 10",
+        "minTokensOut": "75046454316378",
+        "reservesBefore": {
+          "realSol": "1101977747",
+          "realToken": "755082413718211"
+        },
+        "result": {
+          "completes": false,
+          "fee": "50000000",
+          "reservesAfter": {
+            "realSol": "3551977747",
+            "realToken": "679506931022967"
+          },
+          "solToCurve": "2450000000",
+          "tokensOut": "75575482695244"
+        },
+        "slippageBps": 70,
+        "solIn": "2500000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "65163897789",
+          "cost": "81453381310",
+          "loss": "16289483521"
+        },
+        "feeBps": 200,
+        "label": "fee 200: purchase 11",
+        "minTokensOut": "175706285416134",
+        "reservesBefore": {
+          "realSol": "3551977747",
+          "realToken": "679506931022967"
+        },
+        "result": {
+          "completes": false,
+          "fee": "155555556",
+          "reservesAfter": {
+            "realSol": "11174199968",
+            "realToken": "501900254164447"
+          },
+          "solToCurve": "7622222221",
+          "tokensOut": "177606676858520"
+        },
+        "slippageBps": 107,
+        "solIn": "7777777777"
+      },
+      {
+        "exitLossBefore": {
+          "back": "60192150137",
+          "cost": "73831159089",
+          "loss": "13639008952"
+        },
+        "feeBps": 200,
+        "label": "fee 200: purchase 12",
+        "minTokensOut": "202722764082582",
+        "reservesBefore": {
+          "realSol": "11174199968",
+          "realToken": "501900254164447"
+        },
+        "result": {
+          "completes": false,
+          "fee": "300000000",
+          "reservesAfter": {
+            "realSol": "25874199968",
+            "realToken": "296215631515724"
+          },
+          "solToCurve": "14700000000",
+          "tokensOut": "205684622648723"
+        },
+        "slippageBps": 144,
+        "solIn": "15000000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "58706370891",
+          "cost": "71608344927",
+          "loss": "12901974036"
+        },
+        "feeBps": 200,
+        "label": "fee 200: purchase of 20 SOL",
+        "minTokensOut": "228471707455414",
+        "reservesBefore": {
+          "realSol": "13397014136",
+          "realToken": "461856101022717"
+        },
+        "result": {
+          "completes": false,
+          "fee": "400000000",
+          "reservesAfter": {
+            "realSol": "32997014136",
+            "realToken": "231076598542501"
+          },
+          "solToCurve": "19600000000",
+          "tokensOut": "230779502480216"
+        },
+        "slippageBps": 100,
+        "solIn": "20000000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "60543752653",
+          "cost": "74360819199",
+          "loss": "13817066546"
+        },
+        "feeBps": 200,
+        "label": "fee 200: purchase of 10 SOL",
+        "minTokensOut": "153861753002078",
+        "refusedMinTokensOut": "153861753002079",
+        "reservesBefore": {
+          "realSol": "10644539864",
+          "realToken": "512088299271250"
+        },
+        "result": {
+          "completes": false,
+          "fee": "200000000",
+          "reservesAfter": {
+            "realSol": "20444539864",
+            "realToken": "358226546269172"
+          },
+          "solToCurve": "9800000000",
+          "tokensOut": "153861753002078"
+        },
+        "slippageBps": 0,
+        "solIn": "10000000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "53883818398",
+          "cost": "64560819199",
+          "loss": "10677000801"
+        },
+        "feeBps": 200,
+        "label": "fee 200: the cost of the rest minus one lamport",
+        "minTokensOut": "354644280805636",
+        "reservesBefore": {
+          "realSol": "20444539864",
+          "realToken": "358226546269172"
+        },
+        "result": {
+          "completes": false,
+          "fee": "1317567739",
+          "reservesAfter": {
+            "realSol": "85005359062",
+            "realToken": "853"
+          },
+          "solToCurve": "64560819198",
+          "tokensOut": "358226546268319"
+        },
+        "slippageBps": 100,
+        "solIn": "65878386937"
+      },
+      {
+        "exitLossBefore": {
+          "back": "0",
+          "cost": "1",
+          "loss": "1"
+        },
+        "feeBps": 200,
+        "label": "fee 200: buy what is left",
+        "minTokensOut": "845",
+        "refusedMinTokensOut": "854",
+        "reservesBefore": {
+          "realSol": "85005359062",
+          "realToken": "853"
+        },
+        "result": {
+          "completes": true,
+          "fee": "1",
+          "reservesAfter": {
+            "realSol": "85005359063",
+            "realToken": "0"
+          },
+          "solToCurve": "1",
+          "tokensOut": "853"
+        },
+        "slippageBps": 100,
+        "solIn": "10000002"
+      },
+      {
+        "exitLossBefore": {
+          "back": "0",
+          "cost": "0",
+          "loss": "0"
+        },
+        "feeBps": 200,
+        "label": "fee 200: a purchase after the sell-out",
+        "reservesBefore": {
+          "realSol": "85005359063",
+          "realToken": "0"
+        },
+        "result": {
+          "code": 6013,
+          "error": "CurveComplete"
+        },
+        "slippageBps": 100,
+        "solIn": "1000000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750268",
+          "cost": "85005359057",
+          "loss": "17587608789"
+        },
+        "feeBps": 200,
+        "label": "fee 200: 12.5 SOL into a new curve",
+        "minTokensOut": "307995443786982",
+        "reservesBefore": {
+          "realSol": "0",
+          "realToken": "793100000000000"
+        },
+        "result": {
+          "completes": false,
+          "fee": "250000000",
+          "reservesAfter": {
+            "realSol": "12250000000",
+            "realToken": "481993491124261"
+          },
+          "solToCurve": "12250000000",
+          "tokensOut": "311106508875739"
+        },
+        "slippageBps": 100,
+        "solIn": "12500000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "59475129761",
+          "cost": "72755359057",
+          "loss": "13280229296"
+        },
+        "feeBps": 200,
+        "label": "fee 200: buy what is left from the middle",
+        "minTokensOut": "477173556213019",
+        "refusedMinTokensOut": "481993491124262",
+        "reservesBefore": {
+          "realSol": "12250000000",
+          "realToken": "481993491124261"
+        },
+        "result": {
+          "completes": true,
+          "fee": "1484803247",
+          "reservesAfter": {
+            "realSol": "85005359057",
+            "realToken": "0"
+          },
+          "solToCurve": "72755359057",
+          "tokensOut": "481993491124261"
+        },
+        "slippageBps": 100,
+        "solIn": "74250162304"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750268",
+          "cost": "85005359057",
+          "loss": "17587608789"
+        },
+        "feeBps": 100,
+        "label": "the whole curve in one purchase",
+        "minTokensOut": "785169000000000",
+        "refusedMinTokensOut": "793100000000001",
+        "reservesBefore": {
+          "realSol": "0",
+          "realToken": "793100000000000"
+        },
+        "result": {
+          "completes": true,
+          "fee": "858639991",
+          "reservesAfter": {
+            "realSol": "85005359057",
+            "realToken": "0"
+          },
+          "solToCurve": "85005359057",
+          "tokensOut": "793100000000000"
+        },
+        "slippageBps": 100,
+        "solIn": "85873999048"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750268",
+          "cost": "85005359057",
+          "loss": "17587608789"
+        },
+        "feeBps": 100,
+        "label": "a budget of 1000 SOL on a new curve",
+        "minTokensOut": "785169000000000",
+        "reservesBefore": {
+          "realSol": "0",
+          "realToken": "793100000000000"
+        },
+        "result": {
+          "completes": true,
+          "fee": "858639991",
+          "reservesAfter": {
+            "realSol": "85005359057",
+            "realToken": "0"
+          },
+          "solToCurve": "85005359057",
+          "tokensOut": "793100000000000"
+        },
+        "slippageBps": 100,
+        "solIn": "1000000000000"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750268",
+          "cost": "85005359057",
+          "loss": "17587608789"
+        },
+        "feeBps": 200,
+        "label": "the whole curve in one purchase at 2%",
+        "minTokensOut": "785169000000000",
+        "refusedMinTokensOut": "793100000000001",
+        "reservesBefore": {
+          "realSol": "0",
+          "realToken": "793100000000000"
+        },
+        "result": {
+          "completes": true,
+          "fee": "1734803247",
+          "reservesAfter": {
+            "realSol": "85005359057",
+            "realToken": "0"
+          },
+          "solToCurve": "85005359057",
+          "tokensOut": "793100000000000"
+        },
+        "slippageBps": 100,
+        "solIn": "86750162304"
+      },
+      {
+        "exitLossBefore": {
+          "back": "67417750268",
+          "cost": "85005359057",
+          "loss": "17587608789"
+        },
+        "feeBps": 100,
+        "label": "J: buying what is left, 2 days after creation",
+        "minTokensOut": "785169000000000",
+        "refusedMinTokensOut": "793100000000001",
+        "reservesBefore": {
+          "realSol": "0",
+          "realToken": "793100000000000"
+        },
+        "result": {
+          "completes": true,
+          "fee": "858639991",
+          "reservesAfter": {
+            "realSol": "85005359057",
+            "realToken": "0"
+          },
+          "solToCurve": "85005359057",
+          "tokensOut": "793100000000000"
+        },
+        "slippageBps": 100,
+        "solIn": "85873999048"
+      }
+    ],
+    "sells": [
+      {
+        "feeBps": 100,
+        "label": "A: a sale back above half",
+        "minSolOut": "70",
+        "refusedMinSolOut": "71",
+        "reservesBefore": {
+          "realSol": "17586665682",
+          "realToken": "396549999987626"
+        },
+        "result": {
+          "fee": "1",
+          "reservesAfter": {
+            "realSol": "17586665611",
+            "realToken": "396550001000000"
+          },
+          "solFromCurve": "71",
+          "solToSeller": "70"
+        },
+        "slippageBps": 100,
+        "tokensIn": "1012374"
+      },
+      {
+        "feeBps": 100,
+        "label": "B: the creator sells a third",
+        "minSolOut": "330471106",
+        "reservesBefore": {
+          "realSol": "990000000",
+          "realToken": "758822168441433"
+        },
+        "result": {
+          "fee": "3371811",
+          "reservesAfter": {
+            "realSol": "652818992",
+            "realToken": "770248112294288"
+          },
+          "solFromCurve": "337181008",
+          "solToSeller": "333809197"
+        },
+        "slippageBps": 100,
+        "tokensIn": "11425943852855"
+      },
+      {
+        "feeBps": 0,
+        "label": "fee 0: sale 0",
+        "reservesBefore": {
+          "realSol": "26402244869",
+          "realToken": "290821964609118"
+        },
+        "result": {
+          "code": 6010,
+          "error": "ZeroAmount"
+        },
+        "slippageBps": 100,
+        "tokensIn": "0"
+      },
+      {
+        "feeBps": 0,
+        "label": "fee 0: sale 1",
+        "reservesBefore": {
+          "realSol": "26402244869",
+          "realToken": "290821964609118"
+        },
+        "result": {
+          "code": 6011,
+          "error": "AmountTooSmall"
+        },
+        "slippageBps": 100,
+        "tokensIn": "1"
+      },
+      {
+        "feeBps": 0,
+        "label": "fee 0: sale 2",
+        "minSolOut": "98",
+        "reservesBefore": {
+          "realSol": "26402244869",
+          "realToken": "290821964609118"
+        },
+        "result": {
+          "fee": "0",
+          "reservesAfter": {
+            "realSol": "26402244771",
+            "realToken": "290821965609118"
+          },
+          "solFromCurve": "98",
+          "solToSeller": "98"
+        },
+        "slippageBps": 100,
+        "tokensIn": "1000000"
+      },
+      {
+        "feeBps": 0,
+        "label": "fee 0: sale 3",
+        "minSolOut": "1207849",
+        "refusedMinSolOut": "1220050",
+        "reservesBefore": {
+          "realSol": "26402244771",
+          "realToken": "290821965609118"
+        },
+        "result": {
+          "fee": "0",
+          "reservesAfter": {
+            "realSol": "26401024722",
+            "realToken": "290834311288019"
+          },
+          "solFromCurve": "1220049",
+          "solToSeller": "1220049"
+        },
+        "slippageBps": 100,
+        "tokensIn": "12345678901"
+      },
+      {
+        "feeBps": 0,
+        "label": "fee 0: sale 4",
+        "minSolOut": "12664685911",
+        "reservesBefore": {
+          "realSol": "26401024722",
+          "realToken": "290834311288019"
+        },
+        "result": {
+          "fee": "0",
+          "reservesAfter": {
+            "realSol": "13608412691",
+            "realToken": "458260323084979"
+          },
+          "solFromCurve": "12792612031",
+          "solToSeller": "12792612031"
+        },
+        "slippageBps": 100,
+        "tokensIn": "167426011796960"
+      },
+      {
+        "feeBps": 0,
+        "label": "fee 0: sale of half",
+        "minSolOut": "20553708267",
+        "reservesBefore": {
+          "realSol": "33608412691",
+          "realToken": "226165135716966"
+        },
+        "result": {
+          "fee": "0",
+          "reservesAfter": {
+            "realSol": "10770959061",
+            "realToken": "509632567858483"
+          },
+          "solFromCurve": "22837453630",
+          "solToSeller": "22837453630"
+        },
+        "slippageBps": 1000,
+        "tokensIn": "283467432141517"
+      },
+      {
+        "feeBps": 1,
+        "label": "fee 1: sale 0",
+        "reservesBefore": {
+          "realSol": "26399604639",
+          "realToken": "290848681768967"
+        },
+        "result": {
+          "code": 6010,
+          "error": "ZeroAmount"
+        },
+        "slippageBps": 100,
+        "tokensIn": "0"
+      },
+      {
+        "feeBps": 1,
+        "label": "fee 1: sale 1",
+        "reservesBefore": {
+          "realSol": "26399604639",
+          "realToken": "290848681768967"
+        },
+        "result": {
+          "code": 6011,
+          "error": "AmountTooSmall"
+        },
+        "slippageBps": 100,
+        "tokensIn": "1"
+      },
+      {
+        "feeBps": 1,
+        "label": "fee 1: sale 2",
+        "minSolOut": "97",
+        "reservesBefore": {
+          "realSol": "26399604639",
+          "realToken": "290848681768967"
+        },
+        "result": {
+          "fee": "1",
+          "reservesAfter": {
+            "realSol": "26399604541",
+            "realToken": "290848682768967"
+          },
+          "solFromCurve": "98",
+          "solToSeller": "97"
+        },
+        "slippageBps": 100,
+        "tokensIn": "1000000"
+      },
+      {
+        "feeBps": 1,
+        "label": "fee 1: sale 3",
+        "minSolOut": "1207615",
+        "refusedMinSolOut": "1219814",
+        "reservesBefore": {
+          "realSol": "26399604541",
+          "realToken": "290848682768967"
+        },
+        "result": {
+          "fee": "122",
+          "reservesAfter": {
+            "realSol": "26398384606",
+            "realToken": "290861028447868"
+          },
+          "solFromCurve": "1219935",
+          "solToSeller": "1219813"
+        },
+        "slippageBps": 100,
+        "tokensIn": "12345678901"
+      },
+      {
+        "feeBps": 1,
+        "label": "fee 1: sale 4",
+        "minSolOut": "12661847586",
+        "reservesBefore": {
+          "realSol": "26398384606",
+          "realToken": "290861028447868"
+        },
+        "result": {
+          "fee": "1279103",
+          "reservesAfter": {
+            "realSol": "13607360467",
+            "realToken": "458278134524879"
+          },
+          "solFromCurve": "12791024139",
+          "solToSeller": "12789745036"
+        },
+        "slippageBps": 100,
+        "tokensIn": "167417106077011"
+      },
+      {
+        "feeBps": 1,
+        "label": "fee 1: sale of half",
+        "minSolOut": "20549470420",
+        "reservesBefore": {
+          "realSol": "33605360467",
+          "realToken": "226189420211446"
+        },
+        "result": {
+          "fee": "2283503",
+          "reservesAfter": {
+            "realSol": "10770332053",
+            "realToken": "509644710105723"
+          },
+          "solFromCurve": "22835028414",
+          "solToSeller": "22832744911"
+        },
+        "slippageBps": 1000,
+        "tokensIn": "283455289894277"
+      },
+      {
+        "feeBps": 50,
+        "label": "fee 50: sale 0",
+        "reservesBefore": {
+          "realSol": "26270233641",
+          "realToken": "292160891116431"
+        },
+        "result": {
+          "code": 6010,
+          "error": "ZeroAmount"
+        },
+        "slippageBps": 100,
+        "tokensIn": "0"
+      },
+      {
+        "feeBps": 50,
+        "label": "fee 50: sale 1",
+        "reservesBefore": {
+          "realSol": "26270233641",
+          "realToken": "292160891116431"
+        },
+        "result": {
+          "code": 6011,
+          "error": "AmountTooSmall"
+        },
+        "slippageBps": 100,
+        "tokensIn": "1"
+      },
+      {
+        "feeBps": 50,
+        "label": "fee 50: sale 2",
+        "minSolOut": "97",
+        "reservesBefore": {
+          "realSol": "26270233641",
+          "realToken": "292160891116431"
+        },
+        "result": {
+          "fee": "1",
+          "reservesAfter": {
+            "realSol": "26270233543",
+            "realToken": "292160892116431"
+          },
+          "solFromCurve": "98",
+          "solToSeller": "97"
+        },
+        "slippageBps": 100,
+        "tokensIn": "1000000"
+      },
+      {
+        "feeBps": 50,
+        "label": "fee 50: sale 3",
+        "minSolOut": "1196190",
+        "refusedMinSolOut": "1208273",
+        "reservesBefore": {
+          "realSol": "26270233543",
+          "realToken": "292160892116431"
+        },
+        "result": {
+          "fee": "6072",
+          "reservesAfter": {
+            "realSol": "26269019199",
+            "realToken": "292173237795332"
+          },
+          "solFromCurve": "1214344",
+          "solToSeller": "1208272"
+        },
+        "slippageBps": 100,
+        "tokensIn": "12345678901"
+      },
+      {
+        "feeBps": 50,
+        "label": "fee 50: sale 4",
+        "minSolOut": "12523212653",
+        "reservesBefore": {
+          "realSol": "26269019199",
+          "realToken": "292173237795332"
+        },
+        "result": {
+          "fee": "63566381",
+          "reservesAfter": {
+            "realSol": "13555743068",
+            "realToken": "459152940756521"
+          },
+          "solFromCurve": "12713276131",
+          "solToSeller": "12649709750"
+        },
+        "slippageBps": 100,
+        "tokensIn": "166979702961189"
+      },
+      {
+        "feeBps": 50,
+        "label": "fee 50: sale of half",
+        "minSolOut": "20342354085",
+        "reservesBefore": {
+          "realSol": "33455743068",
+          "realToken": "227382689397328"
+        },
+        "result": {
+          "fee": "113580984",
+          "reservesAfter": {
+            "realSol": "10739546434",
+            "realToken": "510241344698664"
+          },
+          "solFromCurve": "22716196634",
+          "solToSeller": "22602615650"
+        },
+        "slippageBps": 1000,
+        "tokensIn": "282858655301336"
+      },
+      {
+        "feeBps": 100,
+        "label": "fee 100: sale 0",
+        "reservesBefore": {
+          "realSol": "26138222417",
+          "realToken": "293506114659097"
+        },
+        "result": {
+          "code": 6010,
+          "error": "ZeroAmount"
+        },
+        "slippageBps": 100,
+        "tokensIn": "0"
+      },
+      {
+        "feeBps": 100,
+        "label": "fee 100: sale 1",
+        "reservesBefore": {
+          "realSol": "26138222417",
+          "realToken": "293506114659097"
+        },
+        "result": {
+          "code": 6011,
+          "error": "AmountTooSmall"
+        },
+        "slippageBps": 100,
+        "tokensIn": "1"
+      },
+      {
+        "feeBps": 100,
+        "label": "fee 100: sale 2",
+        "minSolOut": "96",
+        "reservesBefore": {
+          "realSol": "26138222417",
+          "realToken": "293506114659097"
+        },
+        "result": {
+          "fee": "1",
+          "reservesAfter": {
+            "realSol": "26138222320",
+            "realToken": "293506115659097"
+          },
+          "solFromCurve": "97",
+          "solToSeller": "96"
+        },
+        "slippageBps": 100,
+        "tokensIn": "1000000"
+      },
+      {
+        "feeBps": 100,
+        "label": "fee 100: sale 3",
+        "minSolOut": "1184601",
+        "refusedMinSolOut": "1196567",
+        "reservesBefore": {
+          "realSol": "26138222320",
+          "realToken": "293506115659097"
+        },
+        "result": {
+          "fee": "12087",
+          "reservesAfter": {
+            "realSol": "26137013667",
+            "realToken": "293518461337998"
+          },
+          "solFromCurve": "1208653",
+          "solToSeller": "1196566"
+        },
+        "slippageBps": 100,
+        "tokensIn": "12345678901"
+      },
+      {
+        "feeBps": 100,
+        "label": "fee 100: sale 4",
+        "minSolOut": "12382642166",
+        "reservesBefore": {
+          "realSol": "26137013667",
+          "realToken": "293518461337998"
+        },
+        "result": {
+          "fee": "126340600",
+          "reservesAfter": {
+            "realSol": "13502953708",
+            "realToken": "460049756451632"
+          },
+          "solFromCurve": "12634059959",
+          "solToSeller": "12507719359"
+        },
+        "slippageBps": 100,
+        "tokensIn": "166531295113634"
+      },
+      {
+        "feeBps": 100,
+        "label": "fee 100: sale of half",
+        "minSolOut": "20132098186",
+        "reservesBefore": {
+          "realSol": "33302953708",
+          "realToken": "228607077720975"
+        },
+        "result": {
+          "fee": "225949475",
+          "reservesAfter": {
+            "realSol": "10708006249",
+            "realToken": "510853538860487"
+          },
+          "solFromCurve": "22594947459",
+          "solToSeller": "22368997984"
+        },
+        "slippageBps": 1000,
+        "tokensIn": "282246461139512"
+      },
+      {
+        "feeBps": 137,
+        "label": "fee 137: sale 0",
+        "reservesBefore": {
+          "realSol": "26040534109",
+          "realToken": "294505660327754"
+        },
+        "result": {
+          "code": 6010,
+          "error": "ZeroAmount"
+        },
+        "slippageBps": 100,
+        "tokensIn": "0"
+      },
+      {
+        "feeBps": 137,
+        "label": "fee 137: sale 1",
+        "reservesBefore": {
+          "realSol": "26040534109",
+          "realToken": "294505660327754"
+        },
+        "result": {
+          "code": 6011,
+          "error": "AmountTooSmall"
+        },
+        "slippageBps": 100,
+        "tokensIn": "1"
+      },
+      {
+        "feeBps": 137,
+        "label": "fee 137: sale 2",
+        "minSolOut": "95",
+        "reservesBefore": {
+          "realSol": "26040534109",
+          "realToken": "294505660327754"
+        },
+        "result": {
+          "fee": "2",
+          "reservesAfter": {
+            "realSol": "26040534012",
+            "realToken": "294505661327754"
+          },
+          "solFromCurve": "97",
+          "solToSeller": "95"
+        },
+        "slippageBps": 100,
+        "tokensIn": "1000000"
+      },
+      {
+        "feeBps": 137,
+        "label": "fee 137: sale 3",
+        "minSolOut": "1176071",
+        "refusedMinSolOut": "1187951",
+        "reservesBefore": {
+          "realSol": "26040534012",
+          "realToken": "294505661327754"
+        },
+        "result": {
+          "fee": "16501",
+          "reservesAfter": {
+            "realSol": "26039329561",
+            "realToken": "294518007006655"
+          },
+          "solFromCurve": "1204451",
+          "solToSeller": "1187950"
+        },
+        "slippageBps": 100,
+        "tokensIn": "12345678901"
+      },
+      {
+        "feeBps": 137,
+        "label": "fee 137: sale 4",
+        "minSolOut": "12279200394",
+        "reservesBefore": {
+          "realSol": "26039329561",
+          "realToken": "294518007006655"
+        },
+        "result": {
+          "fee": "172284588",
+          "reservesAfter": {
+            "realSol": "13463812252",
+            "realToken": "460716120230737"
+          },
+          "solFromCurve": "12575517309",
+          "solToSeller": "12403232721"
+        },
+        "slippageBps": 100,
+        "tokensIn": "166198113224082"
+      },
+      {
+        "feeBps": 137,
+        "label": "fee 137: sale of half",
+        "minSolOut": "19977216051",
+        "reservesBefore": {
+          "realSol": "33189812252",
+          "realToken": "229517560415281"
+        },
+        "result": {
+          "fee": "308321629",
+          "reservesAfter": {
+            "realSol": "10684583900",
+            "realToken": "511308780207640"
+          },
+          "solFromCurve": "22505228352",
+          "solToSeller": "22196906723"
+        },
+        "slippageBps": 1000,
+        "tokensIn": "281791219792359"
+      },
+      {
+        "feeBps": 200,
+        "label": "fee 200: sale 0",
+        "reservesBefore": {
+          "realSol": "25874199968",
+          "realToken": "296215631515724"
+        },
+        "result": {
+          "code": 6010,
+          "error": "ZeroAmount"
+        },
+        "slippageBps": 100,
+        "tokensIn": "0"
+      },
+      {
+        "feeBps": 200,
+        "label": "fee 200: sale 1",
+        "reservesBefore": {
+          "realSol": "25874199968",
+          "realToken": "296215631515724"
+        },
+        "result": {
+          "code": 6011,
+          "error": "AmountTooSmall"
+        },
+        "slippageBps": 100,
+        "tokensIn": "1"
+      },
+      {
+        "feeBps": 200,
+        "label": "fee 200: sale 2",
+        "minSolOut": "94",
+        "reservesBefore": {
+          "realSol": "25874199968",
+          "realToken": "296215631515724"
+        },
+        "result": {
+          "fee": "2",
+          "reservesAfter": {
+            "realSol": "25874199872",
+            "realToken": "296215632515724"
+          },
+          "solFromCurve": "96",
+          "solToSeller": "94"
+        },
+        "slippageBps": 100,
+        "tokensIn": "1000000"
+      },
+      {
+        "feeBps": 200,
+        "label": "fee 200: sale 3",
+        "minSolOut": "1161631",
+        "refusedMinSolOut": "1173365",
+        "reservesBefore": {
+          "realSol": "25874199872",
+          "realToken": "296215632515724"
+        },
+        "result": {
+          "fee": "23947",
+          "reservesAfter": {
+            "realSol": "25873002561",
+            "realToken": "296227978194625"
+          },
+          "solFromCurve": "1197311",
+          "solToSeller": "1173364"
+        },
+        "slippageBps": 100,
+        "tokensIn": "12345678901"
+      },
+      {
+        "feeBps": 200,
+        "label": "fee 200: sale 4",
+        "minSolOut": "12104203970",
+        "reservesBefore": {
+          "realSol": "25873002561",
+          "realToken": "296227978194625"
+        },
+        "result": {
+          "fee": "249519769",
+          "reservesAfter": {
+            "realSol": "13397014136",
+            "realToken": "461856101022717"
+          },
+          "solFromCurve": "12475988425",
+          "solToSeller": "12226468656"
+        },
+        "slippageBps": 100,
+        "tokensIn": "165628122828092"
+      },
+      {
+        "feeBps": 200,
+        "label": "fee 200: sale of half",
+        "minSolOut": "19714882308",
+        "reservesBefore": {
+          "realSol": "32997014136",
+          "realToken": "231076598542501"
+        },
+        "result": {
+          "fee": "447049486",
+          "reservesAfter": {
+            "realSol": "10644539864",
+            "realToken": "512088299271250"
+          },
+          "solFromCurve": "22352474272",
+          "solToSeller": "21905424786"
+        },
+        "slippageBps": 1000,
+        "tokensIn": "281011700728749"
+      }
+    ],
+    "slippage": [
+      {
+        "amount": "0",
+        "minOut": "0",
+        "slippageBps": 0
+      },
+      {
+        "amount": "0",
+        "minOut": "0",
+        "slippageBps": 1
+      },
+      {
+        "amount": "0",
+        "minOut": "0",
+        "slippageBps": 50
+      },
+      {
+        "amount": "0",
+        "minOut": "0",
+        "slippageBps": 99
+      },
+      {
+        "amount": "0",
+        "minOut": "0",
+        "slippageBps": 100
+      },
+      {
+        "amount": "0",
+        "minOut": "0",
+        "slippageBps": 250
+      },
+      {
+        "amount": "0",
+        "minOut": "0",
+        "slippageBps": 999
+      },
+      {
+        "amount": "0",
+        "minOut": "0",
+        "slippageBps": 1000
+      },
+      {
+        "amount": "0",
+        "minOut": null,
+        "slippageBps": 1001
+      },
+      {
+        "amount": "0",
+        "minOut": null,
+        "slippageBps": 9999
+      },
+      {
+        "amount": "0",
+        "minOut": null,
+        "slippageBps": 10000
+      },
+      {
+        "amount": "1",
+        "minOut": "1",
+        "slippageBps": 0
+      },
+      {
+        "amount": "1",
+        "minOut": "1",
+        "slippageBps": 1
+      },
+      {
+        "amount": "1",
+        "minOut": "1",
+        "slippageBps": 50
+      },
+      {
+        "amount": "1",
+        "minOut": "1",
+        "slippageBps": 99
+      },
+      {
+        "amount": "1",
+        "minOut": "1",
+        "slippageBps": 100
+      },
+      {
+        "amount": "1",
+        "minOut": "1",
+        "slippageBps": 250
+      },
+      {
+        "amount": "1",
+        "minOut": "1",
+        "slippageBps": 999
+      },
+      {
+        "amount": "1",
+        "minOut": "1",
+        "slippageBps": 1000
+      },
+      {
+        "amount": "1",
+        "minOut": null,
+        "slippageBps": 1001
+      },
+      {
+        "amount": "1",
+        "minOut": null,
+        "slippageBps": 9999
+      },
+      {
+        "amount": "1",
+        "minOut": null,
+        "slippageBps": 10000
+      },
+      {
+        "amount": "99",
+        "minOut": "99",
+        "slippageBps": 0
+      },
+      {
+        "amount": "99",
+        "minOut": "99",
+        "slippageBps": 1
+      },
+      {
+        "amount": "99",
+        "minOut": "99",
+        "slippageBps": 50
+      },
+      {
+        "amount": "99",
+        "minOut": "99",
+        "slippageBps": 99
+      },
+      {
+        "amount": "99",
+        "minOut": "99",
+        "slippageBps": 100
+      },
+      {
+        "amount": "99",
+        "minOut": "97",
+        "slippageBps": 250
+      },
+      {
+        "amount": "99",
+        "minOut": "90",
+        "slippageBps": 999
+      },
+      {
+        "amount": "99",
+        "minOut": "90",
+        "slippageBps": 1000
+      },
+      {
+        "amount": "99",
+        "minOut": null,
+        "slippageBps": 1001
+      },
+      {
+        "amount": "99",
+        "minOut": null,
+        "slippageBps": 9999
+      },
+      {
+        "amount": "99",
+        "minOut": null,
+        "slippageBps": 10000
+      },
+      {
+        "amount": "100",
+        "minOut": "100",
+        "slippageBps": 0
+      },
+      {
+        "amount": "100",
+        "minOut": "100",
+        "slippageBps": 1
+      },
+      {
+        "amount": "100",
+        "minOut": "100",
+        "slippageBps": 50
+      },
+      {
+        "amount": "100",
+        "minOut": "100",
+        "slippageBps": 99
+      },
+      {
+        "amount": "100",
+        "minOut": "99",
+        "slippageBps": 100
+      },
+      {
+        "amount": "100",
+        "minOut": "98",
+        "slippageBps": 250
+      },
+      {
+        "amount": "100",
+        "minOut": "91",
+        "slippageBps": 999
+      },
+      {
+        "amount": "100",
+        "minOut": "90",
+        "slippageBps": 1000
+      },
+      {
+        "amount": "100",
+        "minOut": null,
+        "slippageBps": 1001
+      },
+      {
+        "amount": "100",
+        "minOut": null,
+        "slippageBps": 9999
+      },
+      {
+        "amount": "100",
+        "minOut": null,
+        "slippageBps": 10000
+      },
+      {
+        "amount": "101",
+        "minOut": "101",
+        "slippageBps": 0
+      },
+      {
+        "amount": "101",
+        "minOut": "101",
+        "slippageBps": 1
+      },
+      {
+        "amount": "101",
+        "minOut": "101",
+        "slippageBps": 50
+      },
+      {
+        "amount": "101",
+        "minOut": "101",
+        "slippageBps": 99
+      },
+      {
+        "amount": "101",
+        "minOut": "100",
+        "slippageBps": 100
+      },
+      {
+        "amount": "101",
+        "minOut": "99",
+        "slippageBps": 250
+      },
+      {
+        "amount": "101",
+        "minOut": "91",
+        "slippageBps": 999
+      },
+      {
+        "amount": "101",
+        "minOut": "91",
+        "slippageBps": 1000
+      },
+      {
+        "amount": "101",
+        "minOut": null,
+        "slippageBps": 1001
+      },
+      {
+        "amount": "101",
+        "minOut": null,
+        "slippageBps": 9999
+      },
+      {
+        "amount": "101",
+        "minOut": null,
+        "slippageBps": 10000
+      },
+      {
+        "amount": "9999",
+        "minOut": "9999",
+        "slippageBps": 0
+      },
+      {
+        "amount": "9999",
+        "minOut": "9999",
+        "slippageBps": 1
+      },
+      {
+        "amount": "9999",
+        "minOut": "9950",
+        "slippageBps": 50
+      },
+      {
+        "amount": "9999",
+        "minOut": "9901",
+        "slippageBps": 99
+      },
+      {
+        "amount": "9999",
+        "minOut": "9900",
+        "slippageBps": 100
+      },
+      {
+        "amount": "9999",
+        "minOut": "9750",
+        "slippageBps": 250
+      },
+      {
+        "amount": "9999",
+        "minOut": "9001",
+        "slippageBps": 999
+      },
+      {
+        "amount": "9999",
+        "minOut": "9000",
+        "slippageBps": 1000
+      },
+      {
+        "amount": "9999",
+        "minOut": null,
+        "slippageBps": 1001
+      },
+      {
+        "amount": "9999",
+        "minOut": null,
+        "slippageBps": 9999
+      },
+      {
+        "amount": "9999",
+        "minOut": null,
+        "slippageBps": 10000
+      },
+      {
+        "amount": "10000",
+        "minOut": "10000",
+        "slippageBps": 0
+      },
+      {
+        "amount": "10000",
+        "minOut": "9999",
+        "slippageBps": 1
+      },
+      {
+        "amount": "10000",
+        "minOut": "9950",
+        "slippageBps": 50
+      },
+      {
+        "amount": "10000",
+        "minOut": "9901",
+        "slippageBps": 99
+      },
+      {
+        "amount": "10000",
+        "minOut": "9900",
+        "slippageBps": 100
+      },
+      {
+        "amount": "10000",
+        "minOut": "9750",
+        "slippageBps": 250
+      },
+      {
+        "amount": "10000",
+        "minOut": "9001",
+        "slippageBps": 999
+      },
+      {
+        "amount": "10000",
+        "minOut": "9000",
+        "slippageBps": 1000
+      },
+      {
+        "amount": "10000",
+        "minOut": null,
+        "slippageBps": 1001
+      },
+      {
+        "amount": "10000",
+        "minOut": null,
+        "slippageBps": 9999
+      },
+      {
+        "amount": "10000",
+        "minOut": null,
+        "slippageBps": 10000
+      },
+      {
+        "amount": "123456789",
+        "minOut": "123456789",
+        "slippageBps": 0
+      },
+      {
+        "amount": "123456789",
+        "minOut": "123444444",
+        "slippageBps": 1
+      },
+      {
+        "amount": "123456789",
+        "minOut": "122839506",
+        "slippageBps": 50
+      },
+      {
+        "amount": "123456789",
+        "minOut": "122234567",
+        "slippageBps": 99
+      },
+      {
+        "amount": "123456789",
+        "minOut": "122222222",
+        "slippageBps": 100
+      },
+      {
+        "amount": "123456789",
+        "minOut": "120370370",
+        "slippageBps": 250
+      },
+      {
+        "amount": "123456789",
+        "minOut": "111123456",
+        "slippageBps": 999
+      },
+      {
+        "amount": "123456789",
+        "minOut": "111111111",
+        "slippageBps": 1000
+      },
+      {
+        "amount": "123456789",
+        "minOut": null,
+        "slippageBps": 1001
+      },
+      {
+        "amount": "123456789",
+        "minOut": null,
+        "slippageBps": 9999
+      },
+      {
+        "amount": "123456789",
+        "minOut": null,
+        "slippageBps": 10000
+      },
+      {
+        "amount": "396550000000000",
+        "minOut": "396550000000000",
+        "slippageBps": 0
+      },
+      {
+        "amount": "396550000000000",
+        "minOut": "396510345000000",
+        "slippageBps": 1
+      },
+      {
+        "amount": "396550000000000",
+        "minOut": "394567250000000",
+        "slippageBps": 50
+      },
+      {
+        "amount": "396550000000000",
+        "minOut": "392624155000000",
+        "slippageBps": 99
+      },
+      {
+        "amount": "396550000000000",
+        "minOut": "392584500000000",
+        "slippageBps": 100
+      },
+      {
+        "amount": "396550000000000",
+        "minOut": "386636250000000",
+        "slippageBps": 250
+      },
+      {
+        "amount": "396550000000000",
+        "minOut": "356934655000000",
+        "slippageBps": 999
+      },
+      {
+        "amount": "396550000000000",
+        "minOut": "356895000000000",
+        "slippageBps": 1000
+      },
+      {
+        "amount": "396550000000000",
+        "minOut": null,
+        "slippageBps": 1001
+      },
+      {
+        "amount": "396550000000000",
+        "minOut": null,
+        "slippageBps": 9999
+      },
+      {
+        "amount": "396550000000000",
+        "minOut": null,
+        "slippageBps": 10000
+      },
+      {
+        "amount": "18446744073709551615",
+        "minOut": "18446744073709551615",
+        "slippageBps": 0
+      },
+      {
+        "amount": "18446744073709551615",
+        "minOut": "18444899399302180660",
+        "slippageBps": 1
+      },
+      {
+        "amount": "18446744073709551615",
+        "minOut": "18354510353341003857",
+        "slippageBps": 50
+      },
+      {
+        "amount": "18446744073709551615",
+        "minOut": "18264121307379827055",
+        "slippageBps": 99
+      },
+      {
+        "amount": "18446744073709551615",
+        "minOut": "18262276632972456099",
+        "slippageBps": 100
+      },
+      {
+        "amount": "18446744073709551615",
+        "minOut": "17985575471866812825",
+        "slippageBps": 250
+      },
+      {
+        "amount": "18446744073709551615",
+        "minOut": "16603914340745967409",
+        "slippageBps": 999
+      },
+      {
+        "amount": "18446744073709551615",
+        "minOut": "16602069666338596454",
+        "slippageBps": 1000
+      },
+      {
+        "amount": "18446744073709551615",
+        "minOut": null,
+        "slippageBps": 1001
+      },
+      {
+        "amount": "18446744073709551615",
+        "minOut": null,
+        "slippageBps": 9999
+      },
+      {
+        "amount": "18446744073709551615",
+        "minOut": null,
+        "slippageBps": 10000
+      }
+    ]
+  },
+  "observed": "buys and sells: 'result' is what the launchpad really did with those reserves (tokens, SOL, fee, reserves after) or the refusal it really gave, and refusedMinTokensOut / refusedMinSolOut (one unit above the quote) were really refused; buyRest: the launchpad really sold exactly the rest for 'total' when sent 'budget'",
+  "specified": "minTokensOut and minSolOut (the slippage rule of DESIGN.md 4.1), exitLossBefore (DESIGN.md 2.10) and the whole 'slippage' table, its refusals above 1,000 basis points included: restated from gradmarket.ts; the sandbox never judged how minOut rounds",
+  "writtenBy": "tests-svm/tests/golden.rs (cargo test --test golden); do not edit by hand"
+}

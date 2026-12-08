@@ -1,0 +1,46 @@
+[package]
+name = "graduation_markets"
+version = "0.1.0"
+description = "Will it graduate? Yes/no markets in SOL on Dum.fun launches, settled from the launchpad's own accounts"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "graduation_markets"
+
+[features]
+# `no-idl` is on by default: without it Anchor compiles seven extra, permissionless
+# "IDL" instructions into the program. With it, bet, observe, settle and claim are the
+# only instructions that exist.
+default = ["no-idl"]
+cpi = ["no-entrypoint"]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+idl-build = ["anchor-lang/idl-build"]
+# Build for devnet: switches the program id, the launchpad's program id and the address
+# of the launchpad's settings account to the devnet ones. Never enable it for a mainnet
+# build.
+#
+# Build it in a cargo target folder of its own, from the workspace root (the folder must
+# be given as an absolute path; a relative one ends up inside programs/):
+#   CARGO_TARGET_DIR="$(pwd)/target/devnet" cargo build-sbf \
+#     --manifest-path programs/graduation_markets/Cargo.toml \
+#     --features devnet --sbf-out-dir target/deploy-devnet
+# In the shared target folder both builds write the same file names, and cargo does not
+# notice the change of features: the next default build would then put the devnet binary
+# into target/deploy without compiling anything. Put the devnet program-id keypair at
+# target/deploy-devnet/graduation_markets-keypair.json first, or the build tool makes up
+# a new one there.
+devnet = []
+
+[dependencies]
+anchor-lang = { version = "=0.30.1", features = ["init-if-needed"] }
+
+# Anchor's and Solana's macros test for these cfg names; declaring them here keeps the
+# build free of warnings without adding features that could change the binary.
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = [
+    'cfg(feature, values("anchor-debug", "custom-heap", "custom-panic"))',
+    'cfg(target_os, values("solana"))',
+] }

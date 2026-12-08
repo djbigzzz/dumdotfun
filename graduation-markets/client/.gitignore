@@ -1,0 +1,3 @@
+# Local settings: RPC address and keypair paths.
+.env
+node_modules/

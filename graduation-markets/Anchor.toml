@@ -1,0 +1,23 @@
+[toolchain]
+
+[features]
+resolution = true
+skip-lint = false
+
+# The default build (reads the launchpad at 9VGp...PE49). This is the build the sandbox
+# tests load.
+[programs.localnet]
+graduation_markets = "GUXZRUSoXZegsBm67doqLki8ASVZT9rRmhyYRke1H2ao"
+
+# The devnet build (`--features devnet`, reads the launchpad at 4d5n...bfYG).
+[programs.devnet]
+graduation_markets = "7zgeYxuMog3dNLRbExymoLusNSc5wpdrwf7fVtww35GJ"
+
+[registry]
+url = "https://api.apr.dev"
+
+# `anchor build` never contacts a cluster. The provider points at localnet on purpose, so
+# that no Anchor command run from this folder can reach a public cluster by accident.
+[provider]
+cluster = "localnet"
+wallet = "~/.config/solana/id.json"

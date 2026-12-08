@@ -1,0 +1,742 @@
+{
+  "about": "sales of tokens into a real Raydium CPMM pool after a real migrate, built as the launchpad's kit builds them (client/lib/raydium.ts must reproduce them)",
+  "body": {
+    "sales": [
+      {
+        "before": {
+          "ammConfig": {
+            "address": "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2",
+            "data": "daf42168cbcb2b6fff000000c409000000000000c0d4010000000000409c00000000000080d1f0080000000005db153a0ff487f69cde89001fec4c4695b6d4215ea244b87bd4eb7287f857a8d7064a38f6d17b113e5f66dcfb63b8737ffce2644abf0a00b98b34356d638583f40100000000000050c300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "lamports": "2584522",
+            "owner": "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C"
+          },
+          "pool": {
+            "address": "761d3YmrdmjYPjM7nWjCTPLoWGJhUJErMrqsh8bEaMQF",
+            "data": "f7ede3f5d7c3de46b3213fba8bf9c87fa91e47819628c383e00bea7e98c7a03e03ba1069cfc3f6f3e47b1bf59d3893946278b90b7c0eda47cee733f0d338b8712696268c4e8c628ed2be6b58979b493807663858fc1e60c8b1bf0c79f17991db0d424adf7e39bcb6bdc5518b6cd3dcefee3f7d19174f2561c6f9004d9fbc65442c0c95896ba2e7712fe74610c5689bc65cbecc3010d7b530e591efc3b4d650cd554975ec9e03010c068f8cf86bb9f40a689d76d57036e76c7bb3836fbd9c19fc99f4d8ee9777c1e3069b8857feab8184fb687f634618c035dac439dc1aeb3b5598a0f0000000000106ddf6e1d765a193d9cbe146ceeb79ac1cb485ed5f5b37913a8cf5857eff00a906ddf6e1d765a193d9cbe146ceeb79ac1cb485ed5f5b37913a8cf5857eff00a91f882305289987c29527f484332d036f6808f328d331ff6a77957ff1c793665efd00090609a6b8a0ffce03000000000000000000000000000000000000000000000000000000000000000000003675036b0000000046040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "lamports": "3886200",
+            "owner": "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C"
+          },
+          "tokenVault": {
+            "address": "FBf2QtUEkB3x7pngn87Mh8P7e1eX5kXnhghMYpCj66oF",
+            "data": "068f8cf86bb9f40a689d76d57036e76c7bb3836fbd9c19fc99f4d8ee9777c1e3eb00d9f5b292b4214ac7d037b4d6f06450b964600df373052bb5e84f2f8e9a67000801a92cbc0000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "lamports": "1488440",
+            "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+          },
+          "walletTokens": {
+            "address": "2jsjoS7KDrGtgHvZY9VDes1cBb4JKaMQaRCiaD8mvzoQ",
+            "data": "068f8cf86bb9f40a689d76d57036e76c7bb3836fbd9c19fc99f4d8ee9777c1e3282b2feb161ff80ed71939714c0219a2993278f0cc39f816522624944a1b96d234d4b71169790200000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "lamports": "1488440",
+            "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+          },
+          "wsolVault": {
+            "address": "DmnZjbwjXcWvR6m6v159fFqaoLUmDUnPWSnYBzTpNRLC",
+            "data": "069b8857feab8184fb687f634618c035dac439dc1aeb3b5598a0f00000000001eb00d9f5b292b4214ac7d037b4d6f06450b964600df373052bb5e84f2f8e9a675125d0bb13000000000000000000000000000000000000000000000000000000000000000000000000000000010100000038b61600000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "lamports": "84756847497",
+            "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+          }
+        },
+        "bookedFeesBefore": [
+          "0",
+          "0"
+        ],
+        "computeUnits": 39866,
+        "instructions": [
+          {
+            "data": "01",
+            "keys": [
+              {
+                "isSigner": true,
+                "isWritable": true,
+                "pubkey": "3hoWAfPk7Fnj3rVizeU6AXA8WzNFaE2Xsrh8AyjffETB"
+              },
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "JDrdc3L6DvJX5FiRV7HY5i1pYwJD7E4tw7Nx7UNeMsxE"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "3hoWAfPk7Fnj3rVizeU6AXA8WzNFaE2Xsrh8AyjffETB"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "So11111111111111111111111111111111111111112"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "11111111111111111111111111111111"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+              }
+            ],
+            "programId": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL"
+          },
+          {
+            "data": "8fbe5adac41e33de34d4b71169790200d02e980d0f000000",
+            "keys": [
+              {
+                "isSigner": true,
+                "isWritable": false,
+                "pubkey": "3hoWAfPk7Fnj3rVizeU6AXA8WzNFaE2Xsrh8AyjffETB"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "GpMZbSM2GgvTKHJirzeGfMFoaZ8UR2X7F4v8vHTvxFbL"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2"
+              },
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "761d3YmrdmjYPjM7nWjCTPLoWGJhUJErMrqsh8bEaMQF"
+              },
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "2jsjoS7KDrGtgHvZY9VDes1cBb4JKaMQaRCiaD8mvzoQ"
+              },
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "JDrdc3L6DvJX5FiRV7HY5i1pYwJD7E4tw7Nx7UNeMsxE"
+              },
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "FBf2QtUEkB3x7pngn87Mh8P7e1eX5kXnhghMYpCj66oF"
+              },
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "DmnZjbwjXcWvR6m6v159fFqaoLUmDUnPWSnYBzTpNRLC"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "ScQP787RQXPZfAgWzuBtvYKGA7H9PDKdvqoH95NFEJv"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "So11111111111111111111111111111111111111112"
+              },
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "3863FChF6rppZpmD3WdYUsxsBeE5a13rZqWFKB5kuLgD"
+              }
+            ],
+            "programId": "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C"
+          },
+          {
+            "data": "09",
+            "keys": [
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "JDrdc3L6DvJX5FiRV7HY5i1pYwJD7E4tw7Nx7UNeMsxE"
+              },
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "3hoWAfPk7Fnj3rVizeU6AXA8WzNFaE2Xsrh8AyjffETB"
+              },
+              {
+                "isSigner": true,
+                "isWritable": false,
+                "pubkey": "3hoWAfPk7Fnj3rVizeU6AXA8WzNFaE2Xsrh8AyjffETB"
+              }
+            ],
+            "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+          }
+        ],
+        "label": "token before wSOL: the buyer of the rest sells everything",
+        "minimumAmountOut": "64652586704",
+        "mint": "ScQP787RQXPZfAgWzuBtvYKGA7H9PDKdvqoH95NFEJv",
+        "networkFee": "5000",
+        "now": "1795388785",
+        "quotedLamports": "65305643135",
+        "receivedLamports": "65305643135",
+        "refusedMinimumAmountOut": "65305643136",
+        "seller": "3hoWAfPk7Fnj3rVizeU6AXA8WzNFaE2Xsrh8AyjffETB",
+        "slippageBps": 100,
+        "tokenIsToken0": true,
+        "tokensIn": "696442129208372",
+        "tradeFee": "1741105323021",
+        "transactionBytes": 639
+      },
+      {
+        "before": {
+          "ammConfig": {
+            "address": "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2",
+            "data": "daf42168cbcb2b6fff000000c409000000000000c0d4010000000000409c00000000000080d1f0080000000005db153a0ff487f69cde89001fec4c4695b6d4215ea244b87bd4eb7287f857a8d7064a38f6d17b113e5f66dcfb63b8737ffce2644abf0a00b98b34356d638583f40100000000000050c300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "lamports": "2584522",
+            "owner": "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C"
+          },
+          "pool": {
+            "address": "761d3YmrdmjYPjM7nWjCTPLoWGJhUJErMrqsh8bEaMQF",
+            "data": "f7ede3f5d7c3de46b3213fba8bf9c87fa91e47819628c383e00bea7e98c7a03e03ba1069cfc3f6f3e47b1bf59d3893946278b90b7c0eda47cee733f0d338b8712696268c4e8c628ed2be6b58979b493807663858fc1e60c8b1bf0c79f17991db0d424adf7e39bcb6bdc5518b6cd3dcefee3f7d19174f2561c6f9004d9fbc65442c0c95896ba2e7712fe74610c5689bc65cbecc3010d7b530e591efc3b4d650cd554975ec9e03010c068f8cf86bb9f40a689d76d57036e76c7bb3836fbd9c19fc99f4d8ee9777c1e3069b8857feab8184fb687f634618c035dac439dc1aeb3b5598a0f0000000000106ddf6e1d765a193d9cbe146ceeb79ac1cb485ed5f5b37913a8cf5857eff00a906ddf6e1d765a193d9cbe146ceeb79ac1cb485ed5f5b37913a8cf5857eff00a91f882305289987c29527f484332d036f6808f328d331ff6a77957ff1c793665efd00090609a6b8a0ffce0300002a105ba5300000000000000000000000b85a1e371000000000000000000000003675036b0000000046040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "lamports": "3886200",
+            "owner": "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C"
+          },
+          "tokenVault": {
+            "address": "FBf2QtUEkB3x7pngn87Mh8P7e1eX5kXnhghMYpCj66oF",
+            "data": "068f8cf86bb9f40a689d76d57036e76c7bb3836fbd9c19fc99f4d8ee9777c1e3eb00d9f5b292b4214ac7d037b4d6f06450b964600df373052bb5e84f2f8e9a6734dcb8ba95350300000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "lamports": "1488440",
+            "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+          },
+          "walletTokens": {
+            "address": "8waoDevk7bFAXUWNenqfExNsg159kmHfLEhUu5w5JDwX",
+            "data": "068f8cf86bb9f40a689d76d57036e76c7bb3836fbd9c19fc99f4d8ee9777c1e318ff478b659e6e2782108a887ebcaa550953da5f86fe3bd31c30e2c45cfc486ccca30deae8570000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "lamports": "1488440",
+            "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+          },
+          "wsolVault": {
+            "address": "DmnZjbwjXcWvR6m6v159fFqaoLUmDUnPWSnYBzTpNRLC",
+            "data": "069b8857feab8184fb687f634618c035dac439dc1aeb3b5598a0f00000000001eb00d9f5b292b4214ac7d037b4d6f06450b964600df373052bb5e84f2f8e9a67d21c4b8704000000000000000000000000000000000000000000000000000000000000000000000000000000010100000038b61600000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "lamports": "19451204362",
+            "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+          }
+        },
+        "bookedFeesBefore": [
+          "278576851682",
+          "0"
+        ],
+        "computeUnits": 38603,
+        "instructions": [
+          {
+            "data": "01",
+            "keys": [
+              {
+                "isSigner": true,
+                "isWritable": true,
+                "pubkey": "2gaZCi2e2efFKh6mq5JvU9S934z8pYrGWNpGW8nAWV9u"
+              },
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "CfWXcfHFRFs2QtWMxJ6e2EvtUh3ugt1pcWLRMrPTyCo"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "2gaZCi2e2efFKh6mq5JvU9S934z8pYrGWNpGW8nAWV9u"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "So11111111111111111111111111111111111111112"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "11111111111111111111111111111111"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+              }
+            ],
+            "programId": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL"
+          },
+          {
+            "data": "8fbe5adac41e33decca30deae857000064ecb66e00000000",
+            "keys": [
+              {
+                "isSigner": true,
+                "isWritable": false,
+                "pubkey": "2gaZCi2e2efFKh6mq5JvU9S934z8pYrGWNpGW8nAWV9u"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "GpMZbSM2GgvTKHJirzeGfMFoaZ8UR2X7F4v8vHTvxFbL"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2"
+              },
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "761d3YmrdmjYPjM7nWjCTPLoWGJhUJErMrqsh8bEaMQF"
+              },
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "8waoDevk7bFAXUWNenqfExNsg159kmHfLEhUu5w5JDwX"
+              },
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "CfWXcfHFRFs2QtWMxJ6e2EvtUh3ugt1pcWLRMrPTyCo"
+              },
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "FBf2QtUEkB3x7pngn87Mh8P7e1eX5kXnhghMYpCj66oF"
+              },
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "DmnZjbwjXcWvR6m6v159fFqaoLUmDUnPWSnYBzTpNRLC"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "ScQP787RQXPZfAgWzuBtvYKGA7H9PDKdvqoH95NFEJv"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "So11111111111111111111111111111111111111112"
+              },
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "3863FChF6rppZpmD3WdYUsxsBeE5a13rZqWFKB5kuLgD"
+              }
+            ],
+            "programId": "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C"
+          },
+          {
+            "data": "09",
+            "keys": [
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "CfWXcfHFRFs2QtWMxJ6e2EvtUh3ugt1pcWLRMrPTyCo"
+              },
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "2gaZCi2e2efFKh6mq5JvU9S934z8pYrGWNpGW8nAWV9u"
+              },
+              {
+                "isSigner": true,
+                "isWritable": false,
+                "pubkey": "2gaZCi2e2efFKh6mq5JvU9S934z8pYrGWNpGW8nAWV9u"
+              }
+            ],
+            "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+          }
+        ],
+        "label": "token before wSOL: the early buyer sells everything, after fees were booked",
+        "minimumAmountOut": "1857481828",
+        "mint": "ScQP787RQXPZfAgWzuBtvYKGA7H9PDKdvqoH95NFEJv",
+        "networkFee": "5000",
+        "now": "1795388786",
+        "quotedLamports": "1876244270",
+        "receivedLamports": "1876244270",
+        "refusedMinimumAmountOut": "1876244271",
+        "seller": "2gaZCi2e2efFKh6mq5JvU9S934z8pYrGWNpGW8nAWV9u",
+        "slippageBps": 100,
+        "tokenIsToken0": true,
+        "tokensIn": "96657870791628",
+        "tradeFee": "241644676980",
+        "transactionBytes": 639
+      },
+      {
+        "before": {
+          "ammConfig": {
+            "address": "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2",
+            "data": "daf42168cbcb2b6fff000000c409000000000000c0d4010000000000409c00000000000080d1f0080000000005db153a0ff487f69cde89001fec4c4695b6d4215ea244b87bd4eb7287f857a8d7064a38f6d17b113e5f66dcfb63b8737ffce2644abf0a00b98b34356d638583f40100000000000050c300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "lamports": "2584522",
+            "owner": "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C"
+          },
+          "pool": {
+            "address": "AVQZPWf7n4G4953SAkVj2LuvrvqrL26d8eSefLKcWoF9",
+            "data": "f7ede3f5d7c3de46b3213fba8bf9c87fa91e47819628c383e00bea7e98c7a03e03ba1069cfc3f6f3c978fa4effe5b34ab09ff4b9bed0ab1e07df8847454c1ef08adada44f451ab9ca9b10566caa8918f988bb4649d02445e65684dd7241323765acead0c63c8e66e59f59311102b754692dd51e793dd506aefe8fb97e12ce3c6d4c29128f0b37719bb6b5f1e7982bc37a4e96531fb2073562b470ca90fe42239e0e35040156e5004069b8857feab8184fb687f634618c035dac439dc1aeb3b5598a0f0000000000130157cf649a2ddee83427bd24e90fbe022cb5ccadd7dbebe20f03a7fa09ae48f06ddf6e1d765a193d9cbe146ceeb79ac1cb485ed5f5b37913a8cf5857eff00a906ddf6e1d765a193d9cbe146ceeb79ac1cb485ed5f5b37913a8cf5857eff00a932cf701873143ba6a7252cb423b30f65c933d301deb56b15f86167a4410f4951fd00090906a6b8a0ffce0300000000000000000000000000000000000000000000000000000000000000000000f075036b0000000046040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "lamports": "3886200",
+            "owner": "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C"
+          },
+          "tokenVault": {
+            "address": "74AUQCqLRZzYTm2HjQ8dy48MqK194bE6w5Yudh25pvic",
+            "data": "30157cf649a2ddee83427bd24e90fbe022cb5ccadd7dbebe20f03a7fa09ae48feb00d9f5b292b4214ac7d037b4d6f06450b964600df373052bb5e84f2f8e9a67000801a92cbc0000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "lamports": "1488440",
+            "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+          },
+          "walletTokens": {
+            "address": "28Gpu2nh1cKYURVqDw5zyeZeDAsmbcYNWdmv77Tp8kKH",
+            "data": "30157cf649a2ddee83427bd24e90fbe022cb5ccadd7dbebe20f03a7fa09ae48f282b2feb161ff80ed71939714c0219a2993278f0cc39f816522624944a1b96d234d4b71169790200000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "lamports": "1488440",
+            "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+          },
+          "wsolVault": {
+            "address": "CRQTe1yAJe3qNdztm2SxUziCvFMNvor5cBBqCoC9zXuf",
+            "data": "069b8857feab8184fb687f634618c035dac439dc1aeb3b5598a0f00000000001eb00d9f5b292b4214ac7d037b4d6f06450b964600df373052bb5e84f2f8e9a675125d0bb13000000000000000000000000000000000000000000000000000000000000000000000000000000010100000038b61600000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "lamports": "84756847497",
+            "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+          }
+        },
+        "bookedFeesBefore": [
+          "0",
+          "0"
+        ],
+        "computeUnits": 39868,
+        "instructions": [
+          {
+            "data": "01",
+            "keys": [
+              {
+                "isSigner": true,
+                "isWritable": true,
+                "pubkey": "3hoWAfPk7Fnj3rVizeU6AXA8WzNFaE2Xsrh8AyjffETB"
+              },
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "JDrdc3L6DvJX5FiRV7HY5i1pYwJD7E4tw7Nx7UNeMsxE"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "3hoWAfPk7Fnj3rVizeU6AXA8WzNFaE2Xsrh8AyjffETB"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "So11111111111111111111111111111111111111112"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "11111111111111111111111111111111"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+              }
+            ],
+            "programId": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL"
+          },
+          {
+            "data": "8fbe5adac41e33de34d4b71169790200d02e980d0f000000",
+            "keys": [
+              {
+                "isSigner": true,
+                "isWritable": false,
+                "pubkey": "3hoWAfPk7Fnj3rVizeU6AXA8WzNFaE2Xsrh8AyjffETB"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "GpMZbSM2GgvTKHJirzeGfMFoaZ8UR2X7F4v8vHTvxFbL"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2"
+              },
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "AVQZPWf7n4G4953SAkVj2LuvrvqrL26d8eSefLKcWoF9"
+              },
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "28Gpu2nh1cKYURVqDw5zyeZeDAsmbcYNWdmv77Tp8kKH"
+              },
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "JDrdc3L6DvJX5FiRV7HY5i1pYwJD7E4tw7Nx7UNeMsxE"
+              },
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "74AUQCqLRZzYTm2HjQ8dy48MqK194bE6w5Yudh25pvic"
+              },
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "CRQTe1yAJe3qNdztm2SxUziCvFMNvor5cBBqCoC9zXuf"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "4EhaGwzXLWFnaEDd9MxtzZgpsyJ8vbbe7FUBUi8x8E5k"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "So11111111111111111111111111111111111111112"
+              },
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "4RLqxCUNNbpLFdPhss3v38nrqq5T5AmY5JXimUeixpji"
+              }
+            ],
+            "programId": "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C"
+          },
+          {
+            "data": "09",
+            "keys": [
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "JDrdc3L6DvJX5FiRV7HY5i1pYwJD7E4tw7Nx7UNeMsxE"
+              },
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "3hoWAfPk7Fnj3rVizeU6AXA8WzNFaE2Xsrh8AyjffETB"
+              },
+              {
+                "isSigner": true,
+                "isWritable": false,
+                "pubkey": "3hoWAfPk7Fnj3rVizeU6AXA8WzNFaE2Xsrh8AyjffETB"
+              }
+            ],
+            "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+          }
+        ],
+        "label": "token after wSOL: the buyer of the rest sells everything",
+        "minimumAmountOut": "64652586704",
+        "mint": "4EhaGwzXLWFnaEDd9MxtzZgpsyJ8vbbe7FUBUi8x8E5k",
+        "networkFee": "5000",
+        "now": "1795388971",
+        "quotedLamports": "65305643135",
+        "receivedLamports": "65305643135",
+        "refusedMinimumAmountOut": "65305643136",
+        "seller": "3hoWAfPk7Fnj3rVizeU6AXA8WzNFaE2Xsrh8AyjffETB",
+        "slippageBps": 100,
+        "tokenIsToken0": false,
+        "tokensIn": "696442129208372",
+        "tradeFee": "1741105323021",
+        "transactionBytes": 639
+      },
+      {
+        "before": {
+          "ammConfig": {
+            "address": "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2",
+            "data": "daf42168cbcb2b6fff000000c409000000000000c0d4010000000000409c00000000000080d1f0080000000005db153a0ff487f69cde89001fec4c4695b6d4215ea244b87bd4eb7287f857a8d7064a38f6d17b113e5f66dcfb63b8737ffce2644abf0a00b98b34356d638583f40100000000000050c300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "lamports": "2584522",
+            "owner": "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C"
+          },
+          "pool": {
+            "address": "AVQZPWf7n4G4953SAkVj2LuvrvqrL26d8eSefLKcWoF9",
+            "data": "f7ede3f5d7c3de46b3213fba8bf9c87fa91e47819628c383e00bea7e98c7a03e03ba1069cfc3f6f3c978fa4effe5b34ab09ff4b9bed0ab1e07df8847454c1ef08adada44f451ab9ca9b10566caa8918f988bb4649d02445e65684dd7241323765acead0c63c8e66e59f59311102b754692dd51e793dd506aefe8fb97e12ce3c6d4c29128f0b37719bb6b5f1e7982bc37a4e96531fb2073562b470ca90fe42239e0e35040156e5004069b8857feab8184fb687f634618c035dac439dc1aeb3b5598a0f0000000000130157cf649a2ddee83427bd24e90fbe022cb5ccadd7dbebe20f03a7fa09ae48f06ddf6e1d765a193d9cbe146ceeb79ac1cb485ed5f5b37913a8cf5857eff00a906ddf6e1d765a193d9cbe146ceeb79ac1cb485ed5f5b37913a8cf5857eff00a932cf701873143ba6a7252cb423b30f65c933d301deb56b15f86167a4410f4951fd00090906a6b8a0ffce03000000000000000000002a105ba5300000000000000000000000b85a1e3710000000f075036b0000000046040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "lamports": "3886200",
+            "owner": "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C"
+          },
+          "tokenVault": {
+            "address": "74AUQCqLRZzYTm2HjQ8dy48MqK194bE6w5Yudh25pvic",
+            "data": "30157cf649a2ddee83427bd24e90fbe022cb5ccadd7dbebe20f03a7fa09ae48feb00d9f5b292b4214ac7d037b4d6f06450b964600df373052bb5e84f2f8e9a6734dcb8ba95350300000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "lamports": "1488440",
+            "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+          },
+          "walletTokens": {
+            "address": "FQ7zWZbzvkgkUqSKiVwVXoZGa5hx7W6CgWEYfEJKox4a",
+            "data": "30157cf649a2ddee83427bd24e90fbe022cb5ccadd7dbebe20f03a7fa09ae48f18ff478b659e6e2782108a887ebcaa550953da5f86fe3bd31c30e2c45cfc486ccca30deae8570000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "lamports": "1488440",
+            "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+          },
+          "wsolVault": {
+            "address": "CRQTe1yAJe3qNdztm2SxUziCvFMNvor5cBBqCoC9zXuf",
+            "data": "069b8857feab8184fb687f634618c035dac439dc1aeb3b5598a0f00000000001eb00d9f5b292b4214ac7d037b4d6f06450b964600df373052bb5e84f2f8e9a67d21c4b8704000000000000000000000000000000000000000000000000000000000000000000000000000000010100000038b61600000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "lamports": "19451204362",
+            "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+          }
+        },
+        "bookedFeesBefore": [
+          "0",
+          "278576851682"
+        ],
+        "computeUnits": 38605,
+        "instructions": [
+          {
+            "data": "01",
+            "keys": [
+              {
+                "isSigner": true,
+                "isWritable": true,
+                "pubkey": "2gaZCi2e2efFKh6mq5JvU9S934z8pYrGWNpGW8nAWV9u"
+              },
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "CfWXcfHFRFs2QtWMxJ6e2EvtUh3ugt1pcWLRMrPTyCo"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "2gaZCi2e2efFKh6mq5JvU9S934z8pYrGWNpGW8nAWV9u"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "So11111111111111111111111111111111111111112"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "11111111111111111111111111111111"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+              }
+            ],
+            "programId": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL"
+          },
+          {
+            "data": "8fbe5adac41e33decca30deae857000064ecb66e00000000",
+            "keys": [
+              {
+                "isSigner": true,
+                "isWritable": false,
+                "pubkey": "2gaZCi2e2efFKh6mq5JvU9S934z8pYrGWNpGW8nAWV9u"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "GpMZbSM2GgvTKHJirzeGfMFoaZ8UR2X7F4v8vHTvxFbL"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2"
+              },
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "AVQZPWf7n4G4953SAkVj2LuvrvqrL26d8eSefLKcWoF9"
+              },
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "FQ7zWZbzvkgkUqSKiVwVXoZGa5hx7W6CgWEYfEJKox4a"
+              },
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "CfWXcfHFRFs2QtWMxJ6e2EvtUh3ugt1pcWLRMrPTyCo"
+              },
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "74AUQCqLRZzYTm2HjQ8dy48MqK194bE6w5Yudh25pvic"
+              },
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "CRQTe1yAJe3qNdztm2SxUziCvFMNvor5cBBqCoC9zXuf"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "4EhaGwzXLWFnaEDd9MxtzZgpsyJ8vbbe7FUBUi8x8E5k"
+              },
+              {
+                "isSigner": false,
+                "isWritable": false,
+                "pubkey": "So11111111111111111111111111111111111111112"
+              },
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "4RLqxCUNNbpLFdPhss3v38nrqq5T5AmY5JXimUeixpji"
+              }
+            ],
+            "programId": "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C"
+          },
+          {
+            "data": "09",
+            "keys": [
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "CfWXcfHFRFs2QtWMxJ6e2EvtUh3ugt1pcWLRMrPTyCo"
+              },
+              {
+                "isSigner": false,
+                "isWritable": true,
+                "pubkey": "2gaZCi2e2efFKh6mq5JvU9S934z8pYrGWNpGW8nAWV9u"
+              },
+              {
+                "isSigner": true,
+                "isWritable": false,
+                "pubkey": "2gaZCi2e2efFKh6mq5JvU9S934z8pYrGWNpGW8nAWV9u"
+              }
+            ],
+            "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+          }
+        ],
+        "label": "token after wSOL: the early buyer sells everything, after fees were booked",
+        "minimumAmountOut": "1857481828",
+        "mint": "4EhaGwzXLWFnaEDd9MxtzZgpsyJ8vbbe7FUBUi8x8E5k",
+        "networkFee": "5000",
+        "now": "1795388972",
+        "quotedLamports": "1876244270",
+        "receivedLamports": "1876244270",
+        "refusedMinimumAmountOut": "1876244271",
+        "seller": "2gaZCi2e2efFKh6mq5JvU9S934z8pYrGWNpGW8nAWV9u",
+        "slippageBps": 100,
+        "tokenIsToken0": false,
+        "tokensIn": "96657870791628",
+        "tradeFee": "241644676980",
+        "transactionBytes": 639
+      }
+    ]
+  },
+  "observed": "the accounts before each sale, the instructions the sandbox accepted, receivedLamports (the SOL the seller really received), refusedMinimumAmountOut (one lamport above the quote, really refused with Raydium's 6005), compute units and sizes",
+  "specified": "quotedLamports and tradeFee are Raydium's formula as the launchpad's kit restates it (checked here to equal receivedLamports); minimumAmountOut is the 1% slippage rule",
+  "writtenBy": "tests-svm/tests/golden.rs (cargo test --test golden); do not edit by hand"
+}

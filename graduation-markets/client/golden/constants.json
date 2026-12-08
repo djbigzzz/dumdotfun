@@ -1,0 +1,83 @@
+{
+  "about": "constants, discriminators and program ids of both programs (default build)",
+  "body": {
+    "clientRules": {
+      "buyRestMarginLamports": "10000000",
+      "defaultMaxPriorityFeeLamports": "100000",
+      "defaultSlippageBps": 100,
+      "maxComputeUnitLimit": 1400000,
+      "maxSlippageBps": 1000,
+      "minComputeUnitLimit": 100000
+    },
+    "graduationMarkets": {
+      "bettingSeconds": "21600",
+      "instructionDiscriminators": {
+        "bet": "5ecba67e14f3a952",
+        "claim": "3ec6d6c1d59f6cd2",
+        "observe": "cc4eb273c293414a",
+        "settle": "af2ab957908366d4"
+      },
+      "launchpadConfig": "2abTYDBvj8ZULr6FebKnTJxTqjYSdGp7TUry2gtVez2U",
+      "launchpadId": "9VGpDVs3XLcqLFGyiztLCzVAccMJxs1pnb7woHsNPE49",
+      "marketDiscriminator": "dbbed53700e3c69a",
+      "marketReserve": "1670400",
+      "marketSize": 112,
+      "minBet": "10000000",
+      "minTokensLeft": "396550000000000",
+      "oldLimitBefore": "1796749200",
+      "oldOutcomeSeconds": "86400",
+      "outcomeSeconds": "604800",
+      "positionDiscriminator": "aabc8fe47a40f7d0",
+      "positionSize": 89,
+      "programId": "GUXZRUSoXZegsBm67doqLki8ASVZT9rRmhyYRke1H2ao",
+      "settleGraceSeconds": "60",
+      "sideCap": "1000000000",
+      "sideNo": 2,
+      "sideYes": 1,
+      "states": {
+        "cancelledHalted": 4,
+        "cancelledOneSided": 3,
+        "noWon": 2,
+        "open": 0,
+        "yesWon": 1
+      },
+      "walletSideCap": "250000000"
+    },
+    "launchpad": {
+      "bondingCurveDiscriminator": "17b7f83760d8ac60",
+      "bondingCurveSize": 220,
+      "bpsDenominator": "10000",
+      "configDiscriminator": "9b0caae01efacc82",
+      "configSize": 277,
+      "curveSupply": "793100000000000",
+      "fullCurveCost": "85005359057",
+      "graduationHoldSeconds": "259200",
+      "instructionDiscriminators": {
+        "buy": "66063d1201daebea",
+        "create_token": "5434cce4188cea4b",
+        "initialize": "afaf6d1f0d989bed",
+        "migrate": "9beae792ec9ea21e",
+        "sell": "33e685a4017f83ad"
+      },
+      "maxFeeBps": 200,
+      "maxMigrationFee": "1000000000",
+      "maxPauseSeconds": "2592000",
+      "poolSupply": "206900000000000",
+      "programId": "9VGpDVs3XLcqLFGyiztLCzVAccMJxs1pnb7woHsNPE49",
+      "reopenDelaySeconds": "604800",
+      "tokenDecimals": 6,
+      "totalSupply": "1000000000000000",
+      "unpauseDelaySeconds": "3600",
+      "virtualSolOffset": "30000000000",
+      "virtualTokenOffset": "279900000000000"
+    },
+    "raydium": {
+      "ammConfig0": "D4FPEruKEHrG5TenZ2mpDGEfu1iUvTiqBxvpU8HLBvC2",
+      "createPoolFeeReceiver": "DNXgeM9EiiaAbaWvwjHj9fQQLAX5ZsfHyvmYUNRAdNC8",
+      "programId": "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C"
+    }
+  },
+  "observed": "the program ids are the ones the sandbox loaded and ran; every discriminator is one that an accepted transaction or a decoded account of this run used",
+  "specified": "the numbers under graduationMarkets and launchpad are restated from the programs' constants (the gm test module and the launchpad's kit), not read out of the binaries (outcomeSeconds is the limit of a token created at or after oldLimitBefore, oldOutcomeSeconds the limit of one created before it); clientRules are the client's own rules (DESIGN.md 4.1), restated from gradmarket.ts",
+  "writtenBy": "tests-svm/tests/golden.rs (cargo test --test golden); do not edit by hand"
+}
