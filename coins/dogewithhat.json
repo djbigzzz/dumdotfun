@@ -1,0 +1,11 @@
+{
+  "name": "Dogewithhat",
+  "symbol": "HAT",
+  "description": "A dog in a graduation hat. Will it graduate? A demo coin on Solana devnet, launched by the Dum.fun team to show its graduation markets: will the coin's curve sell out in time? Test coin, no value.",
+  "image": "https://djbigzzz.github.io/dumdotfun/coins/dogewithhat.png",
+  "external_url": "https://djbigzzz.github.io/dumdotfun/",
+  "properties": {
+    "category": "image",
+    "files": [{ "uri": "https://djbigzzz.github.io/dumdotfun/coins/dogewithhat.png", "type": "image/png" }]
+  }
+}
