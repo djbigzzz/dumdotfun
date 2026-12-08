@@ -30,7 +30,7 @@ export function limitWords(createdAt: bigint): string {
 
 /** The exact rule of the bet on a coin launched at `createdAt` (DESIGN.md 4.2). */
 export function ruleText(createdAt: bigint): string {
-  return `YES if the curve sells out within ${limitWords(createdAt)} of launch. The move to Raydium is not part of the bet.`;
+  return `Believers win if the curve sells out within ${limitWords(createdAt)} of launch.`;
 }
 
 /**
@@ -44,11 +44,13 @@ export function oldLimitNote(now: bigint): string | null {
 }
 
 /**
- * Said in the bet ticket: how long the stake can stay in the market. `resultIn` is the time
- * left of the coin's limit (the panel's own number); null or zero means there is nothing to say.
+ * Said in the bet ticket: the stake stays in the market until the result, and how long the
+ * curve still has. `resultIn` is the time left of the coin's limit (the panel's own number);
+ * null or zero means there is nothing to say. No promise of a latest moment: the result is
+ * written once somebody sends "Update market", and a stake leaves the market at its claim.
  */
 export function lockLine(resultIn: bigint | null): string | null {
-  return resultIn === null || resultIn <= 0n ? null : `The result can take up to ${duration(resultIn)}; your stake stays in the market until then.`;
+  return resultIn === null || resultIn <= 0n ? null : `Your stake stays in the market until the result: the curve has ${duration(resultIn)} left to sell out.`;
 }
 
 export function sideName(side: number): string {
@@ -496,6 +498,42 @@ export function feeProblem(rent: RentPrice, balance: bigint | null): string | nu
   return afford.reason === 'not_enough'
     ? `This wallet has ${sol(balance)} SOL and the network fee is ${sol(networkFee(1))} SOL. Get free devnet SOL from the faucet.`
     : 'Paying the network fee would leave a few crumbs of SOL in this wallet, and the network refuses that. Add a little devnet SOL.';
+}
+
+/**
+ * How many times its stake a bet of `amount` lamports on `side` would be paid if that side
+ * won and betting closed now, as text: "1.5x". Rounded DOWN to hundredths, so it never
+ * promises more than payoutIfWins. "1x" means the stake would come back with less than 1% on
+ * top: exactly the stake while nobody is on the other side. Null when there is no amount to
+ * count it for.
+ */
+export function payoutTimes(market: gm.Market | null, side: gm.Side, amount: bigint): string | null {
+  if (amount <= 0n || amount > gm.U64_MAX) return null;
+  let returns: bigint;
+  try {
+    returns = gm.payoutIfWins(market, null, side, amount);
+  } catch {
+    return null;
+  }
+  const hundredths = (returns * 100n) / amount;
+  const whole = hundredths / 100n;
+  const rest = hundredths % 100n;
+  const fraction = rest === 0n ? '' : rest % 10n === 0n ? `.${rest / 10n}` : `.${rest.toString().padStart(2, '0')}`;
+  return `${whole}${fraction}x`;
+}
+
+/** One cost of a bet as a row of the ticket's small print. */
+export interface CostFact {
+  readonly label: string;
+  readonly value: string;
+}
+
+/** The costs of a bet as rows, one exact amount per row: the same amounts as costLines. */
+export function costFacts(costs: BetCosts): CostFact[] {
+  const rows: CostFact[] = [{ label: 'Network fee', value: `${sol(costs.networkFee)} SOL` }];
+  if (costs.positionDeposit > 0n) rows.push({ label: 'Deposit, back when you claim', value: `${sol(costs.positionDeposit)} SOL` });
+  if (costs.marketCost > 0n) rows.push({ label: "Market's account (first bet on this coin), not returned", value: `${sol(costs.marketCost)} SOL` });
+  return rows;
 }
 
 /** The lines of costs shown before the wallet signs. */

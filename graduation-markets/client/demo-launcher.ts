@@ -40,6 +40,8 @@ const HELP = `demo-launcher.ts: a labelled demo token every 4 hours with 0.05 SO
   --uri LINK             the demo tokens' metadata link (or GM_DEMO_URI; default: none)
   --from TIME --until TIME   the demo window, e.g. ${DEMO_DEFAULT_FROM} (defaults: ${DEMO_DEFAULT_FROM} to ${DEMO_DEFAULT_UNTIL})
   --launch-now           launch one now, whatever the window and the 4 hours say
+  --name NAME            with --launch-now: the token's name instead of "Demo <n>" (1 to 32 bytes)
+  --symbol SYMBOL        with --launch-now: the token's symbol instead of DEMO (1 to 10 bytes)
   --no-bets              launch without the wallet's two bets (for a demo market that others bet on, e.g. one side only)
   --buy-out MINT         buy out this demo token (the wallet's own only), migrate it and sell the tokens into the pool
   --max-cost SOL         required with --buy-out: the most the buy-out may spend
@@ -120,7 +122,7 @@ const HOLD_FILE = fileURLToPath(new URL('../target/demo-hold', import.meta.url))
 async function main(): Promise<void> {
   const args = parseArgs(process.argv.slice(2), {
     flags: [...COMMON_FLAGS, 'launch-now', 'no-bets'],
-    values: [...COMMON_VALUES, 'keypair', 'payer', 'uri', 'from', 'until', 'buy-out', 'max-cost', 'sell-into-pool', 'slippage-bps'],
+    values: [...COMMON_VALUES, 'keypair', 'payer', 'uri', 'name', 'symbol', 'from', 'until', 'buy-out', 'max-cost', 'sell-into-pool', 'slippage-bps'],
   });
   if (args.flags.has('help')) {
     console.log(HELP);
@@ -138,6 +140,13 @@ async function main(): Promise<void> {
   const slippageText = args.values.get('slippage-bps') ?? String(gm.DEFAULT_SLIPPAGE_BPS);
   if (!/^\d{1,4}$/.test(slippageText) || Number(slippageText) > 1000) throw new Error('--slippage-bps must be 0 to 1000');
   const slippageBps = Number(slippageText);
+  // A name and a symbol of one's own are for a launch asked for by hand: the scheduled
+  // launches keep "Demo <n>" and DEMO.
+  const ownName = args.values.get('name');
+  const ownSymbol = args.values.get('symbol');
+  if ((ownName !== undefined || ownSymbol !== undefined) && !args.flags.has('launch-now')) {
+    throw new Error('--name and --symbol go with --launch-now only');
+  }
 
   const opened = await openChain(mode);
   const s: Sending = { mode, connection: opened.connection, genesisHash: opened.genesisHash };
@@ -193,16 +202,19 @@ async function main(): Promise<void> {
   // saved. A dry run makes no key: it prints the transaction with a fixed placeholder mint.
   const mintKey = mode.send ? Keypair.generate() : null;
   const mint = mintKey?.publicKey ?? placeholderAddress(21);
-  const all = launchInstructions(mode.cluster, wallet, mint, plan.launch.name, plan.launch.symbol, plan.launch.uri);
+  const name = ownName ?? plan.launch.name;
+  const symbol = ownSymbol ?? plan.launch.symbol;
+  // launchInstructions refuses a name or a symbol that the launchpad would refuse (length, broken characters).
+  const all = launchInstructions(mode.cluster, wallet, mint, name, symbol, plan.launch.uri);
   // --no-bets: the compute unit limit and create_token only (the first two instructions).
   const noBets = args.flags.has('no-bets');
   const ixs = noBets ? all.slice(0, 2) : all;
   const labels = new Map([[wallet.toBase58(), 'demo wallet'], [mint.toBase58(), mintKey === null ? 'new mint (placeholder)' : 'new mint']]);
   const what = noBets ? 'without bets' : `and bet ${gm.formatSol(DEMO_BET)} SOL on YES and on NO`;
-  await printOrSend(s, `launch "${plan.launch.name}" (${plan.launch.symbol}) ${what}`, wallet, signer, ixs, mintKey === null ? [] : [mintKey], labels);
+  await printOrSend(s, `launch "${name}" (${symbol}) ${what}`, wallet, signer, ixs, mintKey === null ? [] : [mintKey], labels);
   if (mintKey !== null) {
     const t = gm.marketTimes(state.now);
-    console.log(`launched "${plan.launch.name}": mint ${mint.toBase58()}, market ${gm.marketAddress(mode.cluster, mint).toBase58()}; betting closes about ${new Date(Number(t.bettingClosesAt) * 1000).toISOString()}`);
+    console.log(`launched "${name}": mint ${mint.toBase58()}, market ${gm.marketAddress(mode.cluster, mint).toBase58()}; betting closes about ${new Date(Number(t.bettingClosesAt) * 1000).toISOString()}`);
   }
 }
 

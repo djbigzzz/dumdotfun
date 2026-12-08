@@ -1,6 +1,6 @@
 // The page, top to bottom: the bar with the wallet, one line on what this is, today's coin
-// (or the coin of the address) with its market, how it works, every launch, the launch form,
-// what comes next and the small print.
+// (or the coin of the address) with its market and the box to bet and trade in, how it works,
+// every launch, the launch form, what comes next and the small print.
 
 import { useEffect, useState } from 'react';
 import { DEMO_WALLET } from '../logic/config.ts';
@@ -74,7 +74,7 @@ export function App() {
       )}
 
       <main>
-        {route.page === 'home' && <Hero now={now} />}
+        {route.page === 'home' && <Hero />}
         {route.page !== 'home' && (
           <p className="back">
             <a href="#/">&larr; Today's coin and all launches</a>

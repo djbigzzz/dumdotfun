@@ -82,6 +82,7 @@ export function coin(curve: gm.BondingCurve, market: gm.Market | null, positions
     noWallets: positions.filter((p) => p.position.noAmount > 0n).length,
     name,
     symbol: name === null ? null : 'TEST',
+    uri: name === null ? null : '',
   };
 }
 

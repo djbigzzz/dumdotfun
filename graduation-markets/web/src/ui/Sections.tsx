@@ -15,6 +15,7 @@ import { marketLabel, oldLimitNote } from '../logic/panel.ts';
 import { coinTitle } from '../logic/snapshot.ts';
 import type { Snapshot } from '../logic/snapshot.ts';
 import { checkLaunch } from '../logic/trade.ts';
+import { CoinMark } from './CoinMark.tsx';
 import { store } from './hooks.ts';
 
 /** Scrolls to a part of this page. (The part of the address after # is the route, so links cannot do it.) */
@@ -29,16 +30,12 @@ export function goTo(id: string): void {
 // Top
 // ---------------------------------------------------------------------------------------
 
-export function Hero({ now }: { readonly now: bigint | null }) {
-  // Before the cluster clock is read, this device's clock decides whether the line is shown.
-  const oldLimit = oldLimitNote(now ?? BigInt(Math.floor(Date.now() / 1000)));
+/** One line on what this is. The page's name is read aloud, not shown: the coin's question is the headline. */
+export function Hero() {
   return (
     <section className="hero">
-      <h1>Will it graduate?</h1>
-      <p className="lead">
-        Every coin launched here gets a bet: will its curve sell out within 7 days? <span className="yes">Believers</span> say yes. <span className="no">Doubters</span> say no.
-      </p>
-      {oldLimit !== null && <p className="note">{oldLimit}</p>}
+      <h1 className="sr-only">Will it graduate?</h1>
+      <p className="lead">Every coin launched here gets its own prediction market: will its curve sell out within 7 days?</p>
     </section>
   );
 }
@@ -233,6 +230,8 @@ const PAGE = 30;
 export function LaunchList({ snapshot, now, current }: { readonly snapshot: Snapshot; readonly now: bigint; readonly current: string | null }) {
   const [shown, setShown] = useState(PAGE);
   const coins = snapshot.coins;
+  // For as long as a coin with the old limit can still wait for its result, the list says so.
+  const oldLimit = oldLimitNote(now);
   return (
     <section className="launches" id="launches">
       <div className="section-head">
@@ -240,6 +239,7 @@ export function LaunchList({ snapshot, now, current }: { readonly snapshot: Snap
         {coins.length > 0 && (
           <p className="note">
             {coins.length} coin{coins.length === 1 ? '' : 's'}, newest first. Every one has its own Believers vs Doubters market.
+            {oldLimit !== null && ` ${oldLimit}`}
           </p>
         )}
       </div>
@@ -257,7 +257,10 @@ export function LaunchList({ snapshot, now, current }: { readonly snapshot: Snap
                 <li key={coin.mint} className={coin.mint === current ? 'launch-row launch-current' : 'launch-row'}>
                   <a href={coinHash(coin.mint)}>
                     <span className="launch-name">
-                      {coinTitle(coin)}
+                      <span className="launch-coin">
+                        <CoinMark coin={coin} size={24} />
+                        {coinTitle(coin)}
+                      </span>
                       {coin.symbol !== null && coin.symbol !== '' && <span className="symbol"> ${coin.symbol}</span>}
                       {isTeamWallet(coin.creator) && <span className="tag tag-demo">demo</span>}
                     </span>
@@ -267,7 +270,15 @@ export function LaunchList({ snapshot, now, current }: { readonly snapshot: Snap
                       </span>
                       <span className="launch-sold">{coin.curve.migrated ? 'On Raydium' : coin.curve.complete ? 'Sold out' : `${percent(bps)} sold`}</span>
                     </span>
-                    <span className="launch-pools">{market === null ? 'no bets' : `${sol(market.yesPool)} vs ${sol(market.noPool)} SOL`}</span>
+                    <span className="launch-pools">
+                      {market === null ? (
+                        'no bets'
+                      ) : (
+                        <>
+                          <span className="yes">{sol(market.yesPool)}</span> vs <span className="no">{sol(market.noPool)}</span> SOL
+                        </>
+                      )}
+                    </span>
                     <span className={`chip chip-${label.kind}`}>{label.text}</span>
                     <span className="launch-age">{ago(age > 0n ? age : 0n)}</span>
                   </a>

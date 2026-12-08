@@ -5,9 +5,9 @@ import assert from 'node:assert/strict';
 import { PublicKey } from '@solana/web3.js';
 import * as gm from '../../client/gradmarket.ts';
 import { chooseFeatured, openCoins } from '../src/logic/featured.ts';
-import { buildSnapshot, coinTitle, decodeClock, decodeTokenBalance, positionOf } from '../src/logic/snapshot.ts';
+import { buildSnapshot, coinLetter, coinLogo, coinTitle, decodeClock, decodeTokenBalance, positionOf } from '../src/logic/snapshot.ts';
 import type { RawAccount, RawSnapshot } from '../src/logic/snapshot.ts';
-import { DEMO_WALLET, isTeamWallet } from '../src/logic/config.ts';
+import { COIN_ART_BASE, DEMO_WALLET, isTeamWallet } from '../src/logic/config.ts';
 import { FRESH_CONFIG, account, allAccounts, clockBytes, configOf, fakeKey, fromHex, golden, patchCurve } from './helpers.ts';
 
 const CREATED = 1_795_388_600n;
@@ -142,4 +142,34 @@ test('the team wallets are the eight devnet wallets, the demo wallet among them'
   assert.equal(isTeamWallet(DEMO_WALLET), true);
   assert.equal(isTeamWallet('AhV7AcZkfhnjktfjwZJRtf65rkzejU9P97i5eiXtUPu1'), true);
   assert.equal(isTeamWallet(gm.WELL_KNOWN.wsolMint), false);
+});
+
+test("a coin's picture: only a team coin whose link points into the page's own coins folder has one", () => {
+  const snap = snapshotOf([raw('A: new, nothing bought')], [], new Map());
+  const base = snap.coins[0]!;
+  // a coin of the demo wallet, as the demo launcher makes them
+  const withLink = (uri: string | null) => ({ ...base, creator: DEMO_WALLET, uri });
+  assert.equal(COIN_ART_BASE, 'https://djbigzzz.github.io/dumdotfun/coins/');
+  assert.equal(coinLogo(withLink(`${COIN_ART_BASE}dogewithhat.json`)), './coins/dogewithhat.png');
+  assert.equal(coinLogo(withLink(`${COIN_ART_BASE}coin-2.json`)), './coins/coin-2.png');
+  // the same link on a coin that somebody else launched: no picture
+  assert.equal(isTeamWallet(gm.WELL_KNOWN.wsolMint), false);
+  assert.equal(coinLogo({ ...withLink(`${COIN_ART_BASE}dogewithhat.json`), creator: gm.WELL_KNOWN.wsolMint }), null);
+  // no link, a link that was not read, and every link to somewhere else: no picture
+  assert.equal(coinLogo(withLink('')), null);
+  assert.equal(coinLogo(withLink(null)), null);
+  assert.equal(coinLogo(withLink('https://example.com/coins/dogewithhat.json')), null);
+  assert.equal(coinLogo(withLink('https://djbigzzz.github.io/dumdotfun/coins.evil.example/dogewithhat.json')), null);
+  // nothing but a plain file name directly in that folder
+  assert.equal(coinLogo(withLink(`${COIN_ART_BASE}dogewithhat.png`)), null);
+  assert.equal(coinLogo(withLink(`${COIN_ART_BASE}../dogewithhat.json`)), null);
+  assert.equal(coinLogo(withLink(`${COIN_ART_BASE}a/b.json`)), null);
+  assert.equal(coinLogo(withLink(`${COIN_ART_BASE}Dogewithhat.json`)), null);
+  assert.equal(coinLogo(withLink(`${COIN_ART_BASE}dogewithhat.json?x=1`)), null);
+  assert.equal(coinLogo(withLink(`${COIN_ART_BASE}.json`)), null);
+  // the letter of a coin without a picture: from its symbol, else from its name, else "?"
+  assert.equal(coinLetter({ ...base, name: 'Dogewithhat', symbol: 'HAT' }), 'H');
+  assert.equal(coinLetter({ ...base, name: 'zebra', symbol: '' }), 'Z');
+  assert.equal(coinLetter({ ...base, name: 'Frog', symbol: '🐸' }), 'F');
+  assert.equal(coinLetter({ ...base, name: '!!!', symbol: '$$' }), '?');
 });

@@ -46,7 +46,6 @@
   --fs-get: 40px;    /* what a trade or a bet gives: the largest number in its box */
   --fs-title: 30px;
   --fs-section: 30px;
-  --fs-display: 56px;
 
   /* shape and space */
   --radius: 4px;
@@ -81,7 +80,7 @@ body {
 }
 
 h1, h2, h3, h4, p, ul, ol { margin: 0; }
-p, .costs { max-width: 70ch; }
+p { max-width: 70ch; }
 p { text-wrap: pretty; } /* no one-word last lines */
 .total, .banner, .status, .programs { max-width: none; }
 ul, ol { padding: 0; }
@@ -157,15 +156,10 @@ strong, b { font-weight: 600; }
 
 /* ---------- hero ---------- */
 
-.hero { padding: var(--s7) 0 var(--s6); }
+.hero { padding: var(--s5) 0 var(--s4); }
 
-h1 {
-  font-family: var(--font-display); font-weight: 400; font-size: var(--fs-display);
-  line-height: 1; letter-spacing: -0.02em;
-}
-
-.lead { margin-top: var(--s4); max-width: 36em; font-size: 18px; line-height: 1.5; color: var(--ink-2); }
-.hero > .note { margin-top: var(--s2); color: var(--ink-3); }
+/* one line above the coin says what the page is; the coin's own question is the headline */
+.lead { max-width: 46em; font-size: 18px; font-weight: 600; line-height: 1.4; color: var(--ink); }
 
 .yes, .no { font-weight: 600; }
 .yes { color: var(--yes); }
@@ -181,8 +175,17 @@ h1 {
 .card > h2 { font-size: var(--fs-big); font-weight: 700; line-height: 1.3; }
 .card > h2 + .plain { margin-top: var(--s2); }
 
-.coin-layout { display: grid; grid-template-columns: minmax(0, 1fr) 368px; gap: var(--s5); align-items: start; }
+/* The market on the left as two cards, and beside them the one box to bet and trade in.
+   In the page's own order the box comes second, right after the question and the two sides:
+   that is where a phone shows it. */
+.coin-layout {
+  display: grid; grid-template-columns: minmax(0, 1fr) 368px; grid-template-areas: "top box" "more box";
+  gap: var(--s5); align-items: start;
+}
 .coin-layout > .card + .card { margin-top: 0; }
+.coin-layout > .market-top { grid-area: top; }
+.coin-layout > .box { grid-area: box; }
+.coin-layout > .market-more { grid-area: more; }
 
 /* ---------- market ---------- */
 
@@ -192,15 +195,30 @@ h1 {
 
 .market > .clocks,
 .market > .sides,
-.market > .ticket,
 .market > .action-box,
 .market > .elsewhere,
 .market > .more,
 .market > .market-foot { border-top: var(--hair) solid var(--line); padding-top: var(--s5); }
-.market > .clocks + .curve { border-top: 0; }
-.market > .market-head { padding-top: var(--s6); }
+.market > .market-head { padding-top: var(--s5); }
+/* the second card of the market is the quiet one: details under the question */
+.market-more { border: var(--hair) solid var(--rim); }
+.market-more > :first-child { padding-top: var(--s5); border-top: 0; }
 .market > :last-child { padding-bottom: var(--s5); }
+/* the coin's mark, and beside it its tags over the question */
+.market-id { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: var(--s4); align-items: center; }
+.market-title { min-width: 0; }
 .market-kicker { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); }
+/* beside the coin's own mark "demo" is a quiet note */
+.market-kicker .tag-demo { background: transparent; color: var(--ink-3); box-shadow: inset 0 0 0 1px var(--rim); }
+
+/* a coin's round mark: its picture, or the first letter of its symbol on the coin yellow */
+.coin-art, .coin-mark { flex: 0 0 auto; width: 24px; height: 24px; border-radius: 50%; }
+.coin-art { display: block; object-fit: cover; background: var(--mark); }
+.coin-mark {
+  display: grid; place-items: center; background: var(--mark); color: var(--ink);
+  font-family: var(--font-display); font-size: 12px; font-weight: 400; line-height: 1;
+}
+.market-logo { width: 56px; height: 56px; font-size: 26px; }
 
 .eyebrow,
 .clock-label,
@@ -230,11 +248,11 @@ h1 {
 .chip-none { background: transparent; color: var(--ink-3); }
 
 .question {
-  margin-top: var(--s3); font-family: var(--font-display); font-weight: 400;
+  margin-top: 6px; font-family: var(--font-display); font-weight: 400;
   font-size: var(--fs-title); line-height: 1.15; letter-spacing: -0.01em;
 }
 
-.rule { margin-top: var(--s2); color: var(--ink-2); max-width: 38em; }
+.rule { margin-top: var(--s3); color: var(--ink-2); max-width: 38em; }
 .rule + .note { margin-top: var(--s2); }
 
 .addresses { margin-top: var(--s2); font-size: var(--fs-small); color: var(--ink-2); }
@@ -264,22 +282,31 @@ h1 {
 .clocks { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s5); }
 .clock { display: flex; flex-direction: column; gap: 2px; }
 .clock-value {
-  font-size: var(--fs-num); font-weight: 700; line-height: 1.2; letter-spacing: -0.01em;
+  font-size: var(--fs-big); font-weight: 700; line-height: 1.2; letter-spacing: -0.01em;
   font-variant-numeric: tabular-nums;
 }
-.clock small { font-size: var(--fs-small); color: var(--ink-2); }
+.clock small { font-size: var(--fs-label); color: var(--ink-2); }
 
 /* curve */
 
-.curve { display: flex; flex-direction: column; gap: var(--s2); }
-.curve .note { margin-top: 2px; }
+/* what the bet is about: how much of the curve is sold. Black, so that green and red keep
+   meaning the two sides. */
+.curve { display: flex; flex-direction: column; gap: 6px; }
+.curve-row { display: flex; align-items: baseline; justify-content: space-between; gap: var(--s3); }
+.curve-sold { font-size: var(--fs-small); font-weight: 700; font-variant-numeric: tabular-nums; }
 
 .progress { position: relative; height: 10px; background: var(--track); border-radius: var(--radius-sm); }
 .progress-fill { height: 100%; background: var(--ink); border-radius: var(--radius-sm); }
 .progress-half {
-  position: absolute; left: 50%; top: -5px; bottom: -5px; width: 2px; margin-left: -1px;
+  position: absolute; left: 50%; top: -3px; bottom: -3px; width: 2px; margin-left: -1px;
   background: var(--ink);
 }
+/* under the bar: what its two marks mean */
+.curve-marks { position: relative; height: 18px; font-size: var(--fs-fine); line-height: 18px; color: var(--ink-2); }
+.curve-marks span { position: absolute; top: 0; white-space: nowrap; }
+.curve-marks i { font-style: normal; }
+.curve-mark-half { left: 50%; transform: translateX(-50%); }
+.curve-mark-end { right: 0; }
 
 /* the two sides */
 
@@ -300,10 +327,10 @@ h1 {
 .side-says { font-size: var(--fs-small); color: var(--ink-2); }
 
 .side-pool {
-  margin-top: var(--s4); font-size: 34px; font-weight: 700; line-height: 1.15;
+  margin-top: var(--s4); font-size: var(--fs-num); font-weight: 700; line-height: 1.15;
   letter-spacing: -0.02em; font-variant-numeric: tabular-nums;
 }
-.side-pool small { font-size: var(--fs-body); font-weight: 600; color: var(--ink-2); letter-spacing: 0; }
+.side-pool small { font-size: var(--fs-body); font-weight: 600; color: var(--ink-2); letter-spacing: 0; white-space: nowrap; }
 .side-wallets { font-size: var(--fs-small); color: var(--ink-2); font-variant-numeric: tabular-nums; }
 .side .btn { margin-top: var(--s4); width: 100%; }
 /* a full side: a quiet slot where its button would be */
@@ -328,51 +355,21 @@ h1 {
 .side.is-loser .side-name { color: var(--ink-2); }
 .side.is-loser .side-pool { color: var(--ink-2); }
 
+/* how the stakes are split: the two shares in words, then the bar */
+.market > .split { margin-top: var(--s3); }
+.split-row {
+  display: flex; align-items: baseline; justify-content: space-between; gap: var(--s2);
+  font-size: var(--fs-small); font-variant-numeric: tabular-nums;
+}
+.split-row b { font-weight: 700; white-space: nowrap; }
+.split-row span { font-size: var(--fs-label); color: var(--ink-2); white-space: nowrap; }
 .share-bar {
-  height: 6px; margin-top: var(--s2); background: var(--no); border-radius: var(--radius-sm);
+  height: 8px; margin-top: 6px; background: var(--no); border-radius: var(--radius-sm);
   overflow: hidden; background-clip: content-box;
 }
-.market > .share-bar { margin-top: var(--s2); }
 .share-yes { height: 100%; background: var(--yes); border-right: 2px solid var(--surface); }
 
-.pick-hint { font-size: var(--fs-label); color: var(--ink-3); }
-.market > .pick-hint { margin-top: var(--s3); }
-
-/* ---------- ticket ---------- */
-
-.ticket { display: flex; flex-direction: column; gap: var(--s3); }
-.market > .ticket { padding-bottom: var(--s1); }
-.ticket-head { display: flex; align-items: baseline; justify-content: space-between; gap: var(--s4); }
-.ticket-head h3 { font-size: var(--fs-big); font-weight: 700; line-height: 1.3; }
-.ticket-yes .ticket-head h3 { color: var(--yes); }
-.ticket-no .ticket-head h3 { color: var(--no); }
-.ticket label { margin-top: var(--s1); }
-
-.estimate { font-size: var(--fs-body); font-variant-numeric: tabular-nums; }
-
-/* what the bet can bring, the way an order ticket shows "to win": the largest line of the
-   ticket. How it is counted and what it costs follow as small print. */
-.win {
-  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between;
-  gap: var(--s1) var(--s4); max-width: none; margin-top: var(--s1); padding: var(--s4);
-  border-radius: var(--radius); font-size: var(--fs-body); font-weight: 600;
-}
-.win b {
-  margin-left: auto; font-size: var(--fs-get); font-weight: 700; line-height: 1.1;
-  letter-spacing: -0.02em; font-variant-numeric: tabular-nums;
-}
-.ticket-yes .win { background: var(--yes-tint); }
-.ticket-yes .win b { color: var(--yes-deep); }
-.ticket-no .win { background: var(--no-tint); }
-.ticket-no .win b { color: var(--no-deep); }
-.win + .estimate { font-size: var(--fs-label); color: var(--ink-2); }
-.ticket .amount-row input { font-size: 18px; font-weight: 600; }
-.ticket .amount-row { max-width: 520px; }
-
-.costs { font-size: var(--fs-fine); color: var(--ink-2); font-variant-numeric: tabular-nums; }
-.costs li + li { margin-top: 2px; }
-.ticket .total { font-size: var(--fs-small); }
-.ticket > .note { font-size: var(--fs-label); }
+/* ---------- totals ---------- */
 
 .total {
   display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--s2);
@@ -384,7 +381,6 @@ h1 {
 /* ---------- forms ---------- */
 
 label { display: block; font-size: var(--fs-small); font-weight: 600; margin-bottom: var(--s2); }
-.ticket label { margin-bottom: 0; }
 
 input {
   display: block; width: 100%; min-width: 0; height: var(--control); padding: 0 var(--s3);
@@ -395,10 +391,6 @@ input {
 input::placeholder { color: var(--ink-3); opacity: 1; }
 input:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 
-.amount-row { display: flex; gap: var(--s2); }
-.amount-row input { flex: 1 1 auto; }
-.amount-row .btn { flex: 0 0 auto; }
-
 .quick {
   flex: 0 0 auto; height: var(--control); min-width: 64px; padding: 0 var(--s3);
   background: var(--surface); border: var(--hair) solid var(--rim); border-radius: var(--radius);
@@ -406,7 +398,7 @@ input:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
   transition: background-color var(--speed), border-color var(--speed), color var(--speed);
 }
 .quick:hover { border-color: var(--edge); }
-.quick-on, .quick-on:hover { background: var(--ink); border-color: var(--ink); color: var(--on-ink); }
+.quick-on, .quick-on:hover { background: var(--sunk); border-color: var(--edge); color: var(--ink); }
 
 /* ---------- buttons ---------- */
 
@@ -436,11 +428,12 @@ input:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
   border-width: 0 2px 2px 0; transform: rotate(45deg);
 }
 
-/* once one side is picked, the other side's button steps back */
-.sides:has(.is-picked) .side:not(.is-picked) .btn-yes { background: var(--surface); color: var(--yes); }
-.sides:has(.is-picked) .side:not(.is-picked) .btn-no { background: var(--surface); color: var(--no); }
-.sides:has(.is-picked) .side:not(.is-picked) .btn-yes:hover { background: var(--yes-tint); }
-.sides:has(.is-picked) .side:not(.is-picked) .btn-no:hover { background: var(--no-tint); }
+/* On the market the two side buttons are outlines; the picked one fills. The bet is signed in
+   the box: its switch and its button are the only solid colours. */
+.side .btn-yes:not([aria-pressed="true"]):not(:disabled) { background: var(--surface); color: var(--yes); }
+.side .btn-no:not([aria-pressed="true"]):not(:disabled) { background: var(--surface); color: var(--no); }
+.side .btn-yes:not([aria-pressed="true"]):not(:disabled):hover { background: var(--yes-tint); }
+.side .btn-no:not([aria-pressed="true"]):not(:disabled):hover { background: var(--no-tint); }
 
 .btn-quiet { border-color: var(--line); background: transparent; }
 .btn-quiet:hover { border-color: var(--edge); background: var(--surface); }
@@ -527,7 +520,8 @@ summary:hover { text-decoration: underline; text-underline-offset: 3px; }
 }
 .position h4 { font-size: var(--fs-body); font-weight: 700; margin-bottom: var(--s1); }
 .position p { font-size: var(--fs-small); color: var(--ink-2); font-variant-numeric: tabular-nums; }
-.position p, .ticket .estimate { max-width: none; }
+
+.position p { max-width: none; }
 .position p:first-of-type { color: var(--ink); font-size: var(--fs-body); }
 
 .action-box { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s3) var(--s5); }
@@ -565,27 +559,21 @@ summary:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 .trade-head { display: flex; flex-direction: column; gap: var(--s3); }
 
-/* Buy | Sell is one switch across the box. Buy is green and Sell is red, as on every
-   trading screen: the same two colours as the bet, with the same meaning for the curve. */
-.tabs {
-  display: grid; grid-template-columns: 1fr 1fr; gap: var(--s1); padding: var(--s1);
-  background: var(--sunk); border-radius: var(--radius);
-}
+/* Bet | Buy coin | Sell coin: plain words with a line under the one that is on, so that the
+   side switch and the button that signs are the only filled things in the box. */
+.tabs { display: flex; gap: var(--s5); border-bottom: var(--hair) solid var(--line); }
 .tab {
-  min-width: 68px; min-height: 40px; padding: 0 var(--s4); border: 0; border-radius: var(--radius-sm);
-  background: transparent; color: var(--ink-2); font-size: 15px; font-weight: 700;
-  cursor: pointer; transition: background-color var(--speed), color var(--speed);
+  min-height: 36px; padding: 0 0 var(--s2); margin-bottom: -1px; border: 0;
+  border-bottom: 2px solid transparent; border-radius: 0; background: transparent;
+  color: var(--ink-2); font-size: 15px; font-weight: 700; white-space: nowrap; cursor: pointer;
+  transition: color var(--speed), border-color var(--speed);
 }
-.tab:hover { background: var(--line); color: var(--ink); }
-.tab-on, .tab-on:hover { background: var(--ink); color: var(--on-ink); }
-.tab-buy.tab-on, .tab-buy.tab-on:hover { background: var(--yes); }
-.tab-sell.tab-on, .tab-sell.tab-on:hover { background: var(--no); }
+.tab:hover { color: var(--ink); }
+.tab-on, .tab-on:hover { color: var(--ink); border-bottom-color: var(--ink); }
 .tab:disabled, .tab:disabled:hover {
-  background: transparent; color: var(--off-ink); opacity: 0.45; text-decoration: line-through;
-  cursor: not-allowed;
+  color: var(--off-ink); opacity: 0.45; text-decoration: line-through; cursor: not-allowed;
 }
-.tab:focus-visible { outline-offset: -5px; }
-.tab-on:focus-visible { outline-color: var(--on-ink); }
+.tab:focus-visible { outline-offset: 2px; }
 
 .trade-form { display: flex; flex-direction: column; gap: var(--s3); }
 
@@ -635,6 +623,7 @@ summary:hover { text-decoration: underline; text-underline-offset: 3px; }
   font-variant-numeric: tabular-nums; overflow-wrap: anywhere;
 }
 .swap-out.is-empty b { color: var(--ink-3); font-weight: 400; }
+.swap-value .unit { margin-left: auto; } /* the unit beside the number keeps to the right, as in the field above */
 /* the unit beside the number, as a token pill: a round mark, then "SOL" or the coin's symbol */
 .unit {
   flex: 0 0 auto; display: inline-flex; align-items: center; gap: 6px; max-width: 11em;
@@ -643,16 +632,40 @@ summary:hover { text-decoration: underline; text-underline-offset: 3px; }
 }
 .unit-text { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .unit-mark { flex: 0 0 auto; width: 24px; height: 24px; border-radius: 50%; }
-.coin-mark {
-  display: grid; place-items: center; background: var(--mark); color: var(--ink);
-  font-family: var(--font-display); font-size: 12px; font-weight: 400; line-height: 1;
-}
 /* on the row of its label the unit has room for a whole symbol, also on a phone */
 .swap-out .unit { max-width: 100%; background: var(--surface); }
 
-.quicks { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: var(--s2); margin-top: var(--s3); }
+.quicks { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 104px); justify-content: start; gap: var(--s2); margin-top: var(--s3); }
 .quicks .quick { height: 34px; min-width: 0; padding: 0 var(--s1); font-size: var(--fs-label); }
 .btn-trade { min-height: 52px; font-size: 17px; }
+
+/* The bet's switch: the two sides, each with what a bet on it would be paid. The side that is
+   on carries its colour; the other one waits in outline. */
+.pick { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s2); }
+.pick-btn {
+  display: flex; align-items: center; justify-content: center; gap: var(--s2); min-width: 0;
+  min-height: 48px; padding: 0 var(--s3); background: var(--surface); border: 1.5px solid var(--rim);
+  border-radius: var(--radius); font-size: 15px; font-weight: 700; line-height: 1.2; cursor: pointer;
+  transition: background-color var(--speed), border-color var(--speed), color var(--speed);
+}
+.pick-btn b { font-weight: 700; font-variant-numeric: tabular-nums; }
+.pick-yes { color: var(--yes); }
+.pick-no { color: var(--no); }
+.pick-yes:hover { border-color: var(--yes); }
+.pick-no:hover { border-color: var(--no); }
+.pick-yes.pick-on, .pick-yes.pick-on:hover { background: var(--yes); border-color: var(--yes); color: var(--on-ink); }
+.pick-no.pick-on, .pick-no.pick-on:hover { background: var(--no); border-color: var(--no); color: var(--on-ink); }
+/* a side that cannot be pressed (full, or a transaction is on its way) goes quiet; the side
+   that is on keeps its colour */
+.pick-btn:disabled:not(.pick-on), .pick-btn:disabled:not(.pick-on):hover {
+  background: var(--off); border-color: var(--off); color: var(--off-ink); cursor: not-allowed;
+}
+.pick-on:disabled { cursor: not-allowed; opacity: 0.75; }
+/* The bet has nothing to swap: no arrow on its seam. What it returns stays black on both
+   sides: a large red number would read as a loss. */
+.bet-form .swap-out::before, .bet-form .swap-out::after { display: none; }
+.bet-form .swap-in { padding-bottom: var(--s4); }
+.bet-form .swap-out { padding-top: var(--s3); }
 
 /* the quote under the box is small print: the limit and the fees, one per row */
 .trade-facts { margin: 0; font-size: var(--fs-fine); line-height: 1.4; color: var(--ink-2); font-variant-numeric: tabular-nums; }
@@ -660,7 +673,13 @@ summary:hover { text-decoration: underline; text-underline-offset: 3px; }
 .trade-facts > div:first-child { padding-top: 0; }
 .trade-facts dt { min-width: 0; }
 .trade-facts dd { margin: 0 0 0 auto; text-align: right; white-space: nowrap; } /* on a narrow screen the words wrap, never the amount */
-.trade-form .total { margin-top: calc(-1 * var(--s2)); padding-top: var(--s2); font-size: var(--fs-small); }
+.trade-form .total { margin-top: calc(-1 * var(--s2)); padding-top: var(--s2); border-top-color: var(--line); font-size: var(--fs-small); }
+/* the bet's costs: one line says what leaves the wallet, the rows open under it */
+.fees { font-variant-numeric: tabular-nums; }
+.fees summary { min-height: 0; padding: 2px 0; font-size: var(--fs-label); font-weight: 500; color: var(--ink-2); }
+.fees summary b { margin-left: auto; font-weight: 700; color: var(--ink); }
+.fees summary::after { margin-left: 2px; width: 6px; height: 6px; border-color: var(--ink-2); }
+.fees .trade-facts { margin-top: var(--s2); }
 .trade-form .note { font-size: var(--fs-label); }
 
 /* ---------- sections ---------- */
@@ -668,7 +687,7 @@ summary:hover { text-decoration: underline; text-underline-offset: 3px; }
 main > * + * { margin-top: var(--s8); }
 main > .hero + * { margin-top: 0; }
 
-/* every section opens in the display face, one step below the page title */
+/* every section opens in the display face */
 .how > h2,
 .launches h2,
 .next h2,
@@ -732,6 +751,9 @@ main > .hero + * { margin-top: 0; }
   display: flex; align-items: center; flex-wrap: wrap; gap: var(--s1) var(--s2);
   font-size: var(--fs-body); font-weight: 600; min-width: 0;
 }
+.launch-coin { display: inline-flex; align-items: center; gap: var(--s2); min-width: 0; }
+/* a long name without a space breaks instead of running out of its box */
+.question, .launch-coin { overflow-wrap: anywhere; }
 .launch-name .symbol { font-size: var(--fs-small); font-weight: 500; color: var(--ink-2); }
 .launch-name .tag { padding: 3px 5px; }
 /* in the list "demo" is a quiet note; the yellow one marks today's coin on its card */
@@ -845,35 +867,67 @@ main > .hero + * { margin-top: 0; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
 
-/* ---------- wide and tall: the trade box stays in view beside the long market card ---------- */
+/* ---------- wide and tall: the box stays in view beside the market ---------- */
 
 @media (min-width: 961px) {
-  .coin-layout > .trade { padding-top: var(--s6); }
   .coin-layout > .trade h3 { line-height: 23px; }
 }
 
-/* 780: the tallest state of the box (a connected wallet that lacks SOL) fits without scrolling inside */
-@media (min-width: 961px) and (min-height: 780px) {
+/* 840: the tallest state of the box (first bet on a coin, costs open, a wallet that lacks SOL) fits without scrolling inside */
+@media (min-width: 961px) and (min-height: 840px) {
   .coin-layout > .trade {
     position: sticky; top: var(--s4); max-height: calc(100vh - 2 * var(--s4)); overflow-y: auto;
   }
 }
 
+/* a narrow market column: "payout now" goes under its number on both sides alike */
+@media (min-width: 641px) and (max-width: 1100px) {
+  .side-pool small { display: block; }
+}
+/* two columns on a narrow screen: the sides are too slim for the wallet count beside the pool */
+@media (min-width: 961px) and (max-width: 1100px) {
+  .side-count { display: none; }
+}
+
 /* ---------- tablet ---------- */
 
 @media (max-width: 960px) {
-  .coin-layout { grid-template-columns: minmax(0, 1fr); }
+  .coin-layout { grid-template-columns: minmax(0, 1fr); grid-template-areas: "top" "box" "more"; }
+  /* under the market the box keeps the width of a ticket */
+  .coin-layout > .box { width: 100%; max-width: 520px; justify-self: center; }
   .launch-row a { grid-template-columns: minmax(0, 1fr) 170px 140px 150px; }
   .launch-age { display: none; }
+}
+
+/* a narrow window: each launch is two short lines, so the coin's name never runs into the curve */
+@media (max-width: 760px) {
+  .launch-row a {
+    grid-template-columns: minmax(0, 1fr) fit-content(50%); grid-template-areas: "name chip" "curve pools";
+    gap: var(--s2); padding: var(--s3) var(--s4);
+  }
+  .launch-name { grid-area: name; }
+  .launch-coin { min-width: 0; }
+  .launch-row .chip { grid-area: chip; justify-self: end; align-self: start; }
+  /* a chip without a box ends where the numbers under it end */
+  .launch-row .chip-none { padding-right: 0; }
+  .launch-name { align-self: start; }
+  .launch-curve { grid-area: curve; }
+  .launch-pools { grid-area: pools; min-width: 0; text-align: right; overflow-wrap: anywhere; }
+  .launch-sold { white-space: nowrap; }
+  .launch-age { display: none; }
+  .mini-progress { flex-basis: 48px; }
 }
 
 /* ---------- phone ---------- */
 
 @media (max-width: 640px) {
-  :root { --gutter: 16px; --fs-display: 36px; --fs-title: 26px; --fs-section: 26px; --fs-num: 24px; --fs-get: 32px; }
+  :root { --gutter: 16px; --fs-title: 26px; --fs-section: 26px; --fs-num: 24px; --fs-get: 32px; }
 
-  .top { flex-wrap: wrap; gap: 0; padding-top: var(--s3); min-height: 0; }
-  .brand { min-height: var(--control); }
+  .top { flex-wrap: wrap; gap: 0; padding-top: var(--s2); min-height: 0; }
+  .brand { min-height: var(--control); gap: 6px; }
+  .brand-net { font-size: 12px; padding: 3px 5px; }
+  /* the wallet button stays on the row of the name, also at 320 */
+  .wallet-btn { padding: 0 var(--s3); font-size: var(--fs-small); }
   .top-nav {
     order: 3; flex: 1 0 100%; justify-content: space-between;
     margin: var(--s2) calc(-1 * var(--s2)) 0; overflow-x: auto;
@@ -891,13 +945,23 @@ main > .hero + * { margin-top: 0; }
   .btn-block { min-height: 48px; }
   .btn-trade { min-height: 52px; }
 
-  .hero { padding: var(--s5) 0 var(--s5); }
-  .lead { margin-top: var(--s3); font-size: var(--fs-body); }
+  .hero { padding: var(--s3) 0; }
+  .lead { font-size: var(--fs-body); }
 
   .card { padding: var(--s5) var(--s4); }
   .market { padding: 0; }
   .market > * { padding-left: var(--s4); padding-right: var(--s4); }
-  .market > .market-head { padding-top: var(--s5); }
+  /* a tighter rhythm, so that the box comes sooner */
+  .market > * + * { margin-top: var(--s4); }
+  .market > .clocks, .market > .sides, .market > .action-box, .market > .elsewhere, .market > .more, .market > .market-foot { padding-top: var(--s4); }
+  .market > .market-head, .market-more > :first-child { padding-top: var(--s4); }
+  .market > :last-child { padding-bottom: var(--s4); }
+  .market > .split { margin-top: var(--s2); }
+  .market-id { column-gap: var(--s3); }
+  .market-logo { width: 44px; height: 44px; font-size: 20px; }
+  .curve-marks i { display: none; }
+  .split-row span { display: none; }
+  .pick-btn { min-height: 52px; }
   .market > .status,
   .market > .warn,
   .market > .position,
@@ -905,42 +969,32 @@ main > .hero + * { margin-top: 0; }
   .market > .claim, .market > .position { padding: var(--s4); }
   .market > .rule, .rule { font-size: var(--fs-small); }
 
-  .clocks { gap: var(--s4); }
-  .clock small { font-size: var(--fs-label); line-height: 1.35; }
+  .clocks { gap: var(--s3); }
+  .clock small { font-size: var(--fs-fine); line-height: 1.3; }
   .market-foot .btn { flex: 1 1 0; }
 
-  .sides { grid-template-columns: 1fr; gap: var(--s3); }
-  .side {
-    display: grid; grid-template-columns: max-content minmax(0, 1fr); column-gap: var(--s3);
-    align-items: baseline; padding: var(--s4);
-  }
-  .side-says { white-space: nowrap; }
-  .side-pool { min-width: 0; overflow-wrap: anywhere; }
-  .side-full { grid-column: 1 / -1; margin-top: var(--s3); }
-  .side-flag { grid-column: 1 / -1; justify-self: start; }
-  .side-name { grid-column: 1; grid-row: 2; }
-  .side-says { grid-column: 1; grid-row: 3; }
-  .side-pool { grid-column: 2; grid-row: 2; margin-top: 0; font-size: 26px; text-align: right; }
-  .side-wallets { grid-column: 2; grid-row: 3; text-align: right; }
-  .side .btn { grid-column: 1 / -1; margin-top: var(--s3); }
-  .side:not(:has(.side-flag)) .side-name,
-  .side:not(:has(.side-flag)) .side-pool { grid-row: 1; }
-  .side:not(:has(.side-flag)) .side-says,
-  .side:not(:has(.side-flag)) .side-wallets { grid-row: 2; }
+  /* the two sides stand next to each other; the switch in the box right under them picks one */
+  .sides { gap: var(--s2); }
+  .side { padding: var(--s3); }
+  .side-name { font-size: var(--fs-body); }
+  .side-says { font-size: var(--fs-label); line-height: 1.35; }
+  .side-pool { margin-top: var(--s2); min-width: 0; overflow-wrap: anywhere; }
+  .side-pool small { display: block; font-size: var(--fs-label); }
+  .side-wallets { font-size: var(--fs-label); }
+  .side-count { display: none; }
+  .side .btn, .side-full { display: none; }
+  .sides:has(.side-flag) .side:not(:has(.side-flag)) { padding-top: calc(var(--s3) + 23px + var(--s2)); }
 
   .quick { min-width: 56px; }
-  /* the ticket's big number sits under its words, at the left, as in the trade box */
-  .win b { flex-basis: 100%; margin-left: 0; }
-
   .trade { padding: var(--s5) var(--s4); }
-  .tab { min-height: var(--control); min-width: 64px; padding: 0 var(--s3); }
+  .tab { min-height: var(--control); padding: 0; }
   .quicks .quick { height: var(--control); font-size: var(--fs-small); }
   .swap-field input { height: var(--control); }
   .swap-field input.long { font-size: var(--fs-body); }
   .unit { max-width: 8.5em; padding-right: 10px; }
 
   /* the only way to close or go back: a full-size tap target */
-  .wallet-menu > .link, .ticket-head .link, .back a, .elsewhere a {
+  .wallet-menu > .link, .back a, .elsewhere a {
     display: inline-flex; align-items: center; min-height: var(--control);
   }
   .wallet-menu > .link { margin-top: 0; }
@@ -951,22 +1005,8 @@ main > .hero + * { margin-top: 0; }
   .steps li { display: grid; grid-template-columns: 32px 1fr; column-gap: var(--s4); }
   .steps li::before { grid-row: 1 / span 2; margin-bottom: 0; }
   .setup summary { padding: var(--s2) var(--s4); }
+  .fees summary { min-height: var(--control); }
   .setup ol { padding: var(--s4) var(--s4) var(--s4) 40px; }
-
-  .launch-row a {
-    grid-template-columns: minmax(0, 1fr) fit-content(50%); grid-template-areas: "name chip" "curve pools";
-    gap: var(--s2); padding: var(--s3) var(--s4);
-  }
-  .launch-name { grid-area: name; }
-  .launch-row .chip { grid-area: chip; justify-self: end; align-self: start; }
-  /* a chip without a box ends where the numbers under it end */
-  .launch-row .chip-none { padding-right: 0; }
-  .launch-name { align-self: start; }
-  .launch-curve { grid-area: curve; }
-  .launch-pools { grid-area: pools; min-width: 0; text-align: right; overflow-wrap: anywhere; }
-  .launch-sold { white-space: nowrap; }
-  .launch-age { display: none; }
-  .mini-progress { flex-basis: 48px; }
 
   .form { grid-template-columns: 1fr; }
   .launch .btn-primary { width: 100%; }
@@ -983,4 +1023,6 @@ main > .hero + * { margin-top: 0; }
   .total { column-gap: var(--s1); font-size: var(--fs-small); }
   .trade-form .total { font-size: var(--fs-label); }
   .unit { max-width: 7em; padding-right: 8px; }
+  /* "Believers 1.5x" still fits its half of the switch */
+  .pick-btn { padding: 0 var(--s2); gap: var(--s1); font-size: var(--fs-small); }
 }

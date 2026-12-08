@@ -32,12 +32,14 @@ Page: **https://djbigzzz.github.io/dumdotfun/** - on Solana **devnet**, with fre
    Mode and choose Solana Devnet. In Solflare or Backpack: choose Devnet in the wallet's
    network settings.
 3. Get free devnet SOL at https://faucet.solana.com. 0.5 SOL is plenty.
-4. On "Today's coin", press **Bet on Believers** or **Bet on Doubters**. A bet of
-   0.05 SOL is filled in; read the costs under it and press the bet button to sign. The
-   pools change within seconds.
+4. The coin at the top of the page is the newest demo coin that is open for betting. Its
+   card shows how much of its curve is sold and how the stakes are split. In the box
+   beside it (under it on a phone) pick **Believers** or **Doubters**; a bet of 0.05 SOL
+   is filled in. Read what the bet would return and what leaves your wallet, and press the
+   bet button to sign. The pools change within seconds.
 5. Also there: the list of every launch, a form to launch your own coin (about 0.015 SOL),
-   a box to buy and sell the coin, an **Update market** button that anyone may press to
-   record a result, and **Claim** on settled markets you bet on.
+   tabs in the same box to buy and sell the coin, an **Update market** button that anyone
+   may press to record a result, and **Claim** on settled markets you bet on.
 
 Nothing on the page costs real money. The program is new and has had no outside audit.
 
@@ -51,7 +53,7 @@ Only this folder is the entry. All of it was built from 1 December on:
 | Its tests | `tests-math/`, `tests-svm/` | 14 tests of the payout arithmetic and 345 sandbox tests that run the real launchpad, real Raydium and real Metaplex. |
 | The TypeScript client | `client/gradmarket.ts` | One file that builds and reads everything for both programs: addresses, account readers, curve and payout arithmetic, every instruction, a checker for bet transactions. 121 tests. |
 | The scripts | `client/crank.ts`, `client/demo-launcher.ts`, `client/run-helpers.sh`, `client/devnet/` | The crank (sends the public `observe`, `settle` and the launchpad's `migrate` when due), the demo launcher (a new demo coin every 4 hours), a small runner that keeps those two going through judging, and scripts to upload, check, bet, trade and claim on devnet. The crank, the launcher and the devnet scripts default to a dry run and refuse any cluster but devnet. |
-| The page | `web/` | A static page (React) that reads devnet straight from the browser and builds every transaction with `client/gradmarket.ts`. The wallet only signs. 62 tests. |
+| The page | `web/` | A static page (React) that reads devnet straight from the browser and builds every transaction with `client/gradmarket.ts`. The wallet only signs. 65 tests. |
 | Devnet deployment | 7 December 2026 | Both programs uploaded in Solana's new program format (SBPF v3), the launchpad set up, a full scripted run (below). |
 | Devnet upgrade | 8 December 2026 | The markets program replaced at 13:44 UTC by the hackathon wallet, which holds its upgrade authority, to change the time limit: 7 days for coins created from 8 December 17:00 UTC, 24 hours for older coins. A rule change, not a bug fix. The launchpad program was not touched. Transaction `4PnUrdcHgg3dYU5Btun1119FWcqxyjCfx6sCVJfCQaBbzoCamQ7yXaz5pDDcCLvoBCyQGzoeTz2pjTukm29wvKRa`. |
 
@@ -123,11 +125,14 @@ wallet: "Page test 🚀 long name 🌕 ok" (a market with 0.05 vs 0.06 SOL) and 
 coin" (no bets). They are labelled "demo" like the others.
 
 While the demo launcher runs, a new "Demo N" coin with 0.05 SOL on each side appears every
-4 hours until 16 December, so there is always a market open for betting.
+4 hours until 16 December, so there is always a market open for betting. One demo coin has
+a name and a picture of its own, Dogewithhat ($HAT), launched by hand with the same script
+on 8 December to show how a coin with a logo looks on the page and in a wallet. It is a
+devnet test coin like the others and is labelled "demo".
 
 Results come more slowly since the change. Demo 5 to Demo 8 were launched before it and
 reach their 24 hours between 8 December about 18:07 UTC and 9 December about 13:48 UTC.
-From Demo 9 on (due shortly before 18:00 UTC on 8 December) the demo coins have 7 days, so
+From Demo 9 on (launched at 17:04 UTC on 8 December) the demo coins have 7 days, so
 their NO can be recorded at the earliest 7 days and 60 seconds after launch: from the
 evening of 15 December (UTC), the last day of judging. Until then, results come only from
 those older 24-hour coins, from any coin that sells out, and from markets with bets on one
@@ -236,7 +241,7 @@ before the change kept their limit.
   program: the demo launcher launched Demo 8 with a bet on each side (13:47 UTC), and the
   crank recorded NO for Demo 3 and Demo 4 once their 24 hours and 60 seconds were over
   (13:50 and 13:53 UTC). So coins from before the change did keep their limit.
-- **Client and page:** `client/` 121 tests and `web/` 62 tests pass
+- **Client and page:** `client/` 121 tests and `web/` 65 tests pass
   (re-run on 8 December, after the change). The page's tests check its numbers against what the sandbox really paid.
   On 7 December the page's own code also sent real devnet transactions: a launch, a
   purchase, a sale, bets on both sides and a winner's claim. A test wallet signed them in
@@ -262,7 +267,7 @@ tests load the client's module and need the client's packages.
 
 ```
 (cd client && npm ci --ignore-scripts && npm test)   # 121 tests; in a fresh copy 3 skip: two need built program files, one needs output of the Rust test rv_client
-(cd web && npm ci --ignore-scripts && npm test)      # 62 tests
+(cd web && npm ci --ignore-scripts && npm test)      # 65 tests
 (cd web && npm run build)                            # writes web/dist, the built page
 ```
 

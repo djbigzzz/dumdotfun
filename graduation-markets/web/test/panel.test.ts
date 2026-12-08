@@ -4,7 +4,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import * as gm from '../../client/gradmarket.ts';
-import { buildPanel, costLines, feeProblem, limitWords, lockLine, marketLabel, oldLimitNote, quoteBet, quoteBetText, ruleText, WALLET_NOT_READ } from '../src/logic/panel.ts';
+import { buildPanel, costFacts, costLines, feeProblem, limitWords, lockLine, marketLabel, oldLimitNote, payoutTimes, quoteBet, quoteBetText, ruleText, WALLET_NOT_READ } from '../src/logic/panel.ts';
 import { utcMoment } from '../src/logic/format.ts';
 import type { PanelInput, PanelWallet } from '../src/logic/panel.ts';
 import type { Coin, PositionRow } from '../src/logic/snapshot.ts';
@@ -12,6 +12,7 @@ import {
   DEVNET_RENT,
   FRESH_CONFIG,
   account,
+  allAccounts,
   coin,
   configOf,
   curveOf,
@@ -51,12 +52,12 @@ test("the rule is the exact sentence of the design, with the coin's own limit", 
   assert.equal(utcMoment(gm.OLD_LIMIT_BEFORE), '8 December 2026, 17:00 UTC'); // as the small print says it
   // A coin launched at or after the change has 7 days.
   assert.equal(limitWords(gm.OLD_LIMIT_BEFORE), '7 days');
-  assert.equal(ruleText(gm.OLD_LIMIT_BEFORE), 'YES if the curve sells out within 7 days of launch. The move to Raydium is not part of the bet.');
-  assert.equal(ruleText(CREATED_LATER), 'YES if the curve sells out within 7 days of launch. The move to Raydium is not part of the bet.');
+  assert.equal(ruleText(gm.OLD_LIMIT_BEFORE), 'Believers win if the curve sells out within 7 days of launch.');
+  assert.equal(ruleText(CREATED_LATER), 'Believers win if the curve sells out within 7 days of launch.');
   // A coin launched before it keeps the 24 hours it was launched with.
   assert.equal(limitWords(gm.OLD_LIMIT_BEFORE - 1n), '24 hours');
-  assert.equal(ruleText(gm.OLD_LIMIT_BEFORE - 1n), 'YES if the curve sells out within 24 hours of launch. The move to Raydium is not part of the bet.');
-  assert.equal(ruleText(CREATED), 'YES if the curve sells out within 24 hours of launch. The move to Raydium is not part of the bet.');
+  assert.equal(ruleText(gm.OLD_LIMIT_BEFORE - 1n), 'Believers win if the curve sells out within 24 hours of launch.');
+  assert.equal(ruleText(CREATED), 'Believers win if the curve sells out within 24 hours of launch.');
   // The card shows the rule of its own coin.
   const old = coin(curveOf('A: new, nothing bought'), null);
   assert.equal(buildPanel(input(old, CREATED + 60n)).rule, ruleText(CREATED));
@@ -554,10 +555,72 @@ test('the line about the old limit is shown until the last 24-hour coin can have
 test('the bet ticket says how long the stake can stay in the market', () => {
   assert.equal(lockLine(null), null);
   assert.equal(lockLine(0n), null);
-  assert.equal(lockLine(604_740n), 'The result can take up to 6d 23h; your stake stays in the market until then.');
-  assert.equal(lockLine(72_780n), 'The result can take up to 20h 13m; your stake stays in the market until then.');
+  assert.equal(lockLine(604_740n), 'Your stake stays in the market until the result: the curve has 6d 23h left to sell out.');
+  assert.equal(lockLine(72_780n), 'Your stake stays in the market until the result: the curve has 20h 13m left to sell out.');
   // The panel's own number is what the ticket uses: a 7-day coin one minute after launch.
   const c = launchedAt(coin(curveOf('A: new, nothing bought'), null), CREATED_LATER);
   const p = buildPanel(input(c, CREATED_LATER + 60n));
-  assert.equal(lockLine(p.resultIn), 'The result can take up to 6d 23h; your stake stays in the market until then.');
+  assert.equal(lockLine(p.resultIn), 'Your stake stays in the market until the result: the curve has 6d 23h left to sell out.');
+});
+
+// ---------------------------------------------------------------------------------------
+// The ticket in the box beside the market: "1.5x" on each side, and the costs as rows
+// ---------------------------------------------------------------------------------------
+
+/** A market of the given pools (in lamports), made from a golden market. */
+function poolsOf(yesPool: bigint, noPool: bigint): gm.Market {
+  const row = allAccounts().find((a) => a.kind === 'market');
+  if (row === undefined) throw new Error('no golden market');
+  return { ...gm.decodeMarket(fromHex(row.data)), yesPool, noPool };
+}
+
+test('"1.5x": what a bet would be paid, as a multiple of its stake, never rounded up', () => {
+  const even = poolsOf(50_000_000n, 50_000_000n);
+  // 0.05 SOL joins 0.05 SOL: half of the winners' side, so half of the losers' 0.05 SOL on top of the stake.
+  assert.equal(gm.payoutIfWins(even, null, gm.SIDE_YES, 50_000_000n), 75_000_000n);
+  assert.equal(payoutTimes(even, gm.SIDE_YES, 50_000_000n), '1.5x');
+  assert.equal(payoutTimes(even, gm.SIDE_NO, 50_000_000n), '1.5x');
+  // A smaller stake takes a smaller share of its own side, so it is paid more times over.
+  assert.equal(gm.payoutIfWins(even, null, gm.SIDE_YES, 10_000_000n), 18_333_333n);
+  assert.equal(payoutTimes(even, gm.SIDE_YES, 10_000_000n), '1.83x');
+  assert.equal(payoutTimes(even, gm.SIDE_YES, 250_000_000n), '1.16x'); // 1.1666..., cut, not rounded up
+  // Whole multiples and tenths carry no padding zeros.
+  assert.equal(payoutTimes(poolsOf(10_000_000n, 20_000_000n), gm.SIDE_YES, 10_000_000n), '2x');
+  assert.equal(payoutTimes(poolsOf(0n, 30_000_000n), gm.SIDE_YES, 10_000_000n), '4x');
+  assert.equal(payoutTimes(poolsOf(90_000_000n, 10_000_000n), gm.SIDE_YES, 10_000_000n), '1.1x');
+  assert.equal(payoutTimes(poolsOf(90_000_000n, 5_000_000n), gm.SIDE_YES, 10_000_000n), '1.05x');
+  // Nobody on the other side, or no market account yet: the stake would only come back.
+  assert.equal(payoutTimes(poolsOf(50_000_000n, 0n), gm.SIDE_YES, 50_000_000n), '1x');
+  assert.equal(payoutTimes(null, gm.SIDE_NO, 50_000_000n), '1x');
+  // It is the quote's own number: returns divided by the stake, cut to hundredths.
+  for (const [yes, no, side, stake] of [
+    [70_000_000n, 30_000_000n, gm.SIDE_NO, 20_000_000n],
+    [123_456_789n, 987_654_321n, gm.SIDE_YES, 33_333_333n],
+    [999_000_000n, 1_000_000n, gm.SIDE_NO, 250_000_000n],
+  ] as const) {
+    const returns = gm.payoutIfWins(poolsOf(yes, no), null, side, stake);
+    const hundredths = (returns * 100n) / stake;
+    const text = payoutTimes(poolsOf(yes, no), side, stake)!;
+    assert.match(text, /^\d+(\.\d{1,2})?x$/);
+    assert.equal(Math.round(Number.parseFloat(text) * 100), Number(hundredths), text);
+  }
+  // No amount, no number.
+  assert.equal(payoutTimes(even, gm.SIDE_YES, 0n), null);
+  assert.equal(payoutTimes(even, gm.SIDE_YES, -1n), null);
+  assert.equal(payoutTimes(even, gm.SIDE_YES, gm.U64_MAX + 1n), null);
+  assert.equal(payoutTimes(even, gm.SIDE_YES, gm.U64_MAX), null); // the pools would not fit: no number rather than a wrong one
+});
+
+test("the ticket's cost rows hold the same amounts as the cost lines", () => {
+  const first = { networkFee: 5_000n, positionDeposit: 558_775n, marketCost: 1_234_560n, total: 51_798_335n };
+  assert.deepEqual(costFacts(first), [
+    { label: 'Network fee', value: '0.000005 SOL' },
+    { label: 'Deposit, back when you claim', value: '0.000558775 SOL' },
+    { label: "Market's account (first bet on this coin), not returned", value: '0.00123456 SOL' },
+  ]);
+  // A wallet that already has a position on a market that exists pays the network fee only.
+  assert.deepEqual(costFacts({ networkFee: 5_000n, positionDeposit: 0n, marketCost: 0n, total: 50_005_000n }), [{ label: 'Network fee', value: '0.000005 SOL' }]);
+  // Every amount of the sentences is in the rows, and nothing else.
+  const amounts = (texts: readonly string[]) => texts.flatMap((t) => t.match(/\d+\.\d+ SOL/g) ?? []);
+  assert.deepEqual(amounts(costFacts(first).map((r) => r.value)), amounts(costLines(first)));
 });

@@ -1,103 +1,104 @@
-// "Believers vs Doubters": the market of one coin. Everything it shows and allows is
-// decided in ../logic/panel.ts; this file draws it.
+// "Believers vs Doubters": the market of one coin, drawn as two cards. Everything they show
+// and allow is decided in ../logic/panel.ts; this file draws it.
 //
-// The order on the card: the question, then the two sides with one button each. Pressing a
-// side opens the bet ticket under it: the amount, what the bet returns, every cost, and one
-// button that asks the wallet to sign. The clocks and the curve follow, then the visitor's
-// own bet, "Update market" and the claim, and at the foot the coin's addresses and the
-// share buttons.
+// MarketTop: the coin's mark and the question, the curve the bet is about, the two sides with
+// what a bet on each would pay and how the stakes are split, and the clocks. Pressing a side
+// picks it in the bet ticket, which lives in the box beside the market (CoinPanel.tsx).
+// MarketMore: the visitor's own bet, "Update market" and the claim, the limits, and at the
+// foot the coin's addresses and the share buttons.
 
-import { useEffect, useRef, useState } from 'react';
+import { useState } from 'react';
 import * as gm from '../../../client/gradmarket.ts';
-import { buildBetAction, buildClaimAction, buildUpdateAction } from '../logic/actions.ts';
-import { QUICK_BETS, isTeamWallet } from '../logic/config.ts';
+import { buildClaimAction, buildUpdateAction } from '../logic/actions.ts';
+import { isTeamWallet } from '../logic/config.ts';
 import { openCoins } from '../logic/featured.ts';
-import { ago, duration, shortAddress, sol, wallets as walletsText } from '../logic/format.ts';
+import { ago, duration, percent, shortAddress, sol, wallets as walletsText } from '../logic/format.ts';
 import { coinHash, coinUrl, explorerAddressUrl, tweetUrl } from '../logic/links.ts';
-import { buildPanel, costLines, feeProblem, limitWords, lockLine, quoteBetText, sideName } from '../logic/panel.ts';
+import { feeProblem, limitWords } from '../logic/panel.ts';
 import { networkFee } from '../logic/rent.ts';
-import type { BetQuote, PanelInput, PanelModel, SideModel } from '../logic/panel.ts';
+import type { PanelModel, SideModel } from '../logic/panel.ts';
 import { coinTitle } from '../logic/snapshot.ts';
 import type { Coin, Snapshot } from '../logic/snapshot.ts';
+import { CoinMark } from './CoinMark.tsx';
 import { store } from './hooks.ts';
 
-interface Props {
+interface TopProps {
   readonly coin: Coin;
-  readonly snapshot: Snapshot;
-  readonly now: bigint;
-  /** The connected wallet's address, or null. */
-  readonly wallet: string | null;
-  /** The wallet's SOL when it has been read. */
-  readonly balance: bigint | null;
-  /** True while a transaction is in progress. */
-  readonly busy: boolean;
+  readonly panel: PanelModel;
   /** "Today's coin", "Newest coin" or "Coin". */
   readonly heading: string;
-  readonly onNeedWallet: () => void;
+  /** True while a transaction is in progress. */
+  readonly busy: boolean;
+  /** The side the visitor picked for the ticket; null before any pick. */
+  readonly picked: gm.Side | null;
+  /** What a bet on each side would be paid, as "1.5x"; null when it cannot be said. */
+  readonly yesTimes: string | null;
+  readonly noTimes: string | null;
+  /** The stake those two numbers are counted for, as text ("0.05"). */
+  readonly timesFor: string;
+  readonly onPick: (side: gm.Side) => void;
 }
 
-/** The amount the ticket starts with: the smaller quick bet. */
-const FIRST_AMOUNT = sol(QUICK_BETS[0] ?? 50_000_000n);
-
-export function MarketPanel(props: Props) {
-  const { coin, snapshot, now, wallet, busy } = props;
-  const [picked, setPicked] = useState<gm.Side | null>(null);
-  const [amountText, setAmountText] = useState(FIRST_AMOUNT);
-  const ticketBox = useRef<HTMLDivElement | null>(null);
-  // The ticket opens below the two sides: bring it into view on a small screen.
-  useEffect(() => {
-    if (picked !== null) ticketBox.current?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
-  }, [picked]);
-
-  const input: PanelInput = {
-    coin,
-    config: snapshot.config,
-    now,
-    rent: snapshot.rent,
-    wallet: wallet === null ? null : { address: wallet, balance: props.balance },
-  };
-  const panel = buildPanel(input);
+export function MarketTop(props: TopProps) {
+  const { coin, panel, busy, picked } = props;
   const title = coinTitle(coin);
   const open = panel.phase === 'open';
   const settled = panel.phase === 'settled';
-  const quote = open && picked !== null ? quoteBetText(input, picked, amountText) : null;
-
-  const sign = async (q: BetQuote): Promise<void> => {
-    if (wallet === null) {
-      props.onNeedWallet();
-      return;
-    }
-    if (q.amount === null || !q.allowed) return;
-    const amount = q.amount;
-    const signature = await store.run(`Bet ${sol(amount)} SOL on ${sideName(q.side)}`, (recent) =>
-      buildBetAction({ wallet, mint: coin.mint, side: q.side, amount }, recent),
-    );
-    if (signature !== null) setPicked(null);
-  };
-
-  const update = panel.update;
-  const claim = panel.claim;
-  // Claim and "Update market" cost the network fee only: a wallet that cannot pay it is not asked to sign.
-  const payFee = wallet === null ? null : feeProblem(snapshot.rent, props.balance);
-  const others = open ? [] : openCoins(snapshot.coins, snapshot.config, now, coin.mint).slice(0, 3);
-  const age = now - coin.curve.createdAt;
-  const winner = panel.label.kind === 'believers' ? gm.SIDE_YES : panel.label.kind === 'doubters' ? gm.SIDE_NO : null;
+  const winner: gm.Side | null = panel.label.kind === 'believers' ? gm.SIDE_YES : panel.label.kind === 'doubters' ? gm.SIDE_NO : null;
+  const shared = { open, settled, busy, winner, timesFor: props.timesFor };
+  // The split of the stakes in tenths of a percent: the Believers' share rounded down, the
+  // Doubters' share is the rest, so the two always add up to 100%.
+  const yesTenths = panel.yesShareBps === null ? null : Math.floor(panel.yesShareBps / 10);
+  const soldOut = coin.curve.complete;
+  // "100%: graduates" is said only while selling out still wins the bet, or once it has.
+  const endMark = settled ? winner === gm.SIDE_YES : panel.resultIn === null || panel.resultIn > 0n;
 
   return (
-    <article className="card market" aria-label="Believers versus Doubters">
+    <article className="card market market-top" aria-label="Believers versus Doubters">
       <header className="market-head">
-        <div className="market-kicker">
-          <span className="eyebrow">{props.heading}</span>
-          {coin.symbol !== null && coin.symbol !== '' && <span className="symbol">${coin.symbol}</span>}
-          {isTeamWallet(coin.creator) && <span className="tag tag-demo">demo</span>}
-          <span className={`chip chip-${panel.label.kind}`}>{panel.label.text}</span>
+        <div className="market-id">
+          <CoinMark coin={coin} size={56} className="market-logo" />
+          <div className="market-title">
+            <div className="market-kicker">
+              <span className="sr-only">{props.heading}</span>
+              {coin.symbol !== null && coin.symbol !== '' && <span className="symbol">${coin.symbol}</span>}
+              {isTeamWallet(coin.creator) && <span className="tag tag-demo">demo</span>}
+              <span className={`chip chip-${panel.label.kind}`}>{panel.label.text}</span>
+            </div>
+            <h2 className="question">
+              Will <span className="coin-name">{title}</span> graduate?
+            </h2>
+          </div>
         </div>
-        <h2 className="question">
-          Will <span className="coin-name">{title}</span> graduate?
-        </h2>
         <p className="rule">{panel.rule}</p>
         {coin.name === null && <p className="note">This coin's name could not be read, so it is shown by its address.</p>}
       </header>
+
+      {/* the curve the bet is about: how much of it is sold, where betting closes, where the coin graduates */}
+      <div className="curve" title={panel.progressText}>
+        <div className="curve-row">
+          <span className="curve-label">Curve</span>
+          <b className="curve-sold">{soldOut ? 'Sold out' : `${percent(panel.progressBps)} sold`}</b>
+        </div>
+        <div className="progress" role="img" aria-label={`${panel.progressText}${open ? ' Betting closes at 50%.' : ''}`}>
+          <div className="progress-fill" style={{ width: `${soldOut ? 100 : Math.min(100, panel.progressBps / 100)}%` }} />
+          {open && <div className="progress-half" />}
+        </div>
+        {(open || endMark) && (
+          <div className="curve-marks" aria-hidden="true">
+            {open && (
+              <span className="curve-mark-half">
+                <i>50% · </i>bets close
+              </span>
+            )}
+            {endMark && (
+              <span className="curve-mark-end">
+                <i>100% · </i>graduates
+              </span>
+            )}
+          </div>
+        )}
+      </div>
 
       {!open && (
         <div className={`status status-${panel.phase} label-${panel.label.kind}`}>
@@ -106,80 +107,24 @@ export function MarketPanel(props: Props) {
         </div>
       )}
 
-      <div className="sides" role="group" aria-label={open ? 'Pick a side' : 'The two sides'}>
-        <SideBlock side={panel.yes} open={open} settled={settled} busy={busy} picked={picked === gm.SIDE_YES} winner={winner} onPick={() => setPicked(gm.SIDE_YES)} />
-        <SideBlock side={panel.no} open={open} settled={settled} busy={busy} picked={picked === gm.SIDE_NO} winner={winner} onPick={() => setPicked(gm.SIDE_NO)} />
+      <div className="sides" role="group" aria-label="The two sides">
+        <SideBlock side={panel.yes} times={props.yesTimes} picked={picked === gm.SIDE_YES} onPick={() => props.onPick(gm.SIDE_YES)} {...shared} />
+        <SideBlock side={panel.no} times={props.noTimes} picked={picked === gm.SIDE_NO} onPick={() => props.onPick(gm.SIDE_NO)} {...shared} />
       </div>
-      {panel.yesShareBps !== null && (
-        <div className="share-bar" role="img" aria-label={panel.moneyLine ?? ''}>
-          <div className="share-yes" style={{ width: `${panel.yesShareBps / 100}%` }} />
+      {panel.yesShareBps !== null && yesTenths !== null && (
+        <div className="split">
+          <div className="split-row" aria-hidden="true">
+            <b className="yes">{percent(yesTenths * 10)} Believers</b>
+            <span>of the SOL staked</span>
+            <b className="no">{percent(10_000 - yesTenths * 10)} Doubters</b>
+          </div>
+          <div className="share-bar" role="img" aria-label={panel.moneyLine ?? ''}>
+            <div className="share-yes" style={{ width: `${panel.yesShareBps / 100}%` }} />
+          </div>
         </div>
       )}
       {panel.claimsLine !== null && <p className="note">{panel.claimsLine}</p>}
       {panel.oneSidedLine !== null && <p className="warn">{panel.oneSidedLine}</p>}
-
-      {open && picked === null && <p className="pick-hint">Pick a side to see what a bet returns and what it costs. Smallest bet: 0.01 SOL.</p>}
-
-      {open && picked !== null && quote !== null && (
-        <div className={`ticket ${picked === gm.SIDE_YES ? 'ticket-yes' : 'ticket-no'}`} ref={ticketBox}>
-          <div className="ticket-head">
-            <h3>Bet on {sideName(picked)}</h3>
-            <button type="button" className="link" onClick={() => setPicked(null)}>
-              Cancel
-            </button>
-          </div>
-          <label htmlFor={`amount-${coin.mint}`}>Amount, in SOL</label>
-          <div className="amount-row">
-            <input
-              id={`amount-${coin.mint}`}
-              inputMode="decimal"
-              autoComplete="off"
-              value={amountText}
-              onChange={(e) => setAmountText(e.target.value.trim())}
-              placeholder={FIRST_AMOUNT}
-            />
-            {QUICK_BETS.map((amount) => (
-              <button key={amount.toString()} type="button" className={quote.amount === amount ? 'quick quick-on' : 'quick'} onClick={() => setAmountText(sol(amount))}>
-                {sol(amount)}
-              </button>
-            ))}
-          </div>
-          {/* What the bet can bring, as one large number; the sentence under it says how it is counted. */}
-          {quote.returns !== null && quote.amount !== null && quote.returns > quote.amount && (
-            <p className="win">
-              <span>If {sideName(picked)} win, you get about</span>
-              <b>{sol(quote.returns, 4)} SOL</b>
-            </p>
-          )}
-          {quote.line !== null && <p className="estimate">{quote.line}</p>}
-          {quote.costs !== null && (
-            <>
-              <ul className="costs">
-                {costLines(quote.costs).map((line) => (
-                  <li key={line}>{line}</li>
-                ))}
-              </ul>
-              <p className="total">
-                Leaves your wallet now: <b>{sol(quote.costs.total)} SOL</b>
-              </p>
-            </>
-          )}
-          {quote.problem !== null && <p className="problem">{quote.problem}</p>}
-          {/* The button that signs carries the colour of the side it bets on. */}
-          <button
-            type="button"
-            className={`btn ${wallet === null ? 'btn-primary' : picked === gm.SIDE_YES ? 'btn-yes' : 'btn-no'} btn-block`}
-            disabled={busy || (wallet !== null && !quote.allowed)}
-            onClick={() => void sign(quote)}
-          >
-            {wallet === null ? 'Connect wallet to bet' : quote.amount !== null ? `Bet ${sol(quote.amount)} SOL on ${sideName(picked)}` : `Bet on ${sideName(picked)}`}
-          </button>
-          <p className="note">
-            {lockLine(panel.resultIn) !== null && `${lockLine(panel.resultIn)} `}
-            If your side loses, the stake is gone. Later bets change these numbers: the pools are final only when betting closes. Devnet: this is test SOL.
-          </p>
-        </div>
-      )}
 
       <div className="clocks">
         <div className="clock">
@@ -188,24 +133,41 @@ export function MarketPanel(props: Props) {
           {panel.betsCloseIn !== null && <small>or earlier, once half of the curve is sold</small>}
         </div>
         <div className="clock">
-          <span className="clock-label">{settled || panel.resultIn === null || panel.resultIn === 0n ? 'Result' : 'Result by'}</span>
+          <span className="clock-label">{settled || panel.resultIn === null || panel.resultIn === 0n ? 'Result' : 'Limit ends in'}</span>
           <b className="clock-value">{settled ? 'recorded' : panel.resultIn === null ? 'known' : panel.resultIn === 0n ? 'due now' : duration(panel.resultIn)}</b>
-          {!settled && panel.resultIn !== null && panel.resultIn > 0n && <small>sooner if the curve sells out</small>}
+          {!settled && panel.resultIn !== null && panel.resultIn > 0n && <small>the result comes then, or sooner if the curve sells out</small>}
         </div>
       </div>
+    </article>
+  );
+}
 
-      <div className="curve">
-        <span className="curve-label">Curve</span>
-        <div className="progress" role="img" aria-label={panel.progressText}>
-          <div className="progress-fill" style={{ width: `${Math.min(100, panel.progressBps / 100)}%` }} />
-          <div className="progress-half" title="Betting closes once half of the curve is sold" />
-        </div>
-        <p className="note">
-          {panel.progressText}
-          {open && ' Betting closes at 50%.'}
-        </p>
-      </div>
+interface MoreProps {
+  readonly coin: Coin;
+  readonly snapshot: Snapshot;
+  readonly now: bigint;
+  readonly panel: PanelModel;
+  /** The connected wallet's address, or null. */
+  readonly wallet: string | null;
+  /** The wallet's SOL when it has been read. */
+  readonly balance: bigint | null;
+  readonly busy: boolean;
+  readonly onNeedWallet: () => void;
+}
 
+export function MarketMore(props: MoreProps) {
+  const { coin, snapshot, now, panel, wallet, busy } = props;
+  const open = panel.phase === 'open';
+  const settled = panel.phase === 'settled';
+  const update = panel.update;
+  const claim = panel.claim;
+  // Claim and "Update market" cost the network fee only: a wallet that cannot pay it is not asked to sign.
+  const payFee = wallet === null ? null : feeProblem(snapshot.rent, props.balance);
+  const others = open ? [] : openCoins(snapshot.coins, snapshot.config, now, coin.mint).slice(0, 3);
+  const age = now - coin.curve.createdAt;
+
+  return (
+    <section className="card market market-more" aria-label="Your bet, the limits and the coin's addresses">
       {panel.position !== null && (
         <div className="position">
           <h4>Your bet</h4>
@@ -272,7 +234,7 @@ export function MarketPanel(props: Props) {
       )}
 
       <ShareRow coin={coin} age={age > 0n ? age : 0n} />
-    </article>
+    </section>
   );
 }
 
@@ -306,10 +268,14 @@ interface SideBlockProps {
   readonly picked: boolean;
   /** The side that won, once a result with a winner is recorded. */
   readonly winner: gm.Side | null;
+  /** What a bet on this side would be paid, as "1.5x" (shown while betting is open). */
+  readonly times: string | null;
+  /** The stake that number is counted for, as text. */
+  readonly timesFor: string;
   readonly onPick: () => void;
 }
 
-function SideBlock({ side, open, settled, busy, picked, winner, onPick }: SideBlockProps) {
+function SideBlock({ side, open, settled, busy, picked, winner, times, timesFor, onPick }: SideBlockProps) {
   const yes = side.side === gm.SIDE_YES;
   const won = winner !== null && winner === side.side;
   const lost = winner !== null && winner !== side.side;
@@ -317,15 +283,30 @@ function SideBlock({ side, open, settled, busy, picked, winner, onPick }: SideBl
   if (picked && open) classes.push('is-picked');
   if (won) classes.push('is-winner');
   if (lost) classes.push('is-loser');
+  // While bets are taken, the large number is what a bet would pay; the pool follows as small print.
+  const showTimes = open && !side.full && times !== null;
   return (
     <div className={classes.join(' ')}>
       {won && <div className="side-flag">Won</div>}
       <div className="side-name">{side.name}</div>
       <div className="side-says">{yes ? 'Yes, it sells out' : 'No, it does not'}</div>
-      <div className="side-pool">
-        {sol(side.pool)} <small>SOL</small>
-      </div>
-      {!settled && <div className="side-wallets">{walletsText(side.wallets)}</div>}
+      {showTimes ? (
+        <>
+          <div className="side-pool" title={`What a bet of ${timesFor} SOL on ${side.name} would be paid if ${side.name} won and betting closed now: its stake times this number.`}>
+            {times} <small>payout now</small>
+          </div>
+          <div className="side-wallets">
+            {sol(side.pool)} SOL staked<span className="side-count"> · {walletsText(side.wallets)}</span>
+          </div>
+        </>
+      ) : (
+        <>
+          <div className="side-pool">
+            {sol(side.pool)} <small>SOL</small>
+          </div>
+          {!settled && <div className="side-wallets">{walletsText(side.wallets)}</div>}
+        </>
+      )}
       {open &&
         (side.full ? (
           <div className="side-full">{side.name} side full</div>

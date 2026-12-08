@@ -1187,7 +1187,8 @@ file. The first transactions through the upgraded program: the demo launcher lau
 Demo 8 with a bet on each side (13:47 UTC), and the crank recorded NO for Demo 3 and
 Demo 4 once their 24 hours and 60 seconds were over (13:50 and 13:53 UTC), so tokens
 from before the change did keep their limit. The
-TypeScript tests now number 121 in `client/` and 62 in `web/`.
+TypeScript tests now number 121 in `client/` and 65 in `web/` (three were added with the
+page's bet box and its coin pictures later on 8 December).
 
 ### 3.1 Payout arithmetic, native (`tests-math/`)
 
@@ -1590,8 +1591,10 @@ are labelled as such wherever they are shown.
 The panel shows, all read from the chain:
 - the question, and under it the exact rule: "YES if the curve sells out within 7 days
   of launch. The move to Raydium is not part of the bet." (For a token created before 8
-  December 2026, 17:00 UTC: 24 hours. The built page states each coin's own limit.);
-- two countdowns: "bets close in" and "result by";
+  December 2026, 17:00 UTC: 24 hours. The built page states each coin's own limit, in
+  its own words: "Believers win if the curve sells out within 7 days of launch."; that
+  the move to Raydium is not part of the bet stands under "Risks and limits".);
+- two countdowns: "bets close in" and "result by" (on the built page: "limit ends in");
 - the YES pool and the NO pool in SOL, and the room left for this wallet. A side with no
   room reads "YES side full";
 - what the money says, once both sides have bets, always with the number of wallets on

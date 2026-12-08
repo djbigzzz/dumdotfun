@@ -3,6 +3,7 @@
 
 import { PublicKey } from '@solana/web3.js';
 import * as gm from '../../../client/gradmarket.ts';
+import { COIN_ART_BASE, isTeamWallet } from './config.ts';
 import { decodeRentSysvar } from './rent.ts';
 import type { RentPrice } from './rent.ts';
 
@@ -36,6 +37,8 @@ export interface Coin {
   /** Name and symbol from the token's metadata account; null when it could not be read. */
   readonly name: string | null;
   readonly symbol: string | null;
+  /** The metadata link given at the launch ('' when none was given); null when it could not be read. */
+  readonly uri: string | null;
 }
 
 export interface Snapshot {
@@ -113,6 +116,7 @@ export function buildSnapshot(raw: RawSnapshot): Snapshot {
     const positions = marketAddress === null ? [] : (positionsByMarket.get(marketAddress) ?? []);
     let name: string | null = null;
     let symbol: string | null = null;
+    let uri: string | null = null;
     const metadata = raw.metadata.get(mint);
     if (metadata !== undefined && metadata !== null) {
       try {
@@ -120,6 +124,7 @@ export function buildSnapshot(raw: RawSnapshot): Snapshot {
         if (decoded.mint.toBase58() === mint) {
           name = decoded.name;
           symbol = decoded.symbol;
+          uri = decoded.uri;
         }
       } catch {
         // Unreadable metadata: the coin is shown by its address.
@@ -136,6 +141,7 @@ export function buildSnapshot(raw: RawSnapshot): Snapshot {
       noWallets: positions.filter((p) => p.position.noAmount > 0n).length,
       name,
       symbol,
+      uri,
     });
   }
   coins.sort(newestFirst);
@@ -152,6 +158,26 @@ export function newestFirst(a: Coin, b: Coin): number {
 export function positionOf(coin: Coin, wallet: string | null): PositionRow | null {
   if (wallet === null) return null;
   return coin.positions.find((p) => p.position.owner.toBase58() === wallet) ?? null;
+}
+
+/**
+ * The picture of a coin, when the page carries one: a coin launched by one of the team's
+ * wallets whose metadata link points into the page's own "coins" folder
+ * (.../coins/dogewithhat.json) is drawn with the picture beside that file
+ * (coins/dogewithhat.png, a path relative to the page). Any other coin has no picture here:
+ * the page never loads a picture from an address that somebody typed at a launch, and a
+ * stranger's coin that names the team's file does not get the team's picture.
+ */
+export function coinLogo(coin: Coin, base: string = COIN_ART_BASE): string | null {
+  if (coin.uri === null || !isTeamWallet(coin.creator) || !coin.uri.startsWith(base)) return null;
+  const match = /^([a-z0-9][a-z0-9-]{0,31})\.json$/.exec(coin.uri.slice(base.length));
+  return match === null ? null : `./coins/${match[1]}.png`;
+}
+
+/** The letter on the round mark of a coin without a picture: the first of its symbol, else of its name. */
+export function coinLetter(coin: Coin): string {
+  const first = (text: string): string => text.replace(/[^A-Za-z0-9]/g, '').charAt(0).toUpperCase();
+  return first(coin.symbol ?? '') || first(coinTitle(coin)) || '?';
 }
 
 /** The name to show: the token's name, or its short address when the name is not readable. */

@@ -44,6 +44,12 @@ export const QUICK_SELLS: readonly number[] = Object.freeze([25, 50, 100]);
 /** Compute units asked for a launch (create_token), as the scripts ask for it. */
 export const LAUNCH_COMPUTE_UNITS = 300_000;
 
+/**
+ * Where the page's own coin pictures are published. A coin whose metadata link is
+ * <this><name>.json is drawn with the picture coins/<name>.png that the page itself carries.
+ */
+export const COIN_ART_BASE = 'https://djbigzzz.github.io/dumdotfun/coins/';
+
 export const FAUCET_URL = 'https://faucet.solana.com';
 export const EXPLORER_URL = 'https://explorer.solana.com';
 
